@@ -1,0 +1,97 @@
+{
+  "syncedAtUtc": "2026-12-08T09:46:00Z",
+  "syncedLabel": "08/12 · 16:46",
+  "kpis": [
+    { "label": "Gemini 5h", "value": "97%", "sub": "TK2 · TK1 80%", "color": "green" },
+    { "label": "View 07/12", "value": "18.242", "sub": "16 Reels / 7 pg", "color": "cyan" },
+    { "label": "Ads GLX 08/12", "value": "2 mess", "sub": "Chi 122k · 60,9k/m", "color": "blue" }
+  ],
+  "aiAccounts": [
+    {
+      "name": "Gemini (Antigravity · TK 2)",
+      "status": "Dư nhiều",
+      "statusType": "ok",
+      "bars": [
+        { "label": "5 giờ", "resetUtc": "2026-12-08T11:09:55Z", "remain": 97.0, "color": "green" },
+        { "label": "Tuần", "resetUtc": "2026-12-13T02:47:39Z", "remain": 52.1, "color": "green" },
+        { "label": "Claude & GPT tuần", "resetUtc": "2026-12-09T08:00:14Z", "remain": 50.0, "color": "amber" }
+      ]
+    },
+    {
+      "name": "Gemini (Antigravity · TK 1)",
+      "status": "Hoạt động",
+      "statusType": "ok",
+      "bars": [
+        { "label": "5 giờ", "resetUtc": "2026-12-08T12:00:48Z", "remain": 79.9, "color": "green" },
+        { "label": "Tuần", "resetUtc": "2026-12-13T02:50:20Z", "remain": 20.9, "color": "amber" },
+        { "label": "Claude & GPT tuần", "resetUtc": "2026-12-09T05:07:15Z", "remain": 0, "color": "red" }
+      ]
+    },
+    {
+      "name": "Codex / ChatGPT Plus",
+      "status": "Hết gói tuần",
+      "statusType": "warn",
+      "bars": [
+        { "label": "5 giờ", "resetUtc": "2026-12-08T13:53:07Z", "remain": 100, "color": "green" },
+        { "label": "Tuần", "resetUtc": "2026-12-10T07:39:33Z", "remain": 0, "color": "red" }
+      ]
+    },
+    {
+      "name": "Claude",
+      "status": "Cần đăng nhập lại",
+      "statusType": "err",
+      "bars": []
+    }
+  ],
+  "videos": {
+    "title": "🎬 Video hôm qua (07/12)",
+    "pill": "16 Reels · 7 Page",
+    "rows": [
+      { "page": "1% mỗi ngày của Gymer", "sub": "4.809 · 4.066", "vid": 2, "views": "8.875", "uniq": "7.435", "rc": "30/12", "tone": "hi" },
+      { "page": "Báck Khoa Giảm Ki", "sub": "4.288 · 1.810 · 1.123 · 95", "vid": 4, "views": "7.316", "uniq": "4.764", "rc": "25/24", "tone": "hi" },
+      { "page": "Cô Em Độ Đào", "sub": "329 · 326", "vid": 2, "views": "655", "uniq": "462", "rc": "2/12", "tone": "" },
+      { "page": "Galaxy Private Gym", "sub": "310 · 276", "vid": 2, "views": "586", "uniq": "412", "rc": "5/12", "tone": "" },
+      { "page": "Độ Đào By Galaxy", "sub": "324 · 175", "vid": 2, "views": "499", "uniq": "246", "rc": "2/2", "tone": "" },
+      { "page": "Nâng Ngực BS Nam", "sub": "150 · 109", "vid": 2, "views": "259", "uniq": "215", "rc": "3/14", "tone": "lo" },
+      { "page": "Bác Sĩ Nam Nguyễn", "sub": "28 · 24", "vid": 2, "views": "52", "uniq": "34", "rc": "105/14", "tone": "lo" }
+    ]
+  },
+  "adsGalaxy": {
+    "title": "🏋️ Ads Galaxy · Hôm nay (08/12)",
+    "pill": "7 camp bật · 2 mess",
+    "leftSummary": "Chi hôm nay: 121.819₫",
+    "rightSummary": "Mess: 2 · 60,9k/m",
+    "col1": "Chiến dịch (08/12 · 16:31)",
+    "rows": [
+      { "name": "Fit Black Friday - 1/12", "sub": "Đang bật · 1 Lead · 2 Mess", "spend": "25.168₫", "mess": "2", "cpm": "12.584₫", "tone": "hi" },
+      { "name": "Độ Đào - 3 điều đặc biệt", "sub": "Đang bật · 166 hiển thị", "spend": "36.475₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "Fit 1-1 7/8", "sub": "Đang bật · 131 hiển thị", "spend": "21.351₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "GX - Yoga 2", "sub": "Đang bật · 232 hiển thị", "spend": "20.828₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "NT - ấm 30/11", "sub": "Đang bật · 75 hiển thị", "spend": "5.248₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "Độ Đào - cam kết", "sub": "Đang bật · 31 hiển thị", "spend": "2.789₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "View phủ 47nt", "sub": "Đang bật · 21 ThruPlay", "spend": "1.445₫", "mess": "0", "cpm": "85₫/TP", "tone": "muted" },
+      { "name": "47 NT 27/11 - 2", "sub": "Đã tắt · có chi đầu ngày", "spend": "8.515₫", "mess": "0", "cpm": "—", "tone": "muted" }
+    ],
+    "note": "Đo theo cột Lượt bắt đầu cuộc trò chuyện qua tin nhắn (tổng chi 8 camp khớp 100% = 121.819₫). Đối chiếu hôm qua 07/12: 1.988.638₫ · 28 mess (71,0k/m; NT - ấm 30/11: 4 mess · 49,5k/m). Inbox Page hôm nay 08/12: 29 hội thoại (Tây Sơn 13 · Độ Đào 13 · Bể bơi 47NT 3)."
+  },
+  "adsSonn": {
+    "title": "📣 Ads SONN · 07/12*",
+    "pill": "TK 350946655681317",
+    "leftSummary": "Mess đọc được: 14",
+    "rightSummary": "Nhóm ra mess: ~41,3k/m",
+    "col1": "Chiến dịch (10/11)",
+    "col2": "Reach",
+    "rows": [
+      { "name": "Vd 5 - 6/12", "spend": "730", "mess": "4 m", "cpm": "25.007₫", "tone": "hi" },
+      { "name": "Vd 2 - 5/12", "spend": "450", "mess": "3 m", "cpm": "26.005₫", "tone": "hi" },
+      { "name": "Vd 9 - 6/12", "spend": "773", "mess": "3 m", "cpm": "26.189₫", "tone": "hi" },
+      { "name": "Vd 10 - 6/12", "spend": "783", "mess": "1 m", "cpm": "73.459₫", "tone": "lo" },
+      { "name": "Vd 6 - 6/12", "spend": "551", "mess": "1 m", "cpm": "77.352₫", "tone": "lo" },
+      { "name": "Vd 4 - 6/12", "spend": "660", "mess": "1 m", "cpm": "83.565₫", "tone": "lo" },
+      { "name": "Vd 8 - 6/12", "spend": "408", "mess": "1 m", "cpm": "86.913₫", "tone": "bad" },
+      { "name": "Vd 7 & Vd 3 - 6/12", "spend": "1.272", "mess": "0 m", "cpm": "—", "tone": "muted" },
+      { "name": "PHỦ VIDEO", "spend": "1.510", "mess": "545 TP", "cpm": "36₫", "tone": "" }
+    ],
+    "note": "Cửa sổ Ads SONN đang mở ở màn hình desktop khác nên Chrome tạm dừng tải số hôm nay 08/12 (giữ tạm mốc gần nhất 16:01 ngày 07/12: 14 mess · 5.948 reach). Kéo cửa sổ Ads SONN sang màn hình chính hoặc gắn Meta Ads Token để tự động đồng bộ số hôm nay."
+  }
+}
