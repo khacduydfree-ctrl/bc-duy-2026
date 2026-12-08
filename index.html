@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Báo Cáo Duy">
+<meta name="theme-color" content="#0b0f17">
+<title>Báo Cáo Điều Hành · Mobile</title>
+<style>
+:root{--bg:#0b0f17;--card:#131a26;--card2:#192233;--bd:rgba(255,255,255,.08);--tx:#f3f6fc;--mt:#8e9cb5;--green:#22c55e;--amber:#f59e0b;--red:#ef4444;--blue:#3b82f6;--cyan:#06b6d4}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);padding:max(12px,env(safe-area-inset-top)) 12px max(24px,env(safe-area-inset-bottom));line-height:1.4;-webkit-font-smoothing:antialiased}
+.wrap{max-width:430px;margin:0 auto;display:flex;flex-direction:column;gap:11px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top h1{font-size:17px;font-weight:800;display:flex;align-items:center;gap:7px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:p 2s infinite;display:inline-block}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(34,197,94,.65)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.subm{font-size:10.5px;color:var(--mt);margin-top:2px}
+.btn{background:var(--card2);color:var(--cyan);border:1px solid rgba(6,182,212,.35);border-radius:10px;padding:6px 10px;font-size:11.5px;font-weight:600;cursor:pointer}
+.btn:active{transform:scale(.96)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:4px}
+.tb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:600;padding:7px 4px;border-radius:9px;cursor:pointer}
+.tb.on{background:var(--blue);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kb{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 9px}
+.kl{font-size:9.5px;color:var(--mt);text-transform:uppercase;letter-spacing:.3px}
+.kv{font-size:17px;font-weight:800;margin-top:3px;font-variant-numeric:tabular-nums}
+.ks{font-size:10px;color:var(--mt);margin-top:2px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:13px}
+.card.hide{display:none}
+.ct{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.ct h2{font-size:13.5px;font-weight:700}
+.pill{font-size:10px;color:var(--mt);background:var(--card2);padding:2px 8px;border-radius:999px;font-weight:600}
+.aig{background:var(--card2);border-radius:12px;padding:10px;margin-bottom:8px}
+.aig:last-child{margin-bottom:0}
+.aih{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px}
+.ain{font-size:12.5px;font-weight:700}
+.st-ok{font-size:10.5px;color:var(--green);font-weight:600}
+.st-warn{font-size:10.5px;color:var(--amber);font-weight:600}
+.st-err{font-size:10.5px;color:var(--red);font-weight:600}
+.br{margin-top:6px}
+.bm{display:flex;justify-content:space-between;font-size:11px;color:var(--mt);margin-bottom:3px;gap:6px}
+.bm strong{color:var(--tx);white-space:nowrap}
+.cd{color:var(--cyan);font-variant-numeric:tabular-nums}
+.tr{height:6px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}
+.fl{height:100%;border-radius:999px}
+.c-green{color:var(--green)}.c-cyan{color:var(--cyan)}.c-blue{color:var(--blue)}.c-amber{color:var(--amber)}.c-red{color:var(--red)}
+.bg-green{background:var(--green)}.bg-amber{background:var(--amber)}.bg-red{background:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th{text-align:left;color:var(--mt);font-weight:600;font-size:10px;padding:0 4px 7px;border-bottom:1px solid var(--bd)}
+td{padding:7px 4px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pn{font-weight:600}.sl{font-size:10px;color:var(--mt);display:block;margin-top:1px}
+.hi{color:var(--green);font-weight:700}.lo{color:var(--amber);font-weight:600}.bad{color:var(--red);font-weight:600}.muted{color:var(--mt)}
+.sum{display:flex;justify-content:space-between;background:var(--card2);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:11.5px;font-weight:600}
+.note{font-size:10px;color:var(--mt);margin-top:7px;line-height:1.45}
+.ft{text-align:center;font-size:10px;color:var(--mt);padding:4px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1><span class="dot"></span> Báo Cáo Điều Hành</h1>
+      <div class="subm">Đồng bộ: <strong id="sync-label" style="color:var(--tx)">Đang tải...</strong> (<span id="sync-ago">...</span>)</div>
+    </div>
+    <button class="btn" onclick="loadData(true)">↻ Tải lại</button>
+  </div>
+  <div class="tabs">
+    <button class="tb on" onclick="fil('all',this)">Tất cả</button>
+    <button class="tb" onclick="fil('ai',this)">AI</button>
+    <button class="tb" onclick="fil('video',this)">Video</button>
+    <button class="tb" onclick="fil('ads',this)">Ads & Mess</button>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div class="card" data-s="ai"><div class="ct"><h2>⚡ Hạn mức AI còn lại</h2><span class="pill" id="clk">--:--:--</span></div><div id="ai-box"></div></div>
+  <div class="card" data-s="video" id="vid-card"></div>
+  <div class="card" data-s="ads" id="glx-card"></div>
+  <div class="card" data-s="ads" id="sonn-card"></div>
+  <div class="ft">Tự làm mới dữ liệu mỗi 60 giây · Lịch cập nhật 08:30 · 13:30 · 21:30</div>
+</div>
+<script>
+let SYNC_DT=new Date();
+const esc=s=>String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function fil(s,b){document.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.card[data-s]').forEach(c=>c.classList.toggle('hide',s!=='all'&&c.dataset.s!==s))}
+function cd(ms){if(ms<=0)return'Đã reset';const t=Math.floor(ms/1e3),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;return d>0?`còn ${d}n ${h}h`:`còn ${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`}
+function renderAds(id,a){
+  document.getElementById(id).innerHTML=`<div class="ct"><h2>${esc(a.title)}</h2><span class="pill">${esc(a.pill)}</span></div>
+  <div class="sum"><span>${esc(a.leftSummary)}</span><span class="c-green">${esc(a.rightSummary)}</span></div>
+  <table><thead><tr><th>${esc(a.col1||'Chiến dịch')}</th><th class="num">${esc(a.col2||'Chi tiêu')}</th><th class="num">Mess</th><th class="num">CP/KQ</th></tr></thead><tbody>
+  ${a.rows.map(r=>`<tr><td><span class="pn ${r.tone==='muted'?'muted':''}">${esc(r.name)}</span>${r.sub?`<span class="sl">${esc(r.sub)}</span>`:''}</td><td class="num ${r.tone==='muted'?'muted':''}">${esc(r.spend)}</td><td class="num ${esc(r.tone)}">${esc(r.mess)}</td><td class="num ${esc(r.tone)}">${esc(r.cpm)}</td></tr>`).join('')}
+  </tbody></table><div class="note">${esc(a.note)}</div>`;
+}
+function render(d){
+  SYNC_DT=new Date(d.syncedAtUtc);
+  document.getElementById('sync-label').textContent=d.syncedLabel;
+  document.getElementById('kpis').innerHTML=d.kpis.map(k=>`<div class="kb"><div class="kl">${esc(k.label)}</div><div class="kv c-${esc(k.color)}">${esc(k.value)}</div><div class="ks">${esc(k.sub)}</div></div>`).join('');
+  document.getElementById('ai-box').innerHTML=d.aiAccounts.map(a=>`<div class="aig"><div class="aih"><span class="ain">${esc(a.name)}</span><span class="st-${esc(a.statusType)}">${esc(a.status)}</span></div>${a.bars.map(b=>`<div class="br"><div class="bm"><span>${esc(b.label)} · reset <span class="cd" data-r="${esc(b.resetUtc)}">...</span></span><strong class="${b.remain===0?'c-red':''}">Còn ${String(b.remain).replace('.',',')}%</strong></div><div class="tr"><div class="fl bg-${esc(b.color)}" style="width:${b.remain}%"></div></div></div>`).join('')}</div>`).join('');
+  const v=d.videos;
+  document.getElementById('vid-card').innerHTML=`<div class="ct"><h2>${esc(v.title)}</h2><span class="pill">${esc(v.pill)}</span></div><table><thead><tr><th>Fanpage</th><th class="num">Vid</th><th class="num">Views</th><th class="num">Uniq</th><th class="num">R/C</th></tr></thead><tbody>${v.rows.map(r=>`<tr><td><span class="pn">${esc(r.page)}</span><span class="sl">${esc(r.sub)}</span></td><td class="num">${r.vid}</td><td class="num ${esc(r.tone)}">${esc(r.views)}</td><td class="num">${esc(r.uniq)}</td><td class="num">${esc(r.rc)}</td></tr>`).join('')}</tbody></table>`;
+  renderAds('glx-card',d.adsGalaxy);
+  renderAds('sonn-card',d.adsSonn);
+  tick();
+}
+function tick(){
+  const now=new Date();
+  document.getElementById('clk').textContent=new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(now);
+  const dm=Math.max(0,Math.floor((now-SYNC_DT)/6e4));
+  document.getElementById('sync-ago').textContent=dm<1?'vừa xong':dm<60?`${dm} phút trước`:`${Math.floor(dm/60)}h ${dm%60}p trước`;
+  document.querySelectorAll('.cd[data-r]').forEach(el=>el.textContent=cd(new Date(el.dataset.r)-now));
+}
+async function loadData(spin){
+  try{
+    const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});
+    if(r.ok) render(await r.json());
+  }catch(e){}
+}
+loadData();
+setInterval(tick,1000);
+setInterval(()=>loadData(),60000);
+</script>
+</body>
+</html>
