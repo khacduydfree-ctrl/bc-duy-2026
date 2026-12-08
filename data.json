@@ -1,9 +1,9 @@
 {
-  "syncedAtUtc": "2026-12-08T09:57:00Z",
-  "syncedLabel": "08/12 · 16:57",
+  "syncedAtUtc": "2026-12-08T10:00:00Z",
+  "syncedLabel": "08/12 · 17:00",
   "kpis": [
     { "label": "Gemini 5h", "value": "97%", "sub": "TK2 · TK1 80%", "color": "green" },
-    { "label": "View 07/12", "value": "18.242", "sub": "16 Reels / 7 pg", "color": "cyan" },
+    { "label": "View 08/12", "value": "2.915", "sub": "8 vid · 07/12: 18,2k", "color": "cyan" },
     { "label": "Ads 08/12", "value": "18 mess", "sub": "GLX 2 · SONN 16", "color": "blue" }
   ],
   "aiAccounts": [
@@ -43,9 +43,22 @@
       "bars": []
     }
   ],
-  "videos": {
-    "title": "🎬 Video hôm qua (07/12)",
-    "pill": "16 Reels · 7 Page",
+  "videosToday": {
+    "label": "Hôm nay (08/12)",
+    "pill": "8 Reels · 2.915 views",
+    "rows": [
+      { "page": "Báck Khoa Giảm Ki", "sub": "1.571 (13:01) · 104 (09:16)", "vid": 2, "views": "1.675", "uniq": "909", "rc": "14/12", "tone": "hi" },
+      { "page": "Galaxy Private Gym", "sub": "09:46 · 1 bài", "vid": 1, "views": "467", "uniq": "305", "rc": "2/6", "tone": "hi" },
+      { "page": "1% mỗi ngày của Gymer", "sub": "09:46 · 1 bài", "vid": 1, "views": "381", "uniq": "275", "rc": "2/6", "tone": "" },
+      { "page": "Cô Em Độ Đào", "sub": "09:46 · 1 bài", "vid": 1, "views": "311", "uniq": "215", "rc": "1/6", "tone": "" },
+      { "page": "Độ Đào By Galaxy", "sub": "09:46 · 1 bài", "vid": 1, "views": "79", "uniq": "14", "rc": "3/1", "tone": "lo" },
+      { "page": "Nâng Ngực BS Nam", "sub": "10:30 · 1 bài", "vid": 1, "views": "1", "uniq": "1", "rc": "0/1", "tone": "bad" },
+      { "page": "Bác Sĩ Nam Nguyễn", "sub": "10:30 · 1 bài", "vid": 1, "views": "1", "uniq": "0", "rc": "1/1", "tone": "bad" }
+    ]
+  },
+  "videosYesterday": {
+    "label": "Hôm qua (07/12)",
+    "pill": "16 Reels · 18.242 views",
     "rows": [
       { "page": "1% mỗi ngày của Gymer", "sub": "4.809 · 4.066", "vid": 2, "views": "8.875", "uniq": "7.435", "rc": "30/12", "tone": "hi" },
       { "page": "Báck Khoa Giảm Ki", "sub": "4.288 · 1.810 · 1.123 · 95", "vid": 4, "views": "7.316", "uniq": "4.764", "rc": "25/24", "tone": "hi" },
