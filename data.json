@@ -1,10 +1,10 @@
 {
-  "syncedAtUtc": "2026-12-08T09:46:00Z",
-  "syncedLabel": "08/12 · 16:46",
+  "syncedAtUtc": "2026-12-08T09:57:00Z",
+  "syncedLabel": "08/12 · 16:57",
   "kpis": [
     { "label": "Gemini 5h", "value": "97%", "sub": "TK2 · TK1 80%", "color": "green" },
     { "label": "View 07/12", "value": "18.242", "sub": "16 Reels / 7 pg", "color": "cyan" },
-    { "label": "Ads GLX 08/12", "value": "2 mess", "sub": "Chi 122k · 60,9k/m", "color": "blue" }
+    { "label": "Ads 08/12", "value": "18 mess", "sub": "GLX 2 · SONN 16", "color": "blue" }
   ],
   "aiAccounts": [
     {
@@ -61,7 +61,8 @@
     "pill": "7 camp bật · 2 mess",
     "leftSummary": "Chi hôm nay: 121.819₫",
     "rightSummary": "Mess: 2 · 60,9k/m",
-    "col1": "Chiến dịch (08/12 · 16:31)",
+    "col1": "Chiến dịch (08/12)",
+    "col2": "Chi tiêu",
     "rows": [
       { "name": "Fit Black Friday - 1/12", "sub": "Đang bật · 1 Lead · 2 Mess", "spend": "25.168₫", "mess": "2", "cpm": "12.584₫", "tone": "hi" },
       { "name": "Độ Đào - 3 điều đặc biệt", "sub": "Đang bật · 166 hiển thị", "spend": "36.475₫", "mess": "0", "cpm": "—", "tone": "" },
@@ -72,26 +73,26 @@
       { "name": "View phủ 47nt", "sub": "Đang bật · 21 ThruPlay", "spend": "1.445₫", "mess": "0", "cpm": "85₫/TP", "tone": "muted" },
       { "name": "47 NT 27/11 - 2", "sub": "Đã tắt · có chi đầu ngày", "spend": "8.515₫", "mess": "0", "cpm": "—", "tone": "muted" }
     ],
-    "note": "Đo theo cột Lượt bắt đầu cuộc trò chuyện qua tin nhắn (tổng chi 8 camp khớp 100% = 121.819₫). Đối chiếu hôm qua 07/12: 1.988.638₫ · 28 mess (71,0k/m; NT - ấm 30/11: 4 mess · 49,5k/m). Inbox Page hôm nay 08/12: 29 hội thoại (Tây Sơn 13 · Độ Đào 13 · Bể bơi 47NT 3)."
+    "note": "Đo theo cột Lượt bắt đầu cuộc trò chuyện qua tin nhắn (tổng chi 8 camp khớp 100% = 121.819₫). Đối chiếu hôm qua 07/12: 1.988.638₫ · 28 mess (71,0k/m). Inbox Page hôm nay 08/12: 29 hội thoại (Tây Sơn 13 · Độ Đào 13 · Bể bơi 47NT 3)."
   },
   "adsSonn": {
-    "title": "📣 Ads SONN · 07/12*",
-    "pill": "TK 350946655681317",
-    "leftSummary": "Mess đọc được: 14",
-    "rightSummary": "Nhóm ra mess: ~41,3k/m",
-    "col1": "Chiến dịch (10/11)",
-    "col2": "Reach",
+    "title": "📣 Ads SONN · Hôm nay (08/12)",
+    "pill": "7 camp bật · 16 mess",
+    "leftSummary": "Chi hôm nay: 633.950₫",
+    "rightSummary": "16 mess · 39,6k/m",
+    "col1": "Chiến dịch (08/12 · 16:40)",
+    "col2": "Chi tiêu",
     "rows": [
-      { "name": "Vd 5 - 6/12", "spend": "730", "mess": "4 m", "cpm": "25.007₫", "tone": "hi" },
-      { "name": "Vd 2 - 5/12", "spend": "450", "mess": "3 m", "cpm": "26.005₫", "tone": "hi" },
-      { "name": "Vd 9 - 6/12", "spend": "773", "mess": "3 m", "cpm": "26.189₫", "tone": "hi" },
-      { "name": "Vd 10 - 6/12", "spend": "783", "mess": "1 m", "cpm": "73.459₫", "tone": "lo" },
-      { "name": "Vd 6 - 6/12", "spend": "551", "mess": "1 m", "cpm": "77.352₫", "tone": "lo" },
-      { "name": "Vd 4 - 6/12", "spend": "660", "mess": "1 m", "cpm": "83.565₫", "tone": "lo" },
-      { "name": "Vd 8 - 6/12", "spend": "408", "mess": "1 m", "cpm": "86.913₫", "tone": "bad" },
-      { "name": "Vd 7 & Vd 3 - 6/12", "spend": "1.272", "mess": "0 m", "cpm": "—", "tone": "muted" },
-      { "name": "PHỦ VIDEO", "spend": "1.510", "mess": "545 TP", "cpm": "36₫", "tone": "" }
+      { "name": "Vd 10 - 6/12", "sub": "Đang bật · 1.262 reach", "spend": "91.364₫", "mess": "5", "cpm": "18.273₫", "tone": "hi" },
+      { "name": "Vd 9 - 6/12", "sub": "Đang bật · 788 reach", "spend": "59.869₫", "mess": "3", "cpm": "19.956₫", "tone": "hi" },
+      { "name": "Vd 5 - 6/12", "sub": "Đang bật · 760 reach", "spend": "78.308₫", "mess": "3", "cpm": "26.103₫", "tone": "hi" },
+      { "name": "Vd 1 mes 5/12", "sub": "Đang bật · 878 reach", "spend": "74.029₫", "mess": "2", "cpm": "37.015₫", "tone": "" },
+      { "name": "Vd 2 - 5/12", "sub": "Đang bật · 418 reach", "spend": "81.934₫", "mess": "2", "cpm": "40.967₫", "tone": "lo" },
+      { "name": "Vd 6 - 6/12", "sub": "Đang bật · 516 reach", "spend": "61.607₫", "mess": "1", "cpm": "61.607₫", "tone": "bad" },
+      { "name": "PHỦ VIDEO", "sub": "Đang bật · 400 ThruPlay", "spend": "15.143₫", "mess": "0", "cpm": "38₫/TP", "tone": "muted" },
+      { "name": "Vd 7 & Vd 8 - 6/12", "sub": "Đã tắt · có chi đầu ngày", "spend": "50.034₫", "mess": "0", "cpm": "—", "tone": "muted" },
+      { "name": "2 camp đã tắt khác", "sub": "Đã tắt · có chi đầu ngày", "spend": "121.662₫", "mess": "0", "cpm": "—", "tone": "muted" }
     ],
-    "note": "Cửa sổ Ads SONN đang mở ở màn hình desktop khác nên Chrome tạm dừng tải số hôm nay 08/12 (giữ tạm mốc gần nhất 16:01 ngày 07/12: 14 mess · 5.948 reach). Kéo cửa sổ Ads SONN sang màn hình chính hoặc gắn Meta Ads Token để tự động đồng bộ số hôm nay."
+    "note": "Tổng chi toàn TK hôm nay (11 camp) = 633.950₫ (5.818 reach · 7.877 hiển thị). Riêng 6 camp mess đang bật chi 447.111₫ ra 16 mess (trung bình 27.944₫/mess); tính gộp toàn TK = 39.622₫/mess."
   }
 }
