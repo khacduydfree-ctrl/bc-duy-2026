@@ -23,6 +23,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Robot
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:4px}
 .tb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:600;padding:7px 4px;border-radius:9px;cursor:pointer}
 .tb.on{background:var(--blue);color:#fff}
+.subtabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:var(--card2);border-radius:10px;padding:3px;margin-bottom:9px}
+.stb{background:0;border:0;color:var(--mt);font-size:11px;font-weight:600;padding:6px 4px;border-radius:8px;cursor:pointer}
+.stb.on{background:rgba(6,182,212,.22);color:var(--cyan);border:1px solid rgba(6,182,212,.35)}
 .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .kb{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 9px}
 .kl{font-size:9.5px;color:var(--mt);text-transform:uppercase;letter-spacing:.3px}
@@ -67,7 +70,7 @@ tr:last-child td{border-bottom:none}
       <h1><span class="dot"></span> Báo Cáo Điều Hành</h1>
       <div class="subm">Đồng bộ: <strong id="sync-label" style="color:var(--tx)">Đang tải...</strong> (<span id="sync-ago">...</span>)</div>
     </div>
-    <button class="btn" onclick="loadData(true)">↻ Tải lại</button>
+    <button class="btn" onclick="loadData()">↻ Tải lại</button>
   </div>
   <div class="tabs">
     <button class="tb on" onclick="fil('all',this)">Tất cả</button>
@@ -83,10 +86,23 @@ tr:last-child td{border-bottom:none}
   <div class="ft">Tự làm mới dữ liệu mỗi 60 giây · Lịch cập nhật 08:30 · 13:30 · 21:30</div>
 </div>
 <script>
-let SYNC_DT=new Date();
+let SYNC_DT=new Date(),DATA=null,VID_TAB='today';
 const esc=s=>String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 function fil(s,b){document.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.card[data-s]').forEach(c=>c.classList.toggle('hide',s!=='all'&&c.dataset.s!==s))}
 function cd(ms){if(ms<=0)return'Đã reset';const t=Math.floor(ms/1e3),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;return d>0?`còn ${d}n ${h}h`:`còn ${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`}
+function setVidTab(tab){VID_TAB=tab;if(DATA)renderVid(DATA);}
+function renderVid(d){
+  const vt=d.videosToday||d.videos, vy=d.videosYesterday||d.videos;
+  const cur=VID_TAB==='today'?vt:vy;
+  document.getElementById('vid-card').innerHTML=`<div class="ct"><h2>🎬 Video các Fanpage</h2><span class="pill">${esc(cur.pill)}</span></div>
+  <div class="subtabs">
+    <button class="stb ${VID_TAB==='today'?'on':''}" onclick="setVidTab('today')">${esc(vt.label||'Hôm nay')}</button>
+    <button class="stb ${VID_TAB==='yesterday'?'on':''}" onclick="setVidTab('yesterday')">${esc(vy.label||'Hôm qua')}</button>
+  </div>
+  <table><thead><tr><th>Fanpage</th><th class="num">Vid</th><th class="num">Views</th><th class="num">Uniq</th><th class="num">R/C</th></tr></thead><tbody>
+  ${cur.rows.map(r=>`<tr><td><span class="pn">${esc(r.page)}</span><span class="sl">${esc(r.sub)}</span></td><td class="num">${r.vid}</td><td class="num ${esc(r.tone)}">${esc(r.views)}</td><td class="num">${esc(r.uniq)}</td><td class="num">${esc(r.rc)}</td></tr>`).join('')}
+  </tbody></table>`;
+}
 function renderAds(id,a){
   document.getElementById(id).innerHTML=`<div class="ct"><h2>${esc(a.title)}</h2><span class="pill">${esc(a.pill)}</span></div>
   <div class="sum"><span>${esc(a.leftSummary)}</span><span class="c-green">${esc(a.rightSummary)}</span></div>
@@ -95,12 +111,11 @@ function renderAds(id,a){
   </tbody></table><div class="note">${esc(a.note)}</div>`;
 }
 function render(d){
-  SYNC_DT=new Date(d.syncedAtUtc);
+  DATA=d;SYNC_DT=new Date(d.syncedAtUtc);
   document.getElementById('sync-label').textContent=d.syncedLabel;
   document.getElementById('kpis').innerHTML=d.kpis.map(k=>`<div class="kb"><div class="kl">${esc(k.label)}</div><div class="kv c-${esc(k.color)}">${esc(k.value)}</div><div class="ks">${esc(k.sub)}</div></div>`).join('');
   document.getElementById('ai-box').innerHTML=d.aiAccounts.map(a=>`<div class="aig"><div class="aih"><span class="ain">${esc(a.name)}</span><span class="st-${esc(a.statusType)}">${esc(a.status)}</span></div>${a.bars.map(b=>`<div class="br"><div class="bm"><span>${esc(b.label)} · reset <span class="cd" data-r="${esc(b.resetUtc)}">...</span></span><strong class="${b.remain===0?'c-red':''}">Còn ${String(b.remain).replace('.',',')}%</strong></div><div class="tr"><div class="fl bg-${esc(b.color)}" style="width:${b.remain}%"></div></div></div>`).join('')}</div>`).join('');
-  const v=d.videos;
-  document.getElementById('vid-card').innerHTML=`<div class="ct"><h2>${esc(v.title)}</h2><span class="pill">${esc(v.pill)}</span></div><table><thead><tr><th>Fanpage</th><th class="num">Vid</th><th class="num">Views</th><th class="num">Uniq</th><th class="num">R/C</th></tr></thead><tbody>${v.rows.map(r=>`<tr><td><span class="pn">${esc(r.page)}</span><span class="sl">${esc(r.sub)}</span></td><td class="num">${r.vid}</td><td class="num ${esc(r.tone)}">${esc(r.views)}</td><td class="num">${esc(r.uniq)}</td><td class="num">${esc(r.rc)}</td></tr>`).join('')}</tbody></table>`;
+  renderVid(d);
   renderAds('glx-card',d.adsGalaxy);
   renderAds('sonn-card',d.adsSonn);
   tick();
@@ -112,7 +127,7 @@ function tick(){
   document.getElementById('sync-ago').textContent=dm<1?'vừa xong':dm<60?`${dm} phút trước`:`${Math.floor(dm/60)}h ${dm%60}p trước`;
   document.querySelectorAll('.cd[data-r]').forEach(el=>el.textContent=cd(new Date(el.dataset.r)-now));
 }
-async function loadData(spin){
+async function loadData(){
   try{
     const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});
     if(r.ok) render(await r.json());
