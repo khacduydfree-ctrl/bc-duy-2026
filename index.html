@@ -4,63 +4,193 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Báo Cáo Duy">
-<meta name="theme-color" content="#0b0f17">
-<title>Báo Cáo Điều Hành · Mobile</title>
+<meta name="theme-color" content="#f3f6fb">
+<title>Báo Cáo Điều Hành · Duy</title>
 <style>
-:root{--bg:#0b0f17;--card:#131a26;--card2:#192233;--bd:rgba(255,255,255,.08);--tx:#f3f6fc;--mt:#8e9cb5;--green:#22c55e;--amber:#f59e0b;--red:#ef4444;--blue:#3b82f6;--cyan:#06b6d4}
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --soft:#f8fafc;
+  --soft2:#f1f5f9;
+  --bd:#e2e8f0;
+  --tx:#0f172a;
+  --tx2:#334155;
+  --mt:#64748b;
+  --green:#059669;--green-bg:#ecfdf5;--green-bd:#a7f3d0;
+  --amber:#d97706;--amber-bg:#fffbeb;--amber-bd:#fde68a;
+  --red:#dc2626;--red-bg:#fef2f2;--red-bd:#fecaca;
+  --blue:#2563eb;--blue-bg:#eff6ff;--blue-bd:#bfdbfe;
+  --teal:#0d9488;--teal-bg:#f0fdfa;--teal-bd:#99f6e4;
+  --indigo:#4f46e5;--indigo-bg:#eef2ff;
+}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);padding:max(12px,env(safe-area-inset-top)) 12px max(24px,env(safe-area-inset-bottom));line-height:1.4;-webkit-font-smoothing:antialiased}
-.wrap{max-width:430px;margin:0 auto;display:flex;flex-direction:column;gap:11px}
-.top{display:flex;justify-content:space-between;align-items:center}
-.top h1{font-size:17px;font-weight:800;display:flex;align-items:center;gap:7px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:p 2s infinite;display:inline-block}
-@keyframes p{0%{box-shadow:0 0 0 0 rgba(34,197,94,.65)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
-.subm{font-size:10.5px;color:var(--mt);margin-top:2px}
-.btn{background:var(--card2);color:var(--cyan);border:1px solid rgba(6,182,212,.35);border-radius:10px;padding:6px 10px;font-size:11.5px;font-weight:600;cursor:pointer}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--tx);
+  padding:max(12px,env(safe-area-inset-top)) 12px max(28px,env(safe-area-inset-bottom));
+  line-height:1.42;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+
+/* Header */
+.top{
+  display:flex;justify-content:space-between;align-items:center;
+  background:var(--card);border:1px solid var(--bd);border-radius:16px;
+  padding:12px 14px;box-shadow:0 2px 8px rgba(15,23,42,.04);
+}
+.top h1{font-size:16.5px;font-weight:800;letter-spacing:-.2px;display:flex;align-items:center;gap:8px;color:var(--tx)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green);animation:pulse 2s infinite;display:inline-block;flex-shrink:0}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(5,150,105,.55)}70%{box-shadow:0 0 0 7px rgba(5,150,105,0)}100%{box-shadow:0 0 0 0 rgba(5,150,105,0)}}
+.subm{font-size:11px;color:var(--mt);margin-top:2px}
+.subm strong{color:var(--tx2);font-weight:700}
+.btn{
+  background:var(--blue-bg);color:var(--blue);border:1px solid var(--blue-bd);
+  border-radius:10px;padding:7px 11px;font-size:12px;font-weight:700;cursor:pointer;
+  white-space:nowrap;
+}
 .btn:active{transform:scale(.96)}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:4px}
-.tb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:600;padding:7px 4px;border-radius:9px;cursor:pointer}
-.tb.on{background:var(--blue);color:#fff}
-.subtabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:var(--card2);border-radius:10px;padding:3px;margin-bottom:9px}
-.stb{background:0;border:0;color:var(--mt);font-size:11px;font-weight:600;padding:6px 4px;border-radius:8px;cursor:pointer}
-.stb.on{background:rgba(6,182,212,.22);color:var(--cyan);border:1px solid rgba(6,182,212,.35)}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.kb{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:10px 9px}
-.kl{font-size:9.5px;color:var(--mt);text-transform:uppercase;letter-spacing:.3px}
-.kv{font-size:17px;font-weight:800;margin-top:3px;font-variant-numeric:tabular-nums}
-.ks{font-size:10px;color:var(--mt);margin-top:2px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:13px}
+
+/* Nav tabs */
+.tabs{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:5px;
+  background:var(--card);border:1px solid var(--bd);border-radius:13px;padding:4px;
+  box-shadow:0 1px 4px rgba(15,23,42,.03);
+}
+.tb{background:0;border:0;color:var(--mt);font-size:12px;font-weight:700;padding:8px 4px;border-radius:9px;cursor:pointer;transition:.15s}
+.tb.on{background:var(--blue);color:#fff;box-shadow:0 2px 6px rgba(37,99,235,.28)}
+
+/* Card base */
+.card{
+  background:var(--card);border:1px solid var(--bd);border-radius:16px;
+  padding:14px;box-shadow:0 2px 10px rgba(15,23,42,.04);
+}
 .card.hide{display:none}
-.ct{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.ct h2{font-size:13.5px;font-weight:700}
-.pill{font-size:10px;color:var(--mt);background:var(--card2);padding:2px 8px;border-radius:999px;font-weight:600}
-.aig{background:var(--card2);border-radius:12px;padding:10px;margin-bottom:8px}
-.aig:last-child{margin-bottom:0}
-.aih{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px}
-.ain{font-size:12.5px;font-weight:700}
-.st-ok{font-size:10.5px;color:var(--green);font-weight:600}
-.st-warn{font-size:10.5px;color:var(--amber);font-weight:600}
-.st-err{font-size:10.5px;color:var(--red);font-weight:600}
-.br{margin-top:6px}
-.bm{display:flex;justify-content:space-between;font-size:11px;color:var(--mt);margin-bottom:3px;gap:6px}
-.bm strong{color:var(--tx);white-space:nowrap}
-.cd{color:var(--cyan);font-variant-numeric:tabular-nums}
-.tr{height:6px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden}
-.fl{height:100%;border-radius:999px}
-.c-green{color:var(--green)}.c-cyan{color:var(--cyan)}.c-blue{color:var(--blue)}.c-amber{color:var(--amber)}.c-red{color:var(--red)}
+.ct{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.ct-l{display:flex;align-items:center;gap:8px;min-width:0}
+.sec-ico{
+  width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+  font-size:14px;flex-shrink:0;
+}
+.ico-ai{background:var(--indigo-bg)}
+.ico-vid{background:var(--blue-bg)}
+.ico-glx{background:var(--teal-bg)}
+.ico-sonn{background:var(--blue-bg)}
+.ct h2{font-size:14.5px;font-weight:800;color:var(--tx);letter-spacing:-.15px}
+.ct-sub{font-size:10.5px;color:var(--mt);font-weight:500}
+.pill{
+  font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;
+  background:var(--soft2);color:var(--tx2);white-space:nowrap;flex-shrink:0;
+}
+.pill-teal{background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-bd)}
+.pill-blue{background:var(--blue-bg);color:var(--blue);border:1px solid var(--blue-bd)}
+
+/* Section 1: AI Accounts */
+.ai-list{display:flex;flex-direction:column;gap:9px}
+.aig{
+  background:var(--soft);border:1px solid var(--bd);border-radius:12px;padding:10px 11px;
+}
+.aih{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ain{font-size:13px;font-weight:700;color:var(--tx)}
+.ain-sub{font-size:10.5px;color:var(--mt);font-weight:500;display:block}
+.badge{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.st-ok{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
+.st-warn{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd)}
+.st-err{background:var(--red-bg);color:var(--red);border:1px solid var(--red-bd)}
+.br{margin-top:7px}
+.bm{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:var(--mt);margin-bottom:4px;gap:6px}
+.bm strong{color:var(--tx);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cd{color:var(--blue);font-weight:600;font-variant-numeric:tabular-nums}
+.tr{height:7px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+.fl{height:100%;border-radius:999px;transition:width .3s}
 .bg-green{background:var(--green)}.bg-amber{background:var(--amber)}.bg-red{background:var(--red)}
-table{width:100%;border-collapse:collapse;font-size:11.5px}
-th{text-align:left;color:var(--mt);font-weight:600;font-size:10px;padding:0 4px 7px;border-bottom:1px solid var(--bd)}
-td{padding:7px 4px;border-bottom:1px solid rgba(255,255,255,.05);vertical-align:middle}
+.c-green{color:var(--green)!important}.c-amber{color:var(--amber)!important}.c-red{color:var(--red)!important}.c-blue{color:var(--blue)!important}.c-mt{color:var(--mt)!important}
+
+/* Section 2: Videos */
+.subtabs{
+  display:grid;grid-template-columns:1fr 1fr;gap:5px;
+  background:var(--soft2);border-radius:10px;padding:3px;margin-bottom:10px;
+}
+.stb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:700;padding:7px 6px;border-radius:8px;cursor:pointer}
+.stb.on{background:var(--card);color:var(--blue);box-shadow:0 1px 3px rgba(15,23,42,.08)}
+.v-list{display:flex;flex-direction:column}
+.v-row{
+  display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;
+  padding:8px 2px;border-bottom:1px solid var(--soft2);
+}
+.v-row:last-child{border-bottom:none}
+.v-name{font-size:12.5px;font-weight:700;color:var(--tx)}
+.v-sub{font-size:10.5px;color:var(--mt);margin-top:1px;line-height:1.35}
+.v-bar-wrap{height:4px;background:var(--soft2);border-radius:999px;margin-top:5px;overflow:hidden}
+.v-bar{height:100%;border-radius:999px;background:var(--blue)}
+.v-bar.hi{background:var(--green)}
+.v-bar.lo{background:var(--amber)}
+.v-bar.bad{background:var(--red)}
+.v-cnt{
+  font-size:11px;font-weight:700;color:var(--tx2);background:var(--soft2);
+  padding:2px 7px;border-radius:7px;white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.v-stat{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.v-views{font-size:13.5px;font-weight:800;color:var(--tx)}
+.v-views.hi{color:var(--green)}.v-views.lo{color:var(--amber)}.v-views.bad{color:var(--red)}.v-views.muted{color:var(--mt);font-weight:600}
+.v-uniq{font-size:10px;color:var(--mt)}
+
+/* Section 3: Ads Galaxy & SONN */
+.ads-card-glx{border-top:3px solid var(--teal)}
+.ads-card-sonn{border-top:3px solid var(--blue)}
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:10px}
+.day-box{
+  background:var(--soft);border:1px solid var(--bd);border-radius:12px;
+  padding:10px;display:flex;flex-direction:column;gap:7px;
+}
+.day-box.today{background:#f8fbff;border-color:#cbd5e1}
+.day-hd{
+  display:flex;justify-content:space-between;align-items:center;gap:4px;
+  font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;color:var(--mt);
+  border-bottom:1px solid var(--bd);padding-bottom:5px;
+}
+.day-box.today .day-hd{color:var(--blue)}
+.day-time{font-size:9.5px;font-weight:600;color:var(--mt);text-transform:none;letter-spacing:0}
+.m-row{display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.m-lbl{font-size:11px;color:var(--mt);font-weight:600}
+.m-val{font-size:14.5px;font-weight:800;color:var(--tx);font-variant-numeric:tabular-nums}
+.m-val.sm{font-size:12.5px}
+.m-cpm{font-size:10.5px;color:var(--tx2);font-weight:600;text-align:right;margin-top:-3px}
+
+/* Anomaly box */
+.anom{
+  border-radius:9px;padding:7px 8px;font-size:10.8px;line-height:1.38;margin-top:auto;
+}
+.anom-ttl{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.25px;margin-bottom:2px;display:block}
+.anom-ok{background:var(--green-bg);border:1px solid var(--green-bd);color:#065f46}
+.anom-warn{background:var(--amber-bg);border:1px solid var(--amber-bd);color:#92400e}
+.anom-bad{background:var(--red-bg);border:1px solid var(--red-bd);color:#991b1b}
+.anom-info{background:var(--soft2);border:1px solid var(--bd);color:var(--tx2)}
+
+/* Collapsible campaign table */
+details.camp-det{border-top:1px dashed var(--bd);padding-top:8px}
+details.camp-det summary{
+  list-style:none;cursor:pointer;font-size:11.5px;font-weight:700;color:var(--blue);
+  display:flex;justify-content:space-between;align-items:center;padding:2px 0;
+}
+details.camp-det summary::-webkit-details-marker{display:none}
+details.camp-det[open] summary .chev{transform:rotate(180deg)}
+.chev{transition:transform .15s;display:inline-block}
+table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:8px}
+th{text-align:left;color:var(--mt);font-weight:700;font-size:10px;padding:0 4px 6px;border-bottom:1px solid var(--bd)}
+td{padding:7px 4px;border-bottom:1px solid var(--soft2);vertical-align:middle}
 tr:last-child td{border-bottom:none}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pn{font-weight:600}.sl{font-size:10px;color:var(--mt);display:block;margin-top:1px}
-.hi{color:var(--green);font-weight:700}.lo{color:var(--amber);font-weight:600}.bad{color:var(--red);font-weight:600}.muted{color:var(--mt)}
-.sum{display:flex;justify-content:space-between;background:var(--card2);border-radius:10px;padding:8px 10px;margin-bottom:8px;font-size:11.5px;font-weight:600}
-.note{font-size:10px;color:var(--mt);margin-top:7px;line-height:1.45}
-.ft{text-align:center;font-size:10px;color:var(--mt);padding:4px 0 8px}
+.pn{font-weight:700;color:var(--tx)}.sl{font-size:10px;color:var(--mt);display:block;margin-top:1px}
+.hi{color:var(--green);font-weight:700}.lo{color:var(--amber);font-weight:700}.bad{color:var(--red);font-weight:700}.muted{color:var(--mt)}
+.inbox-bar{
+  margin-top:8px;background:var(--soft2);border-radius:9px;padding:7px 10px;
+  font-size:11px;color:var(--tx2);line-height:1.4;
+}
+.ft{text-align:center;font-size:10.5px;color:var(--mt);padding:4px 0 8px}
 </style>
 </head>
 <body>
@@ -68,65 +198,208 @@ tr:last-child td{border-bottom:none}
   <div class="top">
     <div>
       <h1><span class="dot"></span> Báo Cáo Điều Hành</h1>
-      <div class="subm">Đồng bộ: <strong id="sync-label" style="color:var(--tx)">Đang tải...</strong> (<span id="sync-ago">...</span>)</div>
+      <div class="subm">Đồng bộ: <strong id="sync-label">Đang tải...</strong> · <span id="sync-ago">...</span> · <span id="clk">--:--:--</span></div>
     </div>
     <button class="btn" onclick="loadData()">↻ Tải lại</button>
   </div>
+
   <div class="tabs">
-    <button class="tb on" onclick="fil('all',this)">Tất cả</button>
-    <button class="tb" onclick="fil('ai',this)">AI</button>
-    <button class="tb" onclick="fil('video',this)">Video</button>
-    <button class="tb" onclick="fil('ads',this)">Ads & Mess</button>
+    <button class="tb on" onclick="fil('all',this)">Trang chủ</button>
+    <button class="tb" onclick="fil('ai',this)">Tài khoản AI</button>
+    <button class="tb" onclick="fil('video',this)">View Page</button>
+    <button class="tb" onclick="fil('ads',this)">Ads</button>
   </div>
-  <div class="kpis" id="kpis"></div>
-  <div class="card" data-s="ai"><div class="ct"><h2>⚡ Hạn mức AI còn lại</h2><span class="pill" id="clk">--:--:--</span></div><div id="ai-box"></div></div>
+
+  <!-- 1. AI Accounts -->
+  <div class="card" data-s="ai">
+    <div class="ct">
+      <div class="ct-l">
+        <div class="sec-ico ico-ai">⚡</div>
+        <div>
+          <h2>1. Tình hình Tài khoản AI</h2>
+          <div class="ct-sub">Hạn mức còn lại &amp; đếm ngược reset</div>
+        </div>
+      </div>
+      <span class="pill" id="ai-pill">4 tài khoản</span>
+    </div>
+    <div class="ai-list" id="ai-box"></div>
+  </div>
+
+  <!-- 2. Video Views by Page -->
   <div class="card" data-s="video" id="vid-card"></div>
-  <div class="card" data-s="ads" id="glx-card"></div>
-  <div class="card" data-s="ads" id="sonn-card"></div>
-  <div class="ft">Tự làm mới giao diện mỗi 60 giây · Tự kéo số mới mỗi 1 tiếng (08:00–22:00)</div>
+
+  <!-- 3. Ads Galaxy & SONN -->
+  <div class="card ads-card-glx" data-s="ads" id="glx-card"></div>
+  <div class="card ads-card-sonn" data-s="ads" id="sonn-card"></div>
+
+  <div class="ft">Tự làm mới hiển thị mỗi 60 giây · Tự cập nhật số liệu mỗi 1 tiếng (08:00–22:00)</div>
 </div>
+
 <script>
-let SYNC_DT=new Date(),DATA=null,VID_TAB='today';
+let SYNC_DT=new Date(),DATA=null,VID_TAB='yesterday';
 const esc=s=>String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-function fil(s,b){document.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.card[data-s]').forEach(c=>c.classList.toggle('hide',s!=='all'&&c.dataset.s!==s))}
-function cd(ms){if(ms<=0)return'Đã reset';const t=Math.floor(ms/1e3),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;return d>0?`còn ${d}n ${h}h`:`còn ${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`}
+const parseNum=s=>Number(String(s??'0').replace(/[^\d]/g,''))||0;
+
+function fil(s,b){
+  document.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');
+  document.querySelectorAll('.card[data-s]').forEach(c=>c.classList.toggle('hide',s!=='all'&&c.dataset.s!==s));
+}
+function cd(ms){
+  if(isNaN(ms))return'chưa bắt đầu';
+  if(ms<=0)return'Đã reset';
+  const t=Math.floor(ms/1e3),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;
+  return d>0?`còn ${d}n ${h}h`:`còn ${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`;
+}
 function setVidTab(tab){VID_TAB=tab;if(DATA)renderVid(DATA);}
+
+function renderAI(d){
+  const list=d.aiAccounts||[];
+  document.getElementById('ai-pill').textContent=`${list.length} tài khoản`;
+  document.getElementById('ai-box').innerHTML=list.map(a=>`
+    <div class="aig">
+      <div class="aih">
+        <div>
+          <span class="ain">${esc(a.name)}</span>
+          ${a.accountId?`<span class="ain-sub">${esc(a.accountId)}</span>`:''}
+        </div>
+        <span class="badge st-${esc(a.statusType||'ok')}">${esc(a.status)}</span>
+      </div>
+      ${(a.bars||[]).map(b=>`
+        <div class="br">
+          <div class="bm">
+            <span>${esc(b.label)}${b.resetUtc?` · reset <span class="cd" data-r="${esc(b.resetUtc)}">...</span>`:' · chưa bắt đầu chu kỳ'}</span>
+            <strong class="${b.remain===0?'c-red':b.remain<35?'c-amber':'c-green'}">Còn ${String(b.remain).replace('.',',')}%</strong>
+          </div>
+          <div class="tr"><div class="fl bg-${esc(b.color)}" style="width:${Math.max(0,Math.min(100,b.remain))}%"></div></div>
+        </div>
+      `).join('')}
+    </div>
+  `).join('');
+}
+
 function renderVid(d){
-  const vt=d.videosToday||d.videos, vy=d.videosYesterday||d.videos;
+  const vt=d.videosToday||{label:'Hôm nay',pill:'0 bài',rows:[]};
+  const vy=d.videosYesterday||{label:'Hôm qua',pill:'0 bài',rows:[]};
   const cur=VID_TAB==='today'?vt:vy;
-  document.getElementById('vid-card').innerHTML=`<div class="ct"><h2>🎬 Video các Fanpage</h2><span class="pill">${esc(cur.pill)}</span></div>
-  <div class="subtabs">
-    <button class="stb ${VID_TAB==='today'?'on':''}" onclick="setVidTab('today')">${esc(vt.label||'Hôm nay')}</button>
-    <button class="stb ${VID_TAB==='yesterday'?'on':''}" onclick="setVidTab('yesterday')">${esc(vy.label||'Hôm qua')}</button>
-  </div>
-  <table><thead><tr><th>Fanpage</th><th class="num">Vid</th><th class="num">Views</th><th class="num">Uniq</th><th class="num">R/C</th></tr></thead><tbody>
-  ${cur.rows.map(r=>`<tr><td><span class="pn">${esc(r.page)}</span><span class="sl">${esc(r.sub)}</span></td><td class="num">${r.vid}</td><td class="num ${esc(r.tone)}">${esc(r.views)}</td><td class="num">${esc(r.uniq)}</td><td class="num">${esc(r.rc)}</td></tr>`).join('')}
-  </tbody></table>`;
+  const maxV=Math.max(1,...(cur.rows||[]).map(r=>parseNum(r.views)));
+  document.getElementById('vid-card').innerHTML=`
+    <div class="ct">
+      <div class="ct-l">
+        <div class="sec-ico ico-vid">🎬</div>
+        <div>
+          <h2>2. View Bài viết / Fanpage</h2>
+          <div class="ct-sub">${esc(cur.label)} · 7 trang đang xây</div>
+        </div>
+      </div>
+      <span class="pill pill-blue">${esc(cur.pill)}</span>
+    </div>
+    <div class="subtabs">
+      <button class="stb ${VID_TAB==='today'?'on':''}" onclick="setVidTab('today')">${esc(vt.label||'Hôm nay')}</button>
+      <button class="stb ${VID_TAB==='yesterday'?'on':''}" onclick="setVidTab('yesterday')">${esc(vy.label||'Hôm qua')}</button>
+    </div>
+    <div class="v-list">
+      ${(cur.rows||[]).map(r=>{
+        const v=parseNum(r.views);
+        const pct=v>0?Math.max(4,Math.round(v/maxV*100)):0;
+        return `<div class="v-row">
+          <div style="min-width:0">
+            <div class="v-name">${esc(r.page)}</div>
+            <div class="v-sub">${esc(r.sub)}</div>
+            ${v>0?`<div class="v-bar-wrap"><div class="v-bar ${esc(r.tone||'')}" style="width:${pct}%"></div></div>`:''}
+          </div>
+          <span class="v-cnt">${r.vid} bài</span>
+          <div class="v-stat">
+            <div class="v-views ${esc(r.tone||'')}">${esc(r.views)}</div>
+            <div class="v-uniq">${v>0?`${esc(r.uniq)} uniq`:'—'}</div>
+          </div>
+        </div>`;
+      }).join('')}
+    </div>
+  `;
 }
-function renderAds(id,a){
-  document.getElementById(id).innerHTML=`<div class="ct"><h2>${esc(a.title)}</h2><span class="pill">${esc(a.pill)}</span></div>
-  <div class="sum"><span>${esc(a.leftSummary)}</span><span class="c-green">${esc(a.rightSummary)}</span></div>
-  <table><thead><tr><th>${esc(a.col1||'Chiến dịch')}</th><th class="num">${esc(a.col2||'Chi tiêu')}</th><th class="num">Mess</th><th class="num">CP/KQ</th></tr></thead><tbody>
-  ${a.rows.map(r=>`<tr><td><span class="pn ${r.tone==='muted'?'muted':''}">${esc(r.name)}</span>${r.sub?`<span class="sl">${esc(r.sub)}</span>`:''}</td><td class="num ${r.tone==='muted'?'muted':''}">${esc(r.spend)}</td><td class="num ${esc(r.tone)}">${esc(r.mess)}</td><td class="num ${esc(r.tone)}">${esc(r.cpm)}</td></tr>`).join('')}
-  </tbody></table><div class="note">${esc(a.note)}</div>`;
+
+function renderDayCol(title,isToday,box){
+  const b=box||{};
+  const lvl=b.anomalyLevel||'info';
+  const aTtl=lvl==='ok'?'✅ Trạng thái':lvl==='bad'?'🚨 Bất thường':lvl==='warn'?'⚠️ Lưu ý':'ℹ️ Trạng thái';
+  const valCls=String(b.mess||'').includes('Chưa')?'sm c-mt':'';
+  return `
+    <div class="day-box ${isToday?'today':''}">
+      <div class="day-hd">
+        <span>${title}</span>
+        ${b.dateLabel?`<span class="day-time">${esc(b.dateLabel)}</span>`:''}
+      </div>
+      <div class="m-row"><span class="m-lbl">Số Mess</span><span class="m-val ${valCls}">${esc(b.mess||'—')}</span></div>
+      <div class="m-row"><span class="m-lbl">Chi phí</span><span class="m-val ${valCls}">${esc(b.spend||'—')}</span></div>
+      ${b.cpm&&b.cpm!=='—'?`<div class="m-cpm">TB: ${esc(b.cpm)}</div>`:''}
+      <div class="anom anom-${esc(lvl)}">
+        <span class="anom-ttl">${aTtl}</span>
+        ${esc(b.anomaly||'Không có điểm bất thường.')}
+      </div>
+    </div>
+  `;
 }
+
+function renderAds(id,a,theme){
+  if(!a)return;
+  const isGlx=theme==='glx';
+  const camps=a.activeCamps!=null?`${a.activeCamps} camp đang chạy`:(a.pill||'');
+  document.getElementById(id).innerHTML=`
+    <div class="ct">
+      <div class="ct-l">
+        <div class="sec-ico ${isGlx?'ico-glx':'ico-sonn'}">${isGlx?'🏋️':'📣'}</div>
+        <div>
+          <h2>${esc(a.shortTitle||a.title)}</h2>
+          <div class="ct-sub">${esc(a.accountSub||'')}</div>
+        </div>
+      </div>
+      <span class="pill ${isGlx?'pill-teal':'pill-blue'}">${esc(camps)}</span>
+    </div>
+    <div class="cmp-grid">
+      ${renderDayCol('Hôm qua',false,a.yesterday)}
+      ${renderDayCol('Hôm nay',true,a.today)}
+    </div>
+    ${a.inboxSummary?`<div class="inbox-bar">💬 <strong>Inbox Page:</strong> ${esc(a.inboxSummary)}</div>`:''}
+    ${(a.rows&&a.rows.length)?`
+      <details class="camp-det">
+        <summary><span>Xem chi tiết ${a.rows.length} chiến dịch (${esc(a.detailLabel||'mốc gần nhất')})</span><span class="chev">▾</span></summary>
+        <table>
+          <thead><tr><th>Chiến dịch</th><th class="num">Chi tiêu</th><th class="num">Mess</th><th class="num">CP/Mess</th></tr></thead>
+          <tbody>
+            ${a.rows.map(r=>`<tr>
+              <td><span class="pn ${r.tone==='muted'?'muted':''}">${esc(r.name)}</span>${r.sub?`<span class="sl">${esc(r.sub)}</span>`:''}</td>
+              <td class="num ${r.tone==='muted'?'muted':''}">${esc(r.spend)}</td>
+              <td class="num ${esc(r.tone||'')}">${esc(r.mess)}</td>
+              <td class="num ${esc(r.tone||'')}">${esc(r.cpm)}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>
+      </details>
+    `:''}
+  `;
+}
+
 function render(d){
   DATA=d;SYNC_DT=new Date(d.syncedAtUtc);
   document.getElementById('sync-label').textContent=d.syncedLabel;
-  document.getElementById('kpis').innerHTML=d.kpis.map(k=>`<div class="kb"><div class="kl">${esc(k.label)}</div><div class="kv c-${esc(k.color)}">${esc(k.value)}</div><div class="ks">${esc(k.sub)}</div></div>`).join('');
-  document.getElementById('ai-box').innerHTML=d.aiAccounts.map(a=>`<div class="aig"><div class="aih"><span class="ain">${esc(a.name)}</span><span class="st-${esc(a.statusType)}">${esc(a.status)}</span></div>${a.bars.map(b=>`<div class="br"><div class="bm"><span>${esc(b.label)} · reset <span class="cd" data-r="${esc(b.resetUtc)}">...</span></span><strong class="${b.remain===0?'c-red':''}">Còn ${String(b.remain).replace('.',',')}%</strong></div><div class="tr"><div class="fl bg-${esc(b.color)}" style="width:${b.remain}%"></div></div></div>`).join('')}</div>`).join('');
+  const todayHasVid=(d.videosToday&&d.videosToday.rows||[]).some(r=>r.vid>0);
+  if(!window._vidTabInit){VID_TAB=todayHasVid?'today':'yesterday';window._vidTabInit=true;}
+  renderAI(d);
   renderVid(d);
-  renderAds('glx-card',d.adsGalaxy);
-  renderAds('sonn-card',d.adsSonn);
+  renderAds('glx-card',d.adsGalaxy,'glx');
+  renderAds('sonn-card',d.adsSonn,'sonn');
   tick();
 }
+
 function tick(){
   const now=new Date();
   document.getElementById('clk').textContent=new Intl.DateTimeFormat('vi-VN',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(now);
   const dm=Math.max(0,Math.floor((now-SYNC_DT)/6e4));
-  document.getElementById('sync-ago').textContent=dm<1?'vừa xong':dm<60?`${dm} phút trước`:`${Math.floor(dm/60)}h ${dm%60}p trước`;
+  document.getElementById('sync-ago').textContent=dm<1?'vừa xong':dm<60?`${dm}p trước`:`${Math.floor(dm/60)}h ${dm%60}p trước`;
   document.querySelectorAll('.cd[data-r]').forEach(el=>el.textContent=cd(new Date(el.dataset.r)-now));
 }
+
 async function loadData(){
   try{
     const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});
