@@ -60,7 +60,7 @@ body{
   background:var(--card);border:1px solid var(--bd);border-radius:13px;padding:4px;
   box-shadow:0 1px 4px rgba(15,23,42,.03);
 }
-.tb{background:0;border:0;color:var(--mt);font-size:12px;font-weight:700;padding:8px 4px;border-radius:9px;cursor:pointer;transition:.15s}
+.tb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:700;padding:8px 3px;border-radius:9px;cursor:pointer;transition:.15s}
 .tb.on{background:var(--blue);color:#fff;box-shadow:0 2px 6px rgba(37,99,235,.28)}
 
 /* Card base */
@@ -76,7 +76,7 @@ body{
   font-size:14px;flex-shrink:0;
 }
 .ico-ai{background:var(--indigo-bg)}
-.ico-vid{background:var(--blue-bg)}
+.ico-pg{background:var(--blue-bg)}
 .ico-glx{background:var(--teal-bg)}
 .ico-sonn{background:var(--blue-bg)}
 .ct h2{font-size:14.5px;font-weight:800;color:var(--tx);letter-spacing:-.15px}
@@ -109,34 +109,23 @@ body{
 .bg-green{background:var(--green)}.bg-amber{background:var(--amber)}.bg-red{background:var(--red)}
 .c-green{color:var(--green)!important}.c-amber{color:var(--amber)!important}.c-red{color:var(--red)!important}.c-blue{color:var(--blue)!important}.c-mt{color:var(--mt)!important}
 
-/* Section 2: Videos */
+/* Section 2: Page Metrics */
 .subtabs{
   display:grid;grid-template-columns:1fr 1fr;gap:5px;
   background:var(--soft2);border-radius:10px;padding:3px;margin-bottom:10px;
 }
 .stb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:700;padding:7px 6px;border-radius:8px;cursor:pointer}
 .stb.on{background:var(--card);color:var(--blue);box-shadow:0 1px 3px rgba(15,23,42,.08)}
-.v-list{display:flex;flex-direction:column}
-.v-row{
-  display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;
-  padding:8px 2px;border-bottom:1px solid var(--soft2);
+.pg-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:10px}
+.pg-k{background:var(--soft);border:1px solid var(--bd);border-radius:10px;padding:8px 9px;text-align:center}
+.pg-kl{font-size:10px;color:var(--mt);font-weight:700;text-transform:uppercase;letter-spacing:.2px}
+.pg-kv{font-size:15px;font-weight:800;color:var(--tx);margin-top:2px;font-variant-numeric:tabular-nums}
+.f-pill{
+  display:inline-block;padding:2px 6px;border-radius:6px;font-size:11px;font-weight:700;
+  font-variant-numeric:tabular-nums;
 }
-.v-row:last-child{border-bottom:none}
-.v-name{font-size:12.5px;font-weight:700;color:var(--tx)}
-.v-sub{font-size:10.5px;color:var(--mt);margin-top:1px;line-height:1.35}
-.v-bar-wrap{height:4px;background:var(--soft2);border-radius:999px;margin-top:5px;overflow:hidden}
-.v-bar{height:100%;border-radius:999px;background:var(--blue)}
-.v-bar.hi{background:var(--green)}
-.v-bar.lo{background:var(--amber)}
-.v-bar.bad{background:var(--red)}
-.v-cnt{
-  font-size:11px;font-weight:700;color:var(--tx2);background:var(--soft2);
-  padding:2px 7px;border-radius:7px;white-space:nowrap;font-variant-numeric:tabular-nums;
-}
-.v-stat{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.v-views{font-size:13.5px;font-weight:800;color:var(--tx)}
-.v-views.hi{color:var(--green)}.v-views.lo{color:var(--amber)}.v-views.bad{color:var(--red)}.v-views.muted{color:var(--mt);font-weight:600}
-.v-uniq{font-size:10px;color:var(--mt)}
+.f-pos{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
+.f-zero{background:var(--soft2);color:var(--mt)}
 
 /* Section 3: Ads Galaxy & SONN */
 .ads-card-glx{border-top:3px solid var(--teal)}
@@ -170,7 +159,7 @@ body{
 .anom-bad{background:var(--red-bg);border:1px solid var(--red-bd);color:#991b1b}
 .anom-info{background:var(--soft2);border:1px solid var(--bd);color:var(--tx2)}
 
-/* Collapsible campaign table */
+/* Collapsible campaign table & generic tables */
 details.camp-det{border-top:1px dashed var(--bd);padding-top:8px}
 details.camp-det summary{
   list-style:none;cursor:pointer;font-size:11.5px;font-weight:700;color:var(--blue);
@@ -179,9 +168,9 @@ details.camp-det summary{
 details.camp-det summary::-webkit-details-marker{display:none}
 details.camp-det[open] summary .chev{transform:rotate(180deg)}
 .chev{transition:transform .15s;display:inline-block}
-table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:4px}
 th{text-align:left;color:var(--mt);font-weight:700;font-size:10px;padding:0 4px 6px;border-bottom:1px solid var(--bd)}
-td{padding:7px 4px;border-bottom:1px solid var(--soft2);vertical-align:middle}
+td{padding:8px 4px;border-bottom:1px solid var(--soft2);vertical-align:middle}
 tr:last-child td{border-bottom:none}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pn{font-weight:700;color:var(--tx)}.sl{font-size:10px;color:var(--mt);display:block;margin-top:1px}
@@ -206,7 +195,7 @@ tr:last-child td{border-bottom:none}
   <div class="tabs">
     <button class="tb on" onclick="fil('all',this)">Trang chủ</button>
     <button class="tb" onclick="fil('ai',this)">Tài khoản AI</button>
-    <button class="tb" onclick="fil('video',this)">View Page</button>
+    <button class="tb" onclick="fil('pages',this)">Chỉ số Page</button>
     <button class="tb" onclick="fil('ads',this)">Ads</button>
   </div>
 
@@ -225,8 +214,8 @@ tr:last-child td{border-bottom:none}
     <div class="ai-list" id="ai-box"></div>
   </div>
 
-  <!-- 2. Video Views by Page -->
-  <div class="card" data-s="video" id="vid-card"></div>
+  <!-- 2. Page Metrics -->
+  <div class="card" data-s="pages" id="pages-card"></div>
 
   <!-- 3. Ads Galaxy & SONN -->
   <div class="card ads-card-glx" data-s="ads" id="glx-card"></div>
@@ -236,9 +225,8 @@ tr:last-child td{border-bottom:none}
 </div>
 
 <script>
-let SYNC_DT=new Date(),DATA=null,VID_TAB='yesterday';
+let SYNC_DT=new Date(),DATA=null,PG_TAB='day';
 const esc=s=>String(s??'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-const parseNum=s=>Number(String(s??'0').replace(/[^\d]/g,''))||0;
 
 function fil(s,b){
   document.querySelectorAll('.tb').forEach(x=>x.classList.remove('on'));
@@ -251,7 +239,7 @@ function cd(ms){
   const t=Math.floor(ms/1e3),d=Math.floor(t/86400),h=Math.floor(t%86400/3600),m=Math.floor(t%3600/60),s=t%60;
   return d>0?`còn ${d}n ${h}h`:`còn ${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`;
 }
-function setVidTab(tab){VID_TAB=tab;if(DATA)renderVid(DATA);}
+function setPgTab(tab){PG_TAB=tab;if(DATA)renderPages(DATA);}
 
 function renderAI(d){
   const list=d.aiAccounts||[];
@@ -278,44 +266,45 @@ function renderAI(d){
   `).join('');
 }
 
-function renderVid(d){
-  const vt=d.videosToday||{label:'Hôm nay',pill:'0 bài',rows:[]};
-  const vy=d.videosYesterday||{label:'Hôm qua',pill:'0 bài',rows:[]};
-  const cur=VID_TAB==='today'?vt:vy;
-  const maxV=Math.max(1,...(cur.rows||[]).map(r=>parseNum(r.views)));
-  document.getElementById('vid-card').innerHTML=`
+function renderPages(d){
+  const pm=d.pageMetrics;
+  if(!pm)return;
+  const pd=pm.yesterday||{label:'Hôm qua',rows:[]};
+  const pw=pm.week||{label:'7 ngày qua',rows:[]};
+  const cur=PG_TAB==='day'?pd:pw;
+  document.getElementById('pages-card').innerHTML=`
     <div class="ct">
       <div class="ct-l">
-        <div class="sec-ico ico-vid">🎬</div>
+        <div class="sec-ico ico-pg">📊</div>
         <div>
-          <h2>2. View Bài viết / Fanpage</h2>
+          <h2>2. Chỉ số các Fanpage</h2>
           <div class="ct-sub">${esc(cur.label)} · 7 trang đang xây</div>
         </div>
       </div>
-      <span class="pill pill-blue">${esc(cur.pill)}</span>
+      <span class="pill pill-blue">${esc(pm.totalFollowersPill||'')}</span>
     </div>
     <div class="subtabs">
-      <button class="stb ${VID_TAB==='today'?'on':''}" onclick="setVidTab('today')">${esc(vt.label||'Hôm nay')}</button>
-      <button class="stb ${VID_TAB==='yesterday'?'on':''}" onclick="setVidTab('yesterday')">${esc(vy.label||'Hôm qua')}</button>
+      <button class="stb ${PG_TAB==='day'?'on':''}" onclick="setPgTab('day')">${esc(pd.tabLabel||'Hôm qua')}</button>
+      <button class="stb ${PG_TAB==='week'?'on':''}" onclick="setPgTab('week')">${esc(pw.tabLabel||'7 ngày qua')}</button>
     </div>
-    <div class="v-list">
-      ${(cur.rows||[]).map(r=>{
-        const v=parseNum(r.views);
-        const pct=v>0?Math.max(4,Math.round(v/maxV*100)):0;
-        return `<div class="v-row">
-          <div style="min-width:0">
-            <div class="v-name">${esc(r.page)}</div>
-            <div class="v-sub">${esc(r.sub)}</div>
-            ${v>0?`<div class="v-bar-wrap"><div class="v-bar ${esc(r.tone||'')}" style="width:${pct}%"></div></div>`:''}
-          </div>
-          <span class="v-cnt">${r.vid} bài</span>
-          <div class="v-stat">
-            <div class="v-views ${esc(r.tone||'')}">${esc(r.views)}</div>
-            <div class="v-uniq">${v>0?`${esc(r.uniq)} uniq`:'—'}</div>
-          </div>
-        </div>`;
-      }).join('')}
+    <div class="pg-kpis">
+      <div class="pg-k"><div class="pg-kl">Follow mới</div><div class="pg-kv c-green">${esc(cur.totalNewFollows||'0')}</div></div>
+      <div class="pg-k"><div class="pg-kl">Tiếp cận</div><div class="pg-kv c-blue">${esc(cur.totalReach||'0')}</div></div>
+      <div class="pg-k"><div class="pg-kl">Tương tác</div><div class="pg-kv">${esc(cur.totalEngage||'0')}</div></div>
     </div>
+    <table>
+      <thead><tr><th>Fanpage</th><th class="num">+Follow</th><th class="num">Tiếp cận</th><th class="num">Tương tác</th></tr></thead>
+      <tbody>
+        ${(cur.rows||[]).map(r=>`
+          <tr>
+            <td><span class="pn">${esc(r.page)}</span><span class="sl">${esc(r.followers)} followers</span></td>
+            <td class="num"><span class="f-pill ${r.newFollows>0?'f-pos':'f-zero'}">+${r.newFollows}</span></td>
+            <td class="num ${esc(r.tone||'')}">${esc(r.reach)}</td>
+            <td class="num">${esc(r.engage)}</td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
   `;
 }
 
@@ -383,10 +372,8 @@ function renderAds(id,a,theme){
 function render(d){
   DATA=d;SYNC_DT=new Date(d.syncedAtUtc);
   document.getElementById('sync-label').textContent=d.syncedLabel;
-  const todayHasVid=(d.videosToday&&d.videosToday.rows||[]).some(r=>r.vid>0);
-  if(!window._vidTabInit){VID_TAB=todayHasVid?'today':'yesterday';window._vidTabInit=true;}
   renderAI(d);
-  renderVid(d);
+  renderPages(d);
   renderAds('glx-card',d.adsGalaxy,'glx');
   renderAds('sonn-card',d.adsSonn,'sonn');
   tick();
