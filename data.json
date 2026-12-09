@@ -1,6 +1,6 @@
 {
-  "syncedAtUtc": "2026-12-09T05:02:00Z",
-  "syncedLabel": "09/12 · 12:02",
+  "syncedAtUtc": "2026-12-09T06:02:00Z",
+  "syncedLabel": "09/12 · 13:02",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
@@ -8,21 +8,17 @@
       "status": "Còn tốt",
       "statusType": "ok",
       "bars": [
-        { "label": "Gói 5 giờ", "resetUtc": "2026-12-09T05:59:02Z", "remain": 28.2, "color": "amber" },
-        { "label": "Gói tuần", "resetUtc": "2026-12-13T02:47:39Z", "remain": 31.9, "color": "amber" },
+        { "label": "Gói 5 giờ", "resetUtc": "2026-12-09T10:59:02Z", "remain": 99.0, "color": "green" },
+        { "label": "Gói tuần", "resetUtc": "2026-12-13T02:47:39Z", "remain": 33.8, "color": "amber" },
         { "label": "Claude & GPT chung (tuần)", "resetUtc": "2026-12-09T08:00:14Z", "remain": 50.0, "color": "green" }
       ]
     },
     {
       "name": "Google Gemini · Antigravity (TK 1)",
       "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "Hết gói tuần",
+      "status": "Tạm chưa kiểm tra được",
       "statusType": "warn",
-      "bars": [
-        { "label": "Gói 5 giờ", "resetUtc": "", "remain": 100, "color": "green" },
-        { "label": "Gói tuần", "resetUtc": "2026-12-13T02:50:20Z", "remain": 0, "color": "red" },
-        { "label": "Claude & GPT chung (tuần)", "resetUtc": "2026-12-09T05:07:15Z", "remain": 0, "color": "red" }
-      ]
+      "bars": []
     },
     {
       "name": "Codex / ChatGPT Plus",
@@ -30,7 +26,7 @@
       "status": "Hết gói tuần",
       "statusType": "warn",
       "bars": [
-        { "label": "Gói 5 giờ", "resetUtc": "2026-12-09T10:00:15Z", "remain": 100, "color": "green" },
+        { "label": "Gói 5 giờ", "resetUtc": "2026-12-09T11:01:28Z", "remain": 100, "color": "green" },
         { "label": "Gói tuần", "resetUtc": "2026-12-10T07:39:33Z", "remain": 0, "color": "red" }
       ]
     },
@@ -43,37 +39,37 @@
     }
   ],
   "pageMetrics": {
-    "totalFollowersPill": "6.563 followers",
+    "totalFollowersPill": "6.565 followers",
     "yesterday": {
       "tabLabel": "Hôm qua (08/12)",
       "label": "Chốt ngày 08/12",
-      "totalNewFollows": "+185",
-      "totalReach": "44.912",
-      "totalEngage": "1.358",
+      "totalNewFollows": "+187",
+      "totalReach": "45.507",
+      "totalEngage": "1.381",
       "rows": [
-        { "page": "Báck Khoa Giảm Ki", "followers": "676", "newFollows": 182, "reach": "40.363", "engage": "1.195", "tone": "hi" },
-        { "page": "Độ Đào By Galaxy", "followers": "1.790", "newFollows": 1, "reach": "2.125", "engage": "84", "tone": "hi" },
-        { "page": "1% mỗi ngày của Gymer", "followers": "48", "newFollows": 0, "reach": "1.709", "engage": "24", "tone": "" },
-        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 2, "reach": "555", "engage": "14", "tone": "" },
-        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 0, "reach": "74", "engage": "19", "tone": "lo" },
+        { "page": "Báck Khoa Giảm Ki", "followers": "678", "newFollows": 184, "reach": "40.907", "engage": "1.216", "tone": "hi" },
+        { "page": "Độ Đào By Galaxy", "followers": "1.790", "newFollows": 1, "reach": "2.156", "engage": "86", "tone": "hi" },
+        { "page": "1% mỗi ngày của Gymer", "followers": "48", "newFollows": 0, "reach": "1.718", "engage": "24", "tone": "" },
+        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 2, "reach": "559", "engage": "14", "tone": "" },
+        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 0, "reach": "79", "engage": "19", "tone": "lo" },
         { "page": "Cô Em Độ Đào", "followers": "53", "newFollows": 0, "reach": "55", "engage": "9", "tone": "lo" },
-        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 0, "reach": "31", "engage": "13", "tone": "bad" }
+        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 0, "reach": "33", "engage": "13", "tone": "bad" }
       ]
     },
     "week": {
       "tabLabel": "7 ngày (02–08/12)",
       "label": "Tổng 7 ngày gần nhất (02–08/12)",
-      "totalNewFollows": "+594",
-      "totalReach": "217.556",
-      "totalEngage": "6.543",
+      "totalNewFollows": "+597",
+      "totalReach": "218.224",
+      "totalEngage": "6.566",
       "rows": [
-        { "page": "Báck Khoa Giảm Ki", "followers": "676", "newFollows": 540, "reach": "146.337", "engage": "4.801", "tone": "hi" },
-        { "page": "Độ Đào By Galaxy", "followers": "1.790", "newFollows": 27, "reach": "37.350", "engage": "1.045", "tone": "hi" },
-        { "page": "1% mỗi ngày của Gymer", "followers": "48", "newFollows": 8, "reach": "13.942", "engage": "170", "tone": "" },
+        { "page": "Báck Khoa Giảm Ki", "followers": "678", "newFollows": 543, "reach": "146.935", "engage": "4.822", "tone": "hi" },
+        { "page": "Độ Đào By Galaxy", "followers": "1.790", "newFollows": 27, "reach": "37.379", "engage": "1.047", "tone": "hi" },
+        { "page": "1% mỗi ngày của Gymer", "followers": "48", "newFollows": 8, "reach": "13.975", "engage": "170", "tone": "" },
         { "page": "Cô Em Độ Đào", "followers": "53", "newFollows": 13, "reach": "12.973", "engage": "193", "tone": "" },
         { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 4, "reach": "5.647", "engage": "117", "tone": "" },
-        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 1, "reach": "838", "engage": "64", "tone": "lo" },
-        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 1, "reach": "469", "engage": "153", "tone": "lo" }
+        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 1, "reach": "841", "engage": "64", "tone": "lo" },
+        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 1, "reach": "474", "engage": "153", "tone": "lo" }
       ]
     }
   },
@@ -98,7 +94,7 @@
       "anomaly": "GX - YOga 2 đốt 192,2k nhưng 0 mess; Fit Black Friday (90,0k/m) & Fit 1-1 (83,4k/m) đắt gấp 3x NT - ấm (27,0k/m).",
       "anomalyLevel": "bad"
     },
-    "inboxSummary": "Trưa 09/12 (12:00): 12 hội thoại (Tây Sơn 7 · Bể bơi 47NT 3 · Độ Đào 2) · Hôm qua 08/12: 54 hội thoại.",
+    "inboxSummary": "Trưa 09/12 (13:01): 12 hội thoại (Tây Sơn 7 · Bể bơi 47NT 3 · Độ Đào 2 · BKGK 0) · Hôm qua 08/12: 54 hội thoại.",
     "rows": [
       { "name": "NT - ấm 30/11", "sub": "Đang bật · 837 reach · 2 Lead", "spend": "107.846₫", "mess": "4", "cpm": "26.962₫", "tone": "hi" },
       { "name": "Độ Đào - 16/9 - cam kết", "sub": "Đang bật · 391 reach", "spend": "74.379₫", "mess": "2", "cpm": "37.190₫", "tone": "hi" },
