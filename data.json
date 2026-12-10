@@ -1,15 +1,15 @@
 {
-  "syncedAtUtc": "2026-12-10T01:23:00Z",
-  "syncedLabel": "10/12 · 08:23",
+  "syncedAtUtc": "2026-12-10T02:10:00Z",
+  "syncedLabel": "10/12 · 09:10",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
       "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "Gói tuần còn 14,7%",
+      "status": "Gói tuần còn 12,3%",
       "statusType": "warn",
       "bars": [
-        { "label": "Gói 5 giờ", "resetUtc": "2026-12-10T01:33:30Z", "remain": 97.4, "color": "green" },
-        { "label": "Gói tuần", "resetUtc": "2026-12-13T02:47:39Z", "remain": 14.7, "color": "red" },
+        { "label": "Gói 5 giờ", "resetUtc": "2026-12-10T06:33:30Z", "remain": 93.9, "color": "green" },
+        { "label": "Gói tuần", "resetUtc": "2026-12-13T02:47:39Z", "remain": 12.3, "color": "red" },
         { "label": "Claude & GPT chung (tuần)", "resetUtc": null, "remain": 100, "color": "green" }
       ]
     },
@@ -26,7 +26,7 @@
       "status": "Hết gói tuần",
       "statusType": "warn",
       "bars": [
-        { "label": "Gói 5 giờ", "resetUtc": "2026-12-10T06:20:44Z", "remain": 100, "color": "green" },
+        { "label": "Gói 5 giờ", "resetUtc": "2026-12-10T07:10:14Z", "remain": 100, "color": "green" },
         { "label": "Gói tuần", "resetUtc": "2026-12-10T07:39:33Z", "remain": 0, "color": "red" }
       ]
     },
@@ -39,37 +39,37 @@
     }
   ],
   "pageMetrics": {
-    "totalFollowersPill": "6.683 followers",
+    "totalFollowersPill": "6.684 followers",
     "yesterday": {
       "tabLabel": "Hôm qua (09/12)",
       "label": "Ngày 09/12 (giờ Facebook)",
-      "totalNewFollows": "+104",
-      "totalReach": "24.603",
-      "totalEngage": "817",
+      "totalNewFollows": "+106",
+      "totalReach": "25.280",
+      "totalEngage": "829",
       "rows": [
-        { "page": "Báck Khoa Giảm Ki", "followers": "786", "newFollows": 94, "reach": "19.236", "engage": "579", "tone": "hi" },
-        { "page": "Độ Đào By Galaxy", "followers": "1.795", "newFollows": 4, "reach": "1.652", "engage": "46", "tone": "hi" },
-        { "page": "Cô Em Độ Đào", "followers": "54", "newFollows": 0, "reach": "1.279", "engage": "31", "tone": "" },
-        { "page": "1% mỗi ngày của Gymer", "followers": "52", "newFollows": 4, "reach": "1.145", "engage": "26", "tone": "" },
-        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 1, "reach": "703", "engage": "119", "tone": "" },
-        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 0, "reach": "538", "engage": "15", "tone": "" },
-        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 1, "reach": "50", "engage": "1", "tone": "bad" }
+        { "page": "Báck Khoa Giảm Ki", "followers": "786", "newFollows": 95, "reach": "19.639", "engage": "585", "tone": "hi" },
+        { "page": "Độ Đào By Galaxy", "followers": "1.795", "newFollows": 4, "reach": "1.707", "engage": "46", "tone": "hi" },
+        { "page": "Cô Em Độ Đào", "followers": "54", "newFollows": 1, "reach": "1.388", "engage": "33", "tone": "" },
+        { "page": "1% mỗi ngày của Gymer", "followers": "53", "newFollows": 4, "reach": "1.227", "engage": "28", "tone": "" },
+        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 1, "reach": "724", "engage": "121", "tone": "" },
+        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 0, "reach": "544", "engage": "15", "tone": "" },
+        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 1, "reach": "51", "engage": "1", "tone": "bad" }
       ]
     },
     "week": {
       "tabLabel": "7 ngày (03–09/12)",
       "label": "Tổng 7 ngày gần nhất (03–09/12)",
-      "totalNewFollows": "+645",
-      "totalReach": "209.994",
-      "totalEngage": "6.777",
+      "totalNewFollows": "+647",
+      "totalReach": "210.371",
+      "totalEngage": "6.789",
       "rows": [
-        { "page": "Báck Khoa Giảm Ki", "followers": "786", "newFollows": 587, "reach": "145.669", "engage": "5.026", "tone": "hi" },
-        { "page": "Độ Đào By Galaxy", "followers": "1.795", "newFollows": 30, "reach": "35.611", "engage": "974", "tone": "hi" },
-        { "page": "1% mỗi ngày của Gymer", "followers": "52", "newFollows": 12, "reach": "13.607", "engage": "170", "tone": "" },
-        { "page": "Cô Em Độ Đào", "followers": "54", "newFollows": 8, "reach": "7.402", "engage": "159", "tone": "" },
-        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 4, "reach": "5.811", "engage": "118", "tone": "" },
-        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 2, "reach": "1.124", "engage": "267", "tone": "lo" },
-        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 2, "reach": "770", "engage": "63", "tone": "lo" }
+        { "page": "Báck Khoa Giảm Ki", "followers": "786", "newFollows": 588, "reach": "145.833", "engage": "5.032", "tone": "hi" },
+        { "page": "Độ Đào By Galaxy", "followers": "1.795", "newFollows": 30, "reach": "35.669", "engage": "974", "tone": "hi" },
+        { "page": "1% mỗi ngày của Gymer", "followers": "53", "newFollows": 12, "reach": "13.648", "engage": "172", "tone": "" },
+        { "page": "Cô Em Độ Đào", "followers": "54", "newFollows": 9, "reach": "7.488", "engage": "161", "tone": "" },
+        { "page": "Galaxy Private Gym", "followers": "18", "newFollows": 4, "reach": "5.814", "engage": "118", "tone": "" },
+        { "page": "Bác Sĩ Nam Nguyễn", "followers": "2.025", "newFollows": 2, "reach": "1.147", "engage": "269", "tone": "lo" },
+        { "page": "Nâng Ngực BS Nam", "followers": "1.953", "newFollows": 2, "reach": "772", "engage": "63", "tone": "lo" }
       ]
     }
   },
@@ -77,31 +77,31 @@
     "shortTitle": "3A. Ads Galaxy",
     "accountSub": "TKQC 1143878357152025 · Múi giờ Mỹ",
     "activeCamps": 6,
-    "detailLabel": "Hôm nay 09/12 giờ Mỹ · 08:22 (giờ VN)",
+    "detailLabel": "Hôm nay 09/12 giờ Mỹ · 09:03 (giờ VN)",
     "yesterday": {
       "dateLabel": "08/12 (giờ TK)",
       "mess": "19 mess",
       "spend": "1.372.355₫",
       "cpm": "72.229₫/mess",
-      "anomaly": "GX - YOga 2 (đã tắt) đốt 201,2k nhưng 0 mess; Fit Black Friday (110,9k/m) & Fit 1-1 (101,4k/m) giá mess cao >100k; NT - ấm gánh tốt nhất 7 mess (25,5k/m).",
+      "anomaly": "2 camp đã tắt GX - YOga 2 (201,2k) & 47 NT 27/11 - 2 (12,4k) đốt tổng 213,7k nhưng 0 mess; Fit Black Friday (110,9k/m) & Fit 1-1 (101,4k/m) vượt 100k/m; NT - ấm gánh tốt nhất 7 mess (25,5k/m).",
       "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "09/12 giờ Mỹ · 08:22 VN",
-      "mess": "3 mess",
-      "spend": "600.734₫",
-      "cpm": "200.245₫/mess",
-      "anomaly": "Đã qua 17h giờ Mỹ nhưng toàn TK mới có 3 mess (1 mess gán muộn từ GX - YOga 2 đã tắt), đẩy CP/Mess vọt lên 200,2k/m (gấp 2,77 lần hôm qua). 4/5 camp chuyển đổi đang bật chưa ra mess dù cắn tiền mạnh: Độ Đào 3 điều (151,8k · 1 lead), Fit Black Friday (138,1k), NT - ấm (66,0k · 1 lead), Độ Đào cam kết (38,1k).",
+      "dateLabel": "09/12 giờ Mỹ · 09:03 VN",
+      "mess": "5 mess",
+      "spend": "638.208₫",
+      "cpm": "127.642₫/mess",
+      "anomaly": "CP/Mess vọt lên 127,6k/m (+76,7% so với hôm qua; 1/5 mess là gán muộn từ GX - YOga 2 đã tắt). Độ Đào 3 điều đốt 160,2k (0 mess) & Độ Đào cam kết 41,7k (0 mess); Fit Black Friday (149,5k/m) & Fit 1-1 (97,2k/m) giá cao; NT - ấm có 2 lead (35,4k/lead) nhưng mới ghi nhận 1 mess (70,8k/m).",
       "anomalyLevel": "bad"
     },
-    "inboxSummary": "Sáng 10/12 (08:20): 2 hội thoại (Tây Sơn 2 · Bể bơi 47NT 0 · Độ Đào 0 · BKGK 0) · Hôm qua 09/12: 19 hội thoại (Tây Sơn 10 · Bể bơi 47NT 6 · Độ Đào 3 · BKGK 0).",
+    "inboxSummary": "Sáng 10/12 (09:00): 5 hội thoại (Tây Sơn 3 · Bể bơi 47NT 2 · Độ Đào 0 · BKGK 0) · Hôm qua 09/12: 19 hội thoại (Tây Sơn 10 · Bể bơi 47NT 6 · Độ Đào 3 · BKGK 0).",
     "rows": [
-      { "name": "Fit 1-1 7/8", "sub": "Đang bật · 704 reach", "spend": "186.403₫", "mess": "2", "cpm": "93.202₫", "tone": "lo" },
-      { "name": "Độ Đào - 16/9 - 3 điều đặc biệt", "sub": "Đang bật · 1.081 reach · 1 lead · 0 mess", "spend": "151.779₫", "mess": "0", "cpm": "—", "tone": "bad" },
-      { "name": "FIt black friday - 1/12", "sub": "Đang bật · 881 reach · 0 mess", "spend": "138.142₫", "mess": "0", "cpm": "—", "tone": "bad" },
-      { "name": "NT - ấm 30/11", "sub": "Đang bật · 355 reach · 1 lead · 0 mess", "spend": "65.968₫", "mess": "0", "cpm": "—", "tone": "lo" },
-      { "name": "Độ Đào - 16/9 - cam kết", "sub": "Đang bật · 174 reach · 0 mess", "spend": "38.095₫", "mess": "0", "cpm": "—", "tone": "" },
-      { "name": "View phủ 47nt", "sub": "Đang bật · 301 ThruPlay", "spend": "20.347₫", "mess": "0", "cpm": "68₫/TP", "tone": "muted" },
+      { "name": "Fit 1-1 7/8", "sub": "Đang bật · 721 reach", "spend": "194.306₫", "mess": "2", "cpm": "97.153₫", "tone": "lo" },
+      { "name": "Độ Đào - 16/9 - 3 điều đặc biệt", "sub": "Đang bật · 1.119 reach · 0 mess", "spend": "160.177₫", "mess": "0", "cpm": "—", "tone": "bad" },
+      { "name": "FIt black friday - 1/12", "sub": "Đang bật · 926 reach", "spend": "149.517₫", "mess": "1", "cpm": "149.517₫", "tone": "bad" },
+      { "name": "NT - ấm 30/11", "sub": "Đang bật · 385 reach · 2 lead", "spend": "70.780₫", "mess": "1", "cpm": "70.780₫", "tone": "" },
+      { "name": "Độ Đào - 16/9 - cam kết", "sub": "Đang bật · 187 reach · 0 mess", "spend": "41.675₫", "mess": "0", "cpm": "—", "tone": "lo" },
+      { "name": "View phủ 47nt", "sub": "Đang bật · 324 ThruPlay", "spend": "21.753₫", "mess": "0", "cpm": "67₫/TP", "tone": "muted" },
       { "name": "GX - YOga 2", "sub": "Đã tắt · 1 mess gán muộn", "spend": "0₫", "mess": "1", "cpm": "—", "tone": "muted" }
     ]
   },
@@ -109,31 +109,31 @@
     "shortTitle": "3B. Ads SONN",
     "accountSub": "TKQC 350946655681317 · Giờ VN",
     "activeCamps": 7,
-    "detailLabel": "Hôm nay 10/12 · 08:22",
+    "detailLabel": "Hôm nay 10/12 · 09:05",
     "yesterday": {
       "dateLabel": "09/12 (cả ngày)",
       "mess": "15 mess",
-      "spend": "557.806₫",
-      "cpm": "37.187₫/mess",
-      "anomaly": "Hiệu suất ổn định ở 37,2k/mess (15 mess); kéo tốt nhất là Vd 10 (4m · 19,6k/m), Vd 2 (4m · 26,3k/m) & Vd 9 (3m · 31,7k/m). Lưu ý nhẹ Vd 1 mes (94,3k/1m) & Vd 5 (65,7k/1m) giá cao hơn mặt bằng.",
-      "anomalyLevel": "ok"
+      "spend": "557.818₫",
+      "cpm": "37.188₫/mess",
+      "anomaly": "Hiệu quả tổng thể tốt (37,2k/m), dẫn dắt bởi Vd 10 (4m · 19,6k/m) & Vd 2 (4m · 26,3k/m). Tuy nhiên Vd 1 mes (94,3k/1m) & Vd 5 (65,7k/1m) giá mess cao gấp 1,8–2,5 lần mặt bằng chung.",
+      "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "10/12 · 08:22",
-      "mess": "2 mess",
-      "spend": "64.367₫",
-      "cpm": "32.184₫/mess",
-      "anomaly": "Đầu sáng mới tiêu 64,4k (~10,3% ngân sách ngày), CP/Mess đang tốt ở 32,2k/m nhờ Vd 2 - 5/12 mở hàng 2 mess sớm (9,6k/m). 5 camp mess còn lại mới cắn nhẹ 3,3k–10,9k/camp, chưa có bất thường.",
+      "dateLabel": "10/12 · 09:05",
+      "mess": "3 mess",
+      "spend": "86.785₫",
+      "cpm": "28.928₫/mess",
+      "anomaly": "Khởi đầu sáng rất tích cực ở 28,9k/mess: Vd 2 (2m · 11,4k/m) & Vd 10 (1m · 18,2k/m) ra mess sớm và rẻ; PHỦ VIDEO đạt 166 ThruPlay (41₫/TP). 4 camp mess còn lại mới cắn nhẹ 8,3k–13,3k/camp, chưa có bất thường.",
       "anomalyLevel": "ok"
     },
     "rows": [
-      { "name": "Vd 2 - 5/12", "sub": "Đang bật · 121 reach", "spend": "19.208₫", "mess": "2", "cpm": "9.604₫", "tone": "hi" },
-      { "name": "Vd 10 - 6/12", "sub": "Đang bật · 131 reach", "spend": "10.854₫", "mess": "0", "cpm": "—", "tone": "" },
-      { "name": "Vd 1 mes 5/12", "sub": "Đang bật · 112 reach", "spend": "10.751₫", "mess": "0", "cpm": "—", "tone": "" },
-      { "name": "Vd 6 - 6/12", "sub": "Đang bật · 35 reach", "spend": "7.987₫", "mess": "0", "cpm": "—", "tone": "" },
-      { "name": "Vd 9 - 6/12", "sub": "Đang bật · 70 reach", "spend": "6.838₫", "mess": "0", "cpm": "—", "tone": "" },
-      { "name": "PHỦ VIDEO", "sub": "Đang bật · 128 ThruPlay", "spend": "5.444₫", "mess": "0", "cpm": "43₫/TP", "tone": "muted" },
-      { "name": "Vd 5 - 6/12", "sub": "Đang bật · 31 reach", "spend": "3.285₫", "mess": "0", "cpm": "—", "tone": "" }
+      { "name": "Vd 2 - 5/12", "sub": "Đang bật · 152 reach", "spend": "22.780₫", "mess": "2", "cpm": "11.390₫", "tone": "hi" },
+      { "name": "Vd 10 - 6/12", "sub": "Đang bật · 176 reach", "spend": "18.218₫", "mess": "1", "cpm": "18.218₫", "tone": "hi" },
+      { "name": "Vd 1 mes 5/12", "sub": "Đang bật · 117 reach", "spend": "13.257₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "Vd 9 - 6/12", "sub": "Đang bật · 79 reach", "spend": "9.028₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "Vd 6 - 6/12", "sub": "Đang bật · 50 reach", "spend": "8.336₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "Vd 5 - 6/12", "sub": "Đang bật · 42 reach", "spend": "8.329₫", "mess": "0", "cpm": "—", "tone": "" },
+      { "name": "PHỦ VIDEO", "sub": "Đang bật · 166 ThruPlay", "spend": "6.837₫", "mess": "0", "cpm": "41₫/TP", "tone": "muted" }
     ]
   }
 }
