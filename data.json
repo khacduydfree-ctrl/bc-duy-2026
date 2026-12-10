@@ -1,6 +1,6 @@
 {
-  "syncedAtUtc": "2026-12-10T03:09:00Z",
-  "syncedLabel": "10/12 · 10:09",
+  "syncedAtUtc": "2026-12-10T10:18:00Z",
+  "syncedLabel": "10/12 · Ads 17:18 · AI, Fanpage & Inbox 10:09",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
@@ -217,163 +217,49 @@
   },
   "adsGalaxy": {
     "shortTitle": "3A. Ads Galaxy",
-    "accountSub": "TKQC 1143878357152025 · Múi giờ Mỹ",
+    "accountSub": "TKQC 1143878357152025 · Ngày theo Meta",
     "activeCamps": 6,
-    "detailLabel": "Hôm nay 09/12 giờ Mỹ · 10:04 (giờ VN)",
+    "detailLabel": "10/12 · 17:18 VN",
     "yesterday": {
-      "dateLabel": "08/12 (giờ TK)",
-      "mess": "19 mess",
-      "spend": "1.372.355₫",
-      "cpm": "72.229₫/mess",
-      "anomaly": "2 camp đã tắt GX - YOga 2 (201,2k) & 47 NT 27/11 - 2 (12,4k) đốt tổng 213,7k nhưng 0 mess; Fit Black Friday (110,9k/m) & Fit 1-1 (101,4k/m) vượt 100k/m; NT - ấm gánh tốt nhất 7 mess (25,5k/m).",
+      "dateLabel": "09/12 (ngày Meta)",
+      "mess": "17 mess",
+      "spend": "1.125.394₫",
+      "cpm": "66.200₫/mess",
+      "anomaly": "Độ Đào - 16/9 - cam kết chi 87.300₫, chưa có mess.",
       "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "09/12 giờ Mỹ · 10:04 VN",
-      "mess": "6 mess",
-      "spend": "694.200₫",
-      "cpm": "115.700₫/mess",
-      "anomaly": "CP/Mess cao ở mức 115,7k/m (+60,2% so với hôm qua; 1/6 mess gán muộn từ GX - YOga 2 đã tắt). Cả 3 camp tiêu lớn nhất đều vượt 100k/m: Độ Đào 3 điều (179,7k/m), Fit Black Friday (165,6k/m), Fit 1-1 (100,5k/m). Độ Đào cam kết đốt 46,8k (0 mess); NT - ấm có 2 lead (38,9k/lead) nhưng mới 1 mess (77,8k/m).",
-      "anomalyLevel": "bad"
+      "dateLabel": "10/12 (ngày Meta) · 17:18 VN",
+      "mess": "4 mess",
+      "spend": "141.487₫",
+      "cpm": "35.372₫/mess",
+      "anomaly": "CP/mess giảm 47%. Độ Đào - 16/9 - 3 điều đặc biệt chi 50.602₫, chưa có mess. Múi giờ cài đặt chưa xác minh.",
+      "anomalyLevel": "warn"
     },
     "inboxSummary": "Sáng 10/12 (10:00): 10 hội thoại (Tây Sơn 4 · Bể bơi 47NT 2 · Độ Đào 4 · BKGK 0) · Hôm qua 09/12: 16 hội thoại (Tây Sơn 9 · Bể bơi 47NT 6 · Độ Đào 1 · BKGK 0).",
-    "rows": [
-      {
-        "name": "Fit 1-1 7/8",
-        "sub": "Đang bật · 749 reach",
-        "spend": "201.064₫",
-        "mess": "2",
-        "cpm": "100.532₫",
-        "tone": "bad"
-      },
-      {
-        "name": "Độ Đào - 16/9 - 3 điều đặc biệt",
-        "sub": "Đang bật · 1.191 reach · 1 lead",
-        "spend": "179.730₫",
-        "mess": "1",
-        "cpm": "179.730₫",
-        "tone": "bad"
-      },
-      {
-        "name": "FIt black friday - 1/12",
-        "sub": "Đang bật · 996 reach",
-        "spend": "165.556₫",
-        "mess": "1",
-        "cpm": "165.556₫",
-        "tone": "bad"
-      },
-      {
-        "name": "NT - ấm 30/11",
-        "sub": "Đang bật · 418 reach · 2 lead",
-        "spend": "77.816₫",
-        "mess": "1",
-        "cpm": "77.816₫",
-        "tone": ""
-      },
-      {
-        "name": "Độ Đào - 16/9 - cam kết",
-        "sub": "Đang bật · 211 reach · 0 mess",
-        "spend": "46.820₫",
-        "mess": "0",
-        "cpm": "—",
-        "tone": "lo"
-      },
-      {
-        "name": "View phủ 47nt",
-        "sub": "Đang bật · 348 ThruPlay",
-        "spend": "23.214₫",
-        "mess": "0",
-        "cpm": "67₫/TP",
-        "tone": "muted"
-      },
-      {
-        "name": "GX - YOga 2",
-        "sub": "Đã tắt · 1 mess gán muộn",
-        "spend": "0₫",
-        "mess": "1",
-        "cpm": "—",
-        "tone": "muted"
-      }
-    ]
+    "rows": []
   },
   "adsSonn": {
     "shortTitle": "3B. Ads SONN",
-    "accountSub": "TKQC 350946655681317 · Giờ VN",
-    "activeCamps": 7,
-    "detailLabel": "Hôm nay 10/12 · 10:06",
+    "accountSub": "TKQC 350946655681317 · 7 đang chạy, 8 đang chuẩn bị · Giờ VN",
+    "activeCamps": 15,
+    "detailLabel": "10/12 · 17:18 VN",
     "yesterday": {
       "dateLabel": "09/12 (cả ngày)",
       "mess": "15 mess",
-      "spend": "557.877₫",
-      "cpm": "37.192₫/mess",
-      "anomaly": "Hiệu quả tổng thể tốt (37,2k/m), dẫn dắt bởi Vd 10 (4m · 19,6k/m) & Vd 2 (4m · 26,3k/m). Tuy nhiên Vd 1 mes (94,3k/1m) & Vd 5 (65,8k/1m) giá mess cao gấp 1,8–2,5 lần mặt bằng chung.",
-      "anomalyLevel": "warn"
+      "spend": "558.431₫",
+      "cpm": "37.229₫/mess",
+      "anomaly": "Mốc đối chiếu theo Meta.",
+      "anomalyLevel": "info"
     },
     "today": {
-      "dateLabel": "10/12 · 10:06",
-      "mess": "3 mess",
-      "spend": "110.557₫",
-      "cpm": "36.852₫/mess",
-      "anomaly": "Giữ nhịp ổn định ở 36,9k/mess (-0,9% so với hôm qua): Vd 2 (2m · 13,8k/m) & Vd 10 (1m · 24,3k/m) tiếp tục ra mess rẻ; PHỦ VIDEO đạt 213 ThruPlay (40₫/TP). 4 camp mess còn lại mới cắn nhẹ 9,6k–16,6k/camp, chưa có bất thường.",
-      "anomalyLevel": "ok"
+      "dateLabel": "10/12 · 17:18 VN",
+      "mess": "4 mess",
+      "spend": "349.530₫",
+      "cpm": "87.383₫/mess",
+      "anomaly": "CP/mess gấp 2,35 lần hôm qua. Bốn camp tin nhắn chi 191.825₫ chưa có mess. Vd 2 - 5/12 có 3/4 mess với 17.875₫/mess. Meta cảnh báo hạn chế hiệu quả từ 24/12 nếu chưa hoàn tất xác minh.",
+      "anomalyLevel": "bad"
     },
-    "rows": [
-      {
-        "name": "Vd 2 - 5/12",
-        "sub": "Đang bật · 193 reach · 1 lead",
-        "spend": "27.531₫",
-        "mess": "2",
-        "cpm": "13.766₫",
-        "tone": "hi"
-      },
-      {
-        "name": "Vd 10 - 6/12",
-        "sub": "Đang bật · 247 reach",
-        "spend": "24.262₫",
-        "mess": "1",
-        "cpm": "24.262₫",
-        "tone": "hi"
-      },
-      {
-        "name": "Vd 1 mes 5/12",
-        "sub": "Đang bật · 138 reach",
-        "spend": "16.622₫",
-        "mess": "0",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "Vd 9 - 6/12",
-        "sub": "Đang bật · 117 reach",
-        "spend": "13.462₫",
-        "mess": "0",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "Vd 5 - 6/12",
-        "sub": "Đang bật · 66 reach",
-        "spend": "10.679₫",
-        "mess": "0",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "Vd 6 - 6/12",
-        "sub": "Đang bật · 58 reach",
-        "spend": "9.582₫",
-        "mess": "0",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "PHỦ VIDEO",
-        "sub": "Đang bật · 213 ThruPlay",
-        "spend": "8.419₫",
-        "mess": "0",
-        "cpm": "40₫/TP",
-        "tone": "muted"
-      }
-    ]
+    "rows": []
   }
 }
