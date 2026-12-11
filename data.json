@@ -1,11 +1,11 @@
 {
-  "syncedAtUtc": "2026-12-11T13:11:33.764Z",
-  "syncedLabel": "11/12 · Đồng bộ 20:11 VN · Ads 20:07–20:09 · Inbox số lưu 18:04",
+  "syncedAtUtc": "2026-12-11T15:36:22.073Z",
+  "syncedLabel": "11/12 · Đồng bộ 22:36 VN · Ads giữ số 20:08–20:09 · Inbox giữ số 18:04",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
       "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "Chưa đọc được lúc 20:09 VN · số lưu từ 13:00 VN",
+      "status": "Gemini tuần còn 0% · Claude & GPT dùng chung còn 100% · kiểm tra 22:34 VN",
       "statusType": "warn",
       "bars": [
         {
@@ -31,7 +31,7 @@
     {
       "name": "Google Gemini · Antigravity (TK 1)",
       "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "Chưa đọc được lúc 20:09 VN · số lưu từ 10/12",
+      "status": "Chưa xác minh lại lúc 22:34 VN · số lưu từ 10/12",
       "statusType": "warn",
       "bars": [
         {
@@ -57,18 +57,18 @@
     {
       "name": "Codex / ChatGPT Plus",
       "accountId": "Gói Plus (dùng chung Codex & ChatGPT)",
-      "status": "Còn 69% gói 5 giờ · 37% gói tuần · kiểm tra 20:09 VN",
-      "statusType": "ok",
+      "status": "Còn 0% gói 5 giờ · 26% gói tuần · kiểm tra 22:34 VN",
+      "statusType": "warn",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 69,
+          "remain": 0,
           "resetUtc": "2026-12-11T16:45:54.000Z",
-          "color": "green"
+          "color": "red"
         },
         {
           "label": "Gói tuần",
-          "remain": 37,
+          "remain": 26,
           "resetUtc": "2026-12-17T08:06:22.000Z",
           "color": "green"
         }
@@ -77,13 +77,13 @@
     {
       "name": "Claude (Anthropic)",
       "accountId": "Tài khoản Claude trực tiếp",
-      "status": "Cần đăng nhập lại · kiểm tra 20:09 VN",
+      "status": "Cần đăng nhập lại · kiểm tra 22:34 VN",
       "statusType": "err",
       "bars": []
     }
   ],
   "pageMetrics": {
-    "totalFollowersPill": "6.806 followers",
+    "totalFollowersPill": "6.815 followers",
     "yesterday": {
       "tabLabel": "Hôm qua (10/12)",
       "label": "Ngày 10/12 (giờ Facebook)",
@@ -93,7 +93,7 @@
       "rows": [
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "898",
+          "followers": "906",
           "newFollows": 83,
           "reach": "34.210",
           "engage": "856",
@@ -101,7 +101,7 @@
         },
         {
           "page": "Bác Sĩ Nam Nguyễn",
-          "followers": "2.022",
+          "followers": "2.023",
           "newFollows": 3,
           "reach": "2.184",
           "engage": "292",
@@ -158,7 +158,7 @@
       "rows": [
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "898",
+          "followers": "906",
           "newFollows": 635,
           "reach": "151.367",
           "engage": "5.335",
@@ -190,7 +190,7 @@
         },
         {
           "page": "Bác Sĩ Nam Nguyễn",
-          "followers": "2.022",
+          "followers": "2.023",
           "newFollows": 6,
           "reach": "3.339",
           "engage": "610",
@@ -219,7 +219,7 @@
     "shortTitle": "3A. Ads Galaxy",
     "accountSub": "TKQC 1143878357152025 · 6/145 chiến dịch bật · Giờ Thái Bình Dương (PST, UTC−8)",
     "activeCamps": 6,
-    "detailLabel": "11/12 · Ads Manager đọc 20:07–20:09 VN",
+    "detailLabel": "11/12 · Ads Manager đọc 20:07–20:09 VN · Lượt 22:00 không có số mới",
     "yesterday": {
       "dateLabel": "10/12 (PST)",
       "spend": "1.314.171 ₫",
@@ -238,7 +238,7 @@
       "anomalyLevel": "warn",
       "checkedAtUtc": "2026-12-11T13:09:00Z"
     },
-    "inboxSummary": "Theo thời điểm tin nhắn đầu tiên, lấy danh sách lúc 18:04 VN. Ngày 11/12 có 9 hội thoại mới (Tây Sơn 4 · Bể bơi 47NT 2 · Độ Đào 2 · BKGK 1). Ngày 10/12 có 28 (Tây Sơn 11 · Bể bơi 47NT 7 · Độ Đào 10 · BKGK 0). Kỳ 20:00 chưa xác minh đủ thời điểm tin nhắn đầu tiên, giữ số 18:04.",
+    "inboxSummary": "Theo thời điểm tin nhắn đầu tiên, lấy danh sách lúc 18:04 VN. Ngày 11/12 có 9 hội thoại mới (Tây Sơn 4 · Bể bơi 47NT 2 · Độ Đào 2 · BKGK 1). Ngày 10/12 có 28 (Tây Sơn 11 · Bể bơi 47NT 7 · Độ Đào 10 · BKGK 0). Kỳ 20:00 chưa xác minh đủ thời điểm tin nhắn đầu tiên, giữ số 18:04. Lượt 22:00 chưa xác minh được.",
     "rows": [
       {
         "name": "Độ Đào - 16/9 - 3 điều đặc biệt",
@@ -294,7 +294,7 @@
     "shortTitle": "3B. Ads SONN",
     "accountSub": "TKQC 350946655681317 · 15/19 chiến dịch bật · Giờ VN",
     "activeCamps": 15,
-    "detailLabel": "11/12 · Ads Manager đọc 20:07–20:09 VN",
+    "detailLabel": "11/12 · Ads Manager đọc 20:07–20:09 VN · Lượt 22:00 không có số mới",
     "yesterday": {
       "dateLabel": "10/12 (VN)",
       "spend": "617.582 ₫",
