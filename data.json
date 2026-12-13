@@ -1,22 +1,22 @@
 {
-  "syncedAtUtc": "2026-12-13T03:07:00.000Z",
-  "syncedLabel": "13/12 · Ca 10:00 VN",
+  "syncedAtUtc": "2026-12-13T04:06:00.000Z",
+  "syncedLabel": "13/12 · Ca 11:00 VN",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
       "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "Còn 100% các gói · kiểm tra 10:05 VN",
+      "status": "Gemini còn 84,1% (5h) · 93,8% (tuần) · kiểm tra 11:05 VN",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 100,
-          "resetUtc": null,
+          "remain": 84.1,
+          "resetUtc": "2026-12-13T08:05:52.000Z",
           "color": "green"
         },
         {
           "label": "Gói tuần",
-          "remain": 100,
+          "remain": 93.8,
           "resetUtc": "2026-12-20T02:47:39.000Z",
           "color": "green"
         },
@@ -37,7 +37,7 @@
     {
       "name": "Google Gemini · Antigravity (TK 1)",
       "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "Gemini còn 100% · Claude & GPT tuần 0% · kiểm tra 10:05 VN",
+      "status": "Chưa đọc được lúc 11:05 · giữ mốc 10:05 VN",
       "statusType": "warn",
       "bars": [
         {
@@ -63,18 +63,18 @@
     {
       "name": "Codex / ChatGPT Plus",
       "accountId": "Gói Plus (dùng chung Codex & ChatGPT)",
-      "status": "Còn 21% gói 5 giờ · 69% gói tuần · kiểm tra 10:05 VN",
+      "status": "Sắp hết: còn 1% gói 5h · 66% gói tuần · kiểm tra 11:05 VN",
       "statusType": "warn",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 21,
+          "remain": 1,
           "resetUtc": "2026-12-13T06:01:40.000Z",
-          "color": "amber"
+          "color": "red"
         },
         {
           "label": "Gói tuần",
-          "remain": 69,
+          "remain": 66,
           "resetUtc": "2026-12-19T04:00:16.000Z",
           "color": "green"
         }
@@ -83,7 +83,7 @@
     {
       "name": "Claude (Anthropic)",
       "accountId": "Tài khoản Claude trực tiếp",
-      "status": "Cần đăng nhập lại · kiểm tra 10:05 ngày 13/12",
+      "status": "Cần đăng nhập lại · kiểm tra 11:05 ngày 13/12",
       "statusType": "err",
       "bars": []
     }
@@ -92,7 +92,7 @@
     "totalFollowersPill": "6.850 followers",
     "yesterday": {
       "tabLabel": "11/12",
-      "label": "11/12 · Kỳ đã kết thúc theo giờ Facebook · đọc ca 10:06 VN · Tiếp cận cộng theo từng trang",
+      "label": "11/12 · Kỳ đã kết thúc theo giờ Facebook · đọc ca 11:01 VN · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+63",
       "totalReach": "29.692",
       "totalEngage": "1.094",
@@ -157,7 +157,7 @@
     },
     "week": {
       "tabLabel": "7 ngày (05–11/12)",
-      "label": "05–11/12 · Kỳ đã kết thúc theo giờ Facebook · đọc ca 10:06 VN · Tiếp cận cộng theo từng trang",
+      "label": "05–11/12 · Kỳ đã kết thúc theo giờ Facebook · đọc ca 11:01 VN · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+654",
       "totalReach": "179.908",
       "totalEngage": "7.198",
@@ -223,115 +223,139 @@
   },
   "adsGalaxy": {
     "shortTitle": "3A. Ads Galaxy",
-    "accountSub": "TKQC 1143878357152025 · 4/145 chiến dịch bật lúc 10:02 VN",
+    "accountSub": "TKQC 1143878357152025 · 4/145 chiến dịch bật lúc 11:04 VN",
     "activeCamps": 4,
-    "detailLabel": "Chiến dịch có chi tiêu 12/12 đến 19:02 · giờ Thái Bình Dương",
+    "detailLabel": "Chiến dịch có chi tiêu 12/12 đến 20:04 · giờ Thái Bình Dương",
     "yesterday": {
       "dateLabel": "11/12 · giờ Thái Bình Dương",
       "spend": "1.371.456 ₫",
       "mess": "21",
       "cpm": "65.307 ₫",
-      "checkedAtUtc": "2026-12-13T03:02:00Z",
-      "anomaly": "Độ Đào - 16/9 - cam kết chi 122.147 ₫, cột Mess hiện dấu —. Hai chiến dịch hiện đã tắt chi 459.777 ₫, ghi nhận 6 cuộc. Chi tiết đối chiếu ca 22:00 ngày 12/12 VN.",
-      "anomalyLevel": "warn"
+      "checkedAtUtc": "2026-12-13T04:04:00Z",
+      "anomaly": "Mốc đối chiếu cả ngày (6 chiến dịch có chi tiêu, gồm 2 chiến dịch đã tắt Fit 1-1 7/8 và FIt black friday - 1/12). Không có cảnh báo cấp tài khoản.",
+      "anomalyLevel": "info"
     },
     "today": {
-      "dateLabel": "12/12 đến 19:02 · giờ Thái Bình Dương",
-      "spend": "506.870 ₫",
+      "dateLabel": "12/12 đến 20:04 · giờ Thái Bình Dương",
+      "spend": "518.124 ₫",
       "mess": "8",
-      "cpm": "63.359 ₫",
-      "checkedAtUtc": "2026-12-13T03:02:00Z",
-      "anomaly": "CP/Mess tạm giảm 3,0%. NT - ấm 30/11 hiện cảnh báo trong cột Hành động (chi 102.635 ₫ cho 1 cuộc).",
+      "cpm": "64.766 ₫",
+      "checkedAtUtc": "2026-12-13T04:04:00Z",
+      "anomaly": "CP/Mess đi ngang (-0,8%). 2 chiến dịch chính có cảnh báo cột Hành động: NT - ấm 30/11 bão hòa nội dung (105.283 ₫/mess), Độ Đào - 16/9 - 3 điều đặc biệt ít nội dung.",
       "anomalyLevel": "warn"
     },
     "rows": [
       {
         "name": "Độ Đào - 16/9 - 3 điều đặc biệt",
-        "sub": "Bật",
-        "spend": "314.578 ₫",
+        "sub": "Bật · Cảnh báo: ít nội dung",
+        "spend": "321.899 ₫",
         "mess": "5",
-        "cpm": "62.916 ₫",
-        "tone": ""
+        "cpm": "64.380 ₫",
+        "tone": "lo"
       },
       {
         "name": "NT - ấm 30/11",
-        "sub": "Bật · Cảnh báo Hành động",
-        "spend": "102.635 ₫",
+        "sub": "Bật · Cảnh báo: bão hòa nội dung",
+        "spend": "105.283 ₫",
         "mess": "1",
-        "cpm": "102.635 ₫",
-        "tone": "warn"
+        "cpm": "105.283 ₫",
+        "tone": "lo"
       },
       {
         "name": "Độ Đào - 16/9 - cam kết",
         "sub": "Bật",
-        "spend": "67.087 ₫",
+        "spend": "67.594 ₫",
         "mess": "2",
-        "cpm": "33.544 ₫",
-        "tone": ""
+        "cpm": "33.797 ₫",
+        "tone": "hi"
       },
       {
         "name": "View phủ 47nt",
         "sub": "Bật",
-        "spend": "22.570 ₫",
+        "spend": "23.348 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
       }
     ],
-    "inboxSummary": "Inbox 4 trang · giờ VN · 13/12: 1 (Bể bơi 47 NT) · 12/12: 12 · tin nhắn đầu tiên của khách · đọc ca 10:06."
+    "inboxSummary": "Inbox 4 trang · giờ VN · 13/12: 1 (Bể bơi 47 NT) · 12/12: 12 · tin nhắn đầu tiên của khách · đọc ca 11:05."
   },
   "adsSonn": {
     "shortTitle": "3B. Ads SONN",
-    "accountSub": "TKQC 350946655681317 · 13/19 chiến dịch bật lúc 10:04 VN",
+    "accountSub": "TKQC 350946655681317 · 13/19 chiến dịch bật lúc 11:02 VN",
     "activeCamps": 13,
-    "detailLabel": "Chiến dịch có chi tiêu 13/12 đến 10:04 · giờ VN (cộng 13 dòng: 226.588 ₫, lệch +710 ₫ so với tổng Meta)",
+    "detailLabel": "Chiến dịch có chi tiêu 13/12 đến 11:02 · giờ VN (khớp 100% tổng Meta)",
     "yesterday": {
       "dateLabel": "12/12 · giờ VN",
       "spend": "842.114 ₫",
       "mess": "22",
       "cpm": "38.278 ₫",
-      "checkedAtUtc": "2026-12-13T03:04:00Z",
-      "anomaly": "Meta hiện cảnh báo cấp tài khoản về xác minh trước 24/12. Mốc đối chiếu cả ngày 12/12 (5 camp ngoài PHỦ VIDEO chưa ra Mess theo ca 22:00 ngày 12/12).",
+      "checkedAtUtc": "2026-12-13T04:02:00Z",
+      "anomaly": "Mốc đối chiếu cả ngày. Banner cảnh báo giới hạn hiệu quả từ 24/12 nếu chưa xác minh tài khoản vẫn đang hiển thị.",
       "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "13/12 đến 10:04 · giờ VN",
-      "spend": "225.878 ₫",
+      "dateLabel": "13/12 đến 11:02 · giờ VN",
+      "spend": "308.665 ₫",
       "mess": "4",
-      "cpm": "56.470 ₫",
-      "checkedAtUtc": "2026-12-13T03:04:00Z",
-      "anomaly": "CP/Mess tạm tăng 47,5% trên 4 Mess. 9/13 chiến dịch chi 135.345 ₫ hiện dấu — ở cột Mess (cộng 13 dòng cao hơn tổng Meta 710 ₫). Cảnh báo xác minh trước 24/12 vẫn hiện.",
-      "anomalyLevel": "warn"
+      "cpm": "77.166 ₫",
+      "checkedAtUtc": "2026-12-13T04:02:00Z",
+      "anomaly": "CP/Mess tăng +101,6% (77.166 ₫ vs 38.278 ₫). 9/13 chiến dịch chưa ra Mess (Vd 2 - 5/12 tiêu 51.392 ₫, 0 Mess). So với ca 10:00 tiêu thêm 82.787 ₫ nhưng 0 Mess mới. Cảnh báo xác minh trước 24/12 vẫn hiện.",
+      "anomalyLevel": "bad"
     },
     "rows": [
       {
         "name": "Vd 2 - 5/12",
         "sub": "Bật",
-        "spend": "32.531 ₫",
+        "spend": "51.392 ₫",
         "mess": "—",
         "cpm": "—",
+        "tone": "bad"
+      },
+      {
+        "name": "Vd 5 - 6/12",
+        "sub": "Bật",
+        "spend": "34.240 ₫",
+        "mess": "1",
+        "cpm": "34.240 ₫",
         "tone": ""
       },
       {
         "name": "Vd 14 - 10/12",
         "sub": "Bật",
-        "spend": "29.913 ₫",
+        "spend": "32.387 ₫",
         "mess": "1",
-        "cpm": "29.913 ₫",
-        "tone": ""
-      },
-      {
-        "name": "Vd 11 - 10/12",
-        "sub": "Bật",
-        "spend": "27.728 ₫",
-        "mess": "1",
-        "cpm": "27.728 ₫",
+        "cpm": "32.387 ₫",
         "tone": ""
       },
       {
         "name": "Vd 13 - 10/12",
         "sub": "Bật",
-        "spend": "27.569 ₫",
+        "spend": "28.938 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "tone": ""
+      },
+      {
+        "name": "Vd 11 - 10/12",
+        "sub": "Bật",
+        "spend": "27.961 ₫",
+        "mess": "1",
+        "cpm": "27.961 ₫",
+        "tone": ""
+      },
+      {
+        "name": "Vd 6 - 6/12",
+        "sub": "Bật",
+        "spend": "24.140 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "tone": ""
+      },
+      {
+        "name": "Vd 10 - 6/12",
+        "sub": "Bật",
+        "spend": "20.839 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -339,15 +363,15 @@
       {
         "name": "Vd 9 - 6/12",
         "sub": "Bật",
-        "spend": "18.716 ₫",
+        "spend": "19.678 ₫",
         "mess": "1",
-        "cpm": "18.716 ₫",
-        "tone": ""
+        "cpm": "19.678 ₫",
+        "tone": "hi"
       },
       {
-        "name": "Vd 10 - 6/12",
+        "name": "Vd 16 - 10/12",
         "sub": "Bật",
-        "spend": "18.702 ₫",
+        "spend": "17.930 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -355,23 +379,7 @@
       {
         "name": "Vd 18 - 10/12",
         "sub": "Bật",
-        "spend": "17.262 ₫",
-        "mess": "—",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "Vd 5 - 6/12",
-        "sub": "Bật",
-        "spend": "14.886 ₫",
-        "mess": "1",
-        "cpm": "14.886 ₫",
-        "tone": ""
-      },
-      {
-        "name": "Vd 6 - 6/12",
-        "sub": "Bật",
-        "spend": "14.255 ₫",
+        "spend": "17.906 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -379,7 +387,7 @@
       {
         "name": "PHỦ VIDEO",
         "sub": "Bật",
-        "spend": "12.827 ₫",
+        "spend": "14.486 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -387,15 +395,7 @@
       {
         "name": "Vd 1 mes 5/12",
         "sub": "Bật",
-        "spend": "9.430 ₫",
-        "mess": "—",
-        "cpm": "—",
-        "tone": ""
-      },
-      {
-        "name": "Vd 16 - 10/12",
-        "sub": "Bật",
-        "spend": "1.664 ₫",
+        "spend": "10.148 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -403,7 +403,7 @@
       {
         "name": "Vd 12 - 10/12",
         "sub": "Bật",
-        "spend": "1.105 ₫",
+        "spend": "8.620 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
