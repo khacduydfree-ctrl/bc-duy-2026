@@ -1,22 +1,22 @@
 {
-  "syncedAtUtc": "2026-12-14T03:06:00.000Z",
-  "syncedLabel": "14/12 · Ca 10:00 VN",
+  "syncedAtUtc": "2026-12-14T04:04:00.000Z",
+  "syncedLabel": "14/12 · Ca 11:00 VN",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
       "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "Còn 82,1% gói 5h · còn 85,4% gói tuần · kiểm tra 10:05 VN",
+      "status": "Còn 74% gói 5h · còn 84,3% gói tuần · kiểm tra 11:00 VN",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 82.1,
+          "remain": 74,
           "resetUtc": "2026-12-14T07:01:02.000Z",
           "color": "green"
         },
         {
           "label": "Gói tuần",
-          "remain": 85.4,
+          "remain": 84.3,
           "resetUtc": "2026-12-20T02:47:39.000Z",
           "color": "green"
         },
@@ -37,7 +37,7 @@
     {
       "name": "Google Gemini · Antigravity (TK 1)",
       "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "Chưa đọc được lúc 10:05 · giữ mốc 10:05 ngày 13/12",
+      "status": "Chưa đọc được lúc 11:00 · giữ mốc 10:05 ngày 13/12",
       "statusType": "warn",
       "bars": [
         {
@@ -63,18 +63,18 @@
     {
       "name": "Codex / ChatGPT Plus",
       "accountId": "Gói Plus (dùng chung Codex & ChatGPT)",
-      "status": "Còn 93% gói 5h · còn 62% gói tuần · kiểm tra 10:05 VN",
+      "status": "Còn 89% gói 5h · còn 61% gói tuần · kiểm tra 11:00 VN",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 93,
+          "remain": 89,
           "resetUtc": "2026-12-14T06:21:05.000Z",
           "color": "green"
         },
         {
           "label": "Gói tuần",
-          "remain": 62,
+          "remain": 61,
           "resetUtc": "2026-12-19T04:00:16.000Z",
           "color": "green"
         }
@@ -83,7 +83,7 @@
     {
       "name": "Claude (Anthropic)",
       "accountId": "Tài khoản Claude trực tiếp",
-      "status": "Cần đăng nhập lại · kiểm tra 10:05 ngày 14/12",
+      "status": "Cần đăng nhập lại · kiểm tra 11:00 ngày 14/12",
       "statusType": "err",
       "bars": []
     }
@@ -92,7 +92,7 @@
     "totalFollowersPill": "6.865 followers",
     "yesterday": {
       "tabLabel": "12/12",
-      "label": "12/12 · Kỳ vừa kết thúc theo giờ Facebook · đọc ca 10:01 VN (13/12 đang chạy đến 15:00 VN) · Tiếp cận cộng theo từng trang",
+      "label": "12/12 · Kỳ vừa kết thúc theo giờ Facebook · đọc ca 11:01 VN (13/12 đang chạy đến 15:00 VN) · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+5",
       "totalReach": "10.433",
       "totalEngage": "375",
@@ -157,7 +157,7 @@
     },
     "week": {
       "tabLabel": "7 ngày (06–12/12)",
-      "label": "06–12/12 · Kỳ vừa kết thúc theo giờ Facebook · đọc ca 10:01 VN · Tiếp cận cộng theo từng trang",
+      "label": "06–12/12 · Kỳ vừa kết thúc theo giờ Facebook · đọc ca 11:01 VN · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+629",
       "totalReach": "169.193",
       "totalEngage": "7.070",
@@ -223,48 +223,48 @@
   },
   "adsGalaxy": {
     "shortTitle": "3A. Ads Galaxy",
-    "accountSub": "TKQC 1143878357152025 · 4/145 chiến dịch bật lúc 10:02 VN",
+    "accountSub": "TKQC 1143878357152025 · 4/145 chiến dịch bật lúc 11:01 VN",
     "activeCamps": 4,
-    "detailLabel": "4 chiến dịch có chi tiêu 13/12 đến 19:02 · giờ Thái Bình Dương (khớp 100% tổng Meta; chốt 12/12: 668.581 ₫ / 10 Mess)",
+    "detailLabel": "4 chiến dịch có chi tiêu 13/12 đến 20:01 · giờ Thái Bình Dương (khớp 100% tổng Meta; chốt 12/12: 668.581 ₫ / 10 Mess)",
     "yesterday": {
       "dateLabel": "12/12 · giờ Thái Bình Dương",
       "spend": "668.581 ₫",
       "mess": "10",
       "cpm": "66.858 ₫",
-      "checkedAtUtc": "2026-12-14T03:02:00Z",
-      "anomaly": "Chốt 12/12 PST tổng chi 668.581 ₫ / 10 Mess (CP/Mess cao 66.858 ₫; riêng 3 camp tin nhắn 64.340 ₫/Mess, trừ camp phủ View phủ 47nt 25.181 ₫). Hai camp tiêu lớn nhất đều còn 1 cảnh báo cột Hành động (Độ Đào - 16/9 - 3 điều đặc biệt: 418.117 ₫ / 6 Mess; NT - ấm 30/11: 143.687 ₫ / 2 Mess); Độ Đào - 16/9 - cam kết giữ giá tốt (81.596 ₫ / 2 Mess — 40.798 ₫/Mess). Không có cảnh báo cấp tài khoản hay bản nháp chưa đăng.",
+      "checkedAtUtc": "2026-12-14T04:01:00Z",
+      "anomaly": "Chốt 12/12 PST tổng chi 668.581 ₫ / 10 Mess (CP/Mess cao 66.858 ₫; riêng 3 camp tin nhắn 64.340 ₫/Mess khi tách View phủ 47nt 25.181 ₫). Hai camp chi chính đều còn 1 cảnh báo cột Hành động (Độ Đào - 16/9 - 3 điều đặc biệt: 418.117 ₫ / 6 Mess; NT - ấm 30/11: 143.687 ₫ / 2 Mess); Độ Đào - 16/9 - cam kết giữ giá tốt (81.596 ₫ / 2 Mess — 40.798 ₫/Mess). 0 cảnh báo cấp tài khoản, 0 bản nháp chưa đăng.",
       "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "13/12 đến 19:02 · giờ Thái Bình Dương",
-      "spend": "406.563 ₫",
+      "dateLabel": "13/12 đến 20:01 · giờ Thái Bình Dương",
+      "spend": "424.799 ₫",
       "mess": "7",
-      "cpm": "58.080 ₫",
-      "checkedAtUtc": "2026-12-14T03:02:00Z",
-      "anomaly": "CP/Mess hôm nay cải thiện còn 58.080 ₫ (-13,1% vs 66.858 ₫ hôm qua; nhóm tin nhắn 54.225 ₫/Mess), nổi bật NT - ấm 30/11 đạt 31.640 ₫/Mess (94.919 ₫ / 3 Mess) và Độ Đào - 16/9 - 3 điều đặc biệt đạt 55.760 ₫/Mess (223.038 ₫ / 4 Mess). Tuy nhiên Độ Đào - 16/9 - cam kết đã chi 61.620 ₫ qua 19h PST vẫn 0 Mess (hôm qua 2 Mess) và 2 camp chủ lực vẫn còn 1 cảnh báo cột Hành động. 0 cảnh báo cấp tài khoản, 0 bản nháp chưa đăng.",
+      "cpm": "60.686 ₫",
+      "checkedAtUtc": "2026-12-14T04:01:00Z",
+      "anomaly": "CP/Mess chung vẫn tốt hơn hôm qua (60.686 ₫ vs 66.858 ₫; nhóm 3 camp tin nhắn 56.675 ₫/Mess), nổi bật NT - ấm 30/11 giữ giá tốt 34.460 ₫/Mess (103.381 ₫ / 3 Mess). Tuy nhiên 1 giờ qua (so với 10:02 VN) đã tiêu thêm +18.236 ₫ nhưng chưa có thêm Mess; Độ Đào - 16/9 - cam kết chi 63.185 ₫ vẫn 0 Mess (hôm qua 40.798 ₫/Mess) và 2 camp chủ lực vẫn còn cảnh báo cột Hành động. 0 cảnh báo cấp tài khoản, 0 bản nháp chưa đăng.",
       "anomalyLevel": "warn"
     },
     "rows": [
       {
         "name": "Độ Đào - 16/9 - 3 điều đặc biệt",
         "sub": "Bật · Cảnh báo: 1 cảnh báo + 1 đề xuất (12/12: 418.117 ₫ / 6 Mess)",
-        "spend": "223.038 ₫",
+        "spend": "230.161 ₫",
         "mess": "4",
-        "cpm": "55.760 ₫",
+        "cpm": "57.540 ₫",
         "tone": ""
       },
       {
         "name": "NT - ấm 30/11",
         "sub": "Bật · Cảnh báo: 1 cảnh báo (12/12: 143.687 ₫ / 2 Mess)",
-        "spend": "94.919 ₫",
+        "spend": "103.381 ₫",
         "mess": "3",
-        "cpm": "31.640 ₫",
+        "cpm": "34.460 ₫",
         "tone": "hi"
       },
       {
         "name": "Độ Đào - 16/9 - cam kết",
         "sub": "Bật · 2 đề xuất (12/12: 81.596 ₫ / 2 Mess)",
-        "spend": "61.620 ₫",
+        "spend": "63.185 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": "lo"
@@ -272,74 +272,74 @@
       {
         "name": "View phủ 47nt",
         "sub": "Bật · Camp phủ (12/12: 25.181 ₫ / 0 Mess)",
-        "spend": "26.986 ₫",
+        "spend": "28.072 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
       }
     ],
-    "inboxSummary": "Inbox 4 trang · giờ VN · 14/12: 1 mới (Bể bơi 47 NT lúc 08:14) · 13/12: 8 mới (2 Galaxy Tây Sơn, 2 Bể bơi 47 NT, 4 Độ Đào; +5 khách cũ: 1 Galaxy Tây Sơn, 1 Bể bơi 47 NT, 3 Độ Đào) · tin nhắn đầu tiên của khách · đọc ca 10:01."
+    "inboxSummary": "Inbox 4 trang · giờ VN · 14/12: 2 mới (2 Bể bơi 47 NT lúc 08:14, 10:42) · 13/12: 8 mới (2 Galaxy Tây Sơn, 2 Bể bơi 47 NT, 4 Độ Đào; +5 khách cũ: 1 Galaxy Tây Sơn, 1 Bể bơi 47 NT, 3 Độ Đào) · tin nhắn đầu tiên của khách · đọc ca 11:01."
   },
   "adsSonn": {
     "shortTitle": "3B. Ads SONN",
-    "accountSub": "TKQC 350946655681317 · 13/19 chiến dịch bật lúc 10:02 VN",
+    "accountSub": "TKQC 350946655681317 · 13/19 chiến dịch bật lúc 11:01 VN",
     "activeCamps": 13,
-    "detailLabel": "13/13 camp bật đều có chi tiêu 14/12 đến 10:02 · giờ VN (khớp 100% tổng Meta 247.488 ₫; 0 camp bật 0 ₫)",
+    "detailLabel": "13/13 camp bật đều có chi tiêu 14/12 đến 11:01 · giờ VN (khớp 100% tổng Meta 360.443 ₫; 0 camp bật 0 ₫)",
     "yesterday": {
       "dateLabel": "13/12 · giờ VN",
-      "spend": "1.335.894 ₫",
+      "spend": "1.336.663 ₫",
       "mess": "20",
-      "cpm": "66.795 ₫",
-      "checkedAtUtc": "2026-12-14T03:02:00Z",
-      "anomaly": "Chốt 13/12 tổng chi 1.335.894 ₫ / 20 Mess, CP/Mess cao 66.795 ₫ (nhóm tin nhắn 65.099 ₫/Mess nếu trừ PHỦ VIDEO 33.913 ₫), phân hóa mạnh: Vd 2 - 5/12 (196.038 ₫ / 1 Mess) và Vd 10 - 6/12 (157.715 ₫ / 1 Mess) đội giá; Vd 13 - 10/12 đốt 66.810 ₫ / 0 Mess. Nhóm giá tốt là Vd 18 (28.813 ₫/2 Mess), Vd 12 (32.692 ₫/2 Mess), Vd 16 (36.283 ₫/2 Mess) và Vd 11 (36.547 ₫/3 Mess).",
+      "cpm": "66.833 ₫",
+      "checkedAtUtc": "2026-12-14T04:01:00Z",
+      "anomaly": "Chốt 13/12 tổng chi 1.336.663 ₫ / 20 Mess (Meta vừa chốt bổ sung +769 ₫ so với ca 10:02 VN), CP/Mess cao 66.833 ₫ (nhóm 12 camp tin nhắn 65.138 ₫/Mess khi tách PHỦ VIDEO 33.913 ₫), phân hóa mạnh: Vd 2 - 5/12 (196.072 ₫ / 1 Mess) và Vd 10 - 6/12 (157.771 ₫ / 1 Mess) đội giá; Vd 13 - 10/12 đốt 66.810 ₫ / 0 Mess. Nhóm giá tốt là Vd 18 (28.813 ₫/2 Mess), Vd 12 (32.692 ₫/2 Mess), Vd 16 (36.283 ₫/2 Mess) và Vd 11 (36.547 ₫/3 Mess).",
       "anomalyLevel": "warn"
     },
     "today": {
-      "dateLabel": "14/12 đến 10:02 · giờ VN",
-      "spend": "247.488 ₫",
-      "mess": "4",
-      "cpm": "61.872 ₫",
-      "checkedAtUtc": "2026-12-14T03:02:00Z",
-      "anomaly": "Đến 10:02 sáng mới chỉ 3/12 camp tin nhắn ra Mess (Vd 2 - 5/12 đảo chiều tốt 15.149 ₫/2 Mess, Vd 18 - 10/12 13.390 ₫/1 Mess, Vd 5 - 6/12 27.952 ₫/1 Mess). Còn 9/12 camp tin nhắn đã chi tổng 167.602 ₫ nhưng 0 Mess (nặng nhất: Vd 14 30.442 ₫, Vd 10 29.986 ₫, Vd 6 25.216 ₫, Vd 9 25.174 ₫; riêng Vd 13 nối dài chuỗi 0 Mess từ hôm qua). 0 cảnh báo cấp tài khoản, đang tồn 1 bản nháp chưa đăng (Quảng cáo Lượt tương tác mới).",
+      "dateLabel": "14/12 đến 11:01 · giờ VN",
+      "spend": "360.443 ₫",
+      "mess": "5",
+      "cpm": "72.089 ₫",
+      "checkedAtUtc": "2026-12-14T04:01:00Z",
+      "anomaly": "Trong 1 giờ qua (10:02 → 11:01 VN) chi tiêu tăng mạnh +112.955 ₫ nhưng chỉ thêm 1 Mess (Vd 5 - 6/12), đẩy CP/Mess vọt lên 72.089 ₫ (nhóm 12 camp tin nhắn 70.202 ₫/Mess — cao hơn hôm qua). Chỉ 3/12 camp tin nhắn ra Mess giá tốt (Vd 18 17.476 ₫, Vd 2 20.886 ₫, Vd 5 23.321 ₫), còn 9/12 camp tin nhắn đã chi 245.120 ₫ (68% tổng chi) vẫn 0 Mess (nặng nhất: Vd 10 43.658 ₫, Vd 14 36.845 ₫, Vd 6 36.793 ₫, Vd 9 34.536 ₫, Vd 11 30.644 ₫; Vd 13 nối dài chuỗi 0 Mess từ hôm qua). 0 cảnh báo cấp tài khoản, đang tồn 1 bản nháp chưa đăng (Quảng cáo Lượt tương tác mới).",
       "anomalyLevel": "warn"
     },
     "rows": [
       {
-        "name": "Vd 14 - 10/12",
-        "sub": "Bật · 3 đề xuất (13/12: 119.106 ₫ / 2 Mess)",
-        "spend": "30.442 ₫",
+        "name": "Vd 5 - 6/12",
+        "sub": "Bật · 3 đề xuất (13/12: 129.949 ₫ / 3 Mess)",
+        "spend": "46.642 ₫",
+        "mess": "2",
+        "cpm": "23.321 ₫",
+        "tone": "hi"
+      },
+      {
+        "name": "Vd 10 - 6/12",
+        "sub": "Bật · 2 đề xuất (13/12: 157.771 ₫ / 1 Mess)",
+        "spend": "43.658 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": "lo"
       },
       {
         "name": "Vd 2 - 5/12",
-        "sub": "Bật · 1 đề xuất (13/12: 196.038 ₫ / 1 Mess)",
-        "spend": "30.298 ₫",
+        "sub": "Bật · 1 đề xuất (13/12: 196.072 ₫ / 1 Mess)",
+        "spend": "41.771 ₫",
         "mess": "2",
-        "cpm": "15.149 ₫",
+        "cpm": "20.886 ₫",
         "tone": "hi"
       },
       {
-        "name": "Vd 10 - 6/12",
-        "sub": "Bật · 2 đề xuất (13/12: 157.715 ₫ / 1 Mess)",
-        "spend": "29.986 ₫",
+        "name": "Vd 14 - 10/12",
+        "sub": "Bật · 3 đề xuất (13/12: 119.106 ₫ / 2 Mess)",
+        "spend": "36.845 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": "lo"
       },
       {
-        "name": "Vd 5 - 6/12",
-        "sub": "Bật · 3 đề xuất (13/12: 129.949 ₫ / 3 Mess)",
-        "spend": "27.952 ₫",
-        "mess": "1",
-        "cpm": "27.952 ₫",
-        "tone": "hi"
-      },
-      {
         "name": "Vd 6 - 6/12",
-        "sub": "Bật · 2 đề xuất (13/12: 136.703 ₫ / 2 Mess)",
-        "spend": "25.216 ₫",
+        "sub": "Bật · 2 đề xuất (13/12: 137.382 ₫ / 2 Mess)",
+        "spend": "36.793 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": "lo"
@@ -347,7 +347,7 @@
       {
         "name": "Vd 9 - 6/12",
         "sub": "Bật · 3 đề xuất (13/12: 94.967 ₫ / 1 Mess)",
-        "spend": "25.174 ₫",
+        "spend": "34.536 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": "lo"
@@ -355,15 +355,15 @@
       {
         "name": "Vd 11 - 10/12",
         "sub": "Bật · 3 đề xuất (13/12: 109.640 ₫ / 3 Mess)",
-        "spend": "18.189 ₫",
+        "spend": "30.644 ₫",
         "mess": "—",
         "cpm": "—",
-        "tone": ""
+        "tone": "lo"
       },
       {
         "name": "Vd 1 mes 5/12",
         "sub": "Bật · 2 đề xuất (13/12: 95.480 ₫ / 1 Mess)",
-        "spend": "15.406 ₫",
+        "spend": "22.722 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -371,31 +371,15 @@
       {
         "name": "Vd 18 - 10/12",
         "sub": "Bật · 3 đề xuất (13/12: 57.625 ₫ / 2 Mess)",
-        "spend": "13.390 ₫",
+        "spend": "17.476 ₫",
         "mess": "1",
-        "cpm": "13.390 ₫",
+        "cpm": "17.476 ₫",
         "tone": "hi"
-      },
-      {
-        "name": "Vd 13 - 10/12",
-        "sub": "Bật · 2 đề xuất (13/12: 66.810 ₫ / 0 Mess)",
-        "spend": "12.004 ₫",
-        "mess": "—",
-        "cpm": "—",
-        "tone": "lo"
-      },
-      {
-        "name": "PHỦ VIDEO",
-        "sub": "Bật · 1 đề xuất · Camp phủ (13/12: 33.913 ₫ / 0 Mess)",
-        "spend": "8.246 ₫",
-        "mess": "—",
-        "cpm": "—",
-        "tone": ""
       },
       {
         "name": "Vd 16 - 10/12",
         "sub": "Bật · 3 đề xuất (13/12: 72.565 ₫ / 2 Mess)",
-        "spend": "6.545 ₫",
+        "spend": "14.528 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
@@ -403,7 +387,23 @@
       {
         "name": "Vd 12 - 10/12",
         "sub": "Bật · 3 đề xuất (13/12: 65.383 ₫ / 2 Mess)",
-        "spend": "4.640 ₫",
+        "spend": "13.099 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "tone": ""
+      },
+      {
+        "name": "Vd 13 - 10/12",
+        "sub": "Bật · 2 đề xuất (13/12: 66.810 ₫ / 0 Mess)",
+        "spend": "12.295 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "tone": "lo"
+      },
+      {
+        "name": "PHỦ VIDEO",
+        "sub": "Bật · 1 đề xuất · Camp phủ (13/12: 33.913 ₫ / 0 Mess)",
+        "spend": "9.434 ₫",
         "mess": "—",
         "cpm": "—",
         "tone": ""
