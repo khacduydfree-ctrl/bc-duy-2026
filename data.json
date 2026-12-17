@@ -1,11 +1,11 @@
 {
-  "syncedAtUtc": "2026-12-17T01:16:12.292Z",
-  "syncedLabel": "Ca 08:00 · 17/12/2026",
+  "syncedAtUtc": "2026-12-17T02:05:32.391Z",
+  "syncedLabel": "Ca 09:00 · 17/12/2026",
   "aiAccounts": [
     {
       "name": "Google Gemini · Antigravity (TK 2)",
       "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "17/12 08:14 VN chưa đọc được số mới. Mốc 16/12 10:05: 82,4% gói 5h (đã qua reset), 61% tuần.",
+      "status": "17/12 09:03 VN chưa đọc được số mới. Mốc 16/12 10:05: 82,4% gói 5h (đã qua reset), 61% tuần.",
       "statusType": "warn",
       "bars": [
         {
@@ -37,7 +37,7 @@
     {
       "name": "Google Gemini · Antigravity (TK 1)",
       "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "17/12 08:14 VN chưa đọc được số mới. Mốc 15/12 10:05: 66% gói 5h (đã qua reset), 40,2% tuần. Gói Claude & GPT tuần đã qua reset.",
+      "status": "17/12 09:03 VN chưa đọc được số mới. Mốc 15/12 10:05: 66% gói 5h (đã qua reset), 40,2% tuần. Gói Claude & GPT tuần đã qua reset.",
       "statusType": "warn",
       "bars": [
         {
@@ -63,18 +63,18 @@
     {
       "name": "Codex / ChatGPT Plus",
       "accountId": "Gói Plus (dùng chung Codex & ChatGPT)",
-      "status": "Còn 91% gói 5h · 98% gói tuần · kiểm tra 08:14 VN",
+      "status": "Còn 70% gói 5h · 95% gói tuần · kiểm tra 09:03 VN",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gói 5 giờ",
-          "remain": 91,
+          "remain": 70,
           "resetUtc": "2026-12-17T06:07:42.000Z",
           "color": "green"
         },
         {
           "label": "Gói tuần",
-          "remain": 98,
+          "remain": 95,
           "resetUtc": "2026-12-23T20:07:42.000Z",
           "color": "green"
         }
@@ -83,25 +83,25 @@
     {
       "name": "Claude (Anthropic)",
       "accountId": "Tài khoản Claude trực tiếp",
-      "status": "Cần đăng nhập lại · kiểm tra 08:14 ngày 17/12",
+      "status": "Cần đăng nhập lại · kiểm tra 09:03 ngày 17/12",
       "statusType": "err",
       "bars": []
     }
   ],
   "pageMetrics": {
-    "totalFollowersPill": "6.988 followers",
+    "totalFollowersPill": "6.989 followers",
     "yesterday": {
       "tabLabel": "16/12",
-      "label": "16/12 · Số tạm tính lúc 08:15 VN, kỳ Meta kết thúc 15:00 VN ngày 17/12 · Tiếp cận cộng theo từng trang",
+      "label": "16/12 · Số tạm tính lúc 09:04 VN, kỳ Meta kết thúc 15:00 VN ngày 17/12 · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+43",
-      "totalReach": "33.191",
-      "totalEngage": "716",
+      "totalReach": "34.951",
+      "totalEngage": "756",
       "rows": [
         {
           "page": "1% mỗi ngày của Gymer",
           "followers": "59",
           "newFollows": 1,
-          "reach": "1.131",
+          "reach": "1.203",
           "engage": "11",
           "tone": ""
         },
@@ -109,7 +109,7 @@
           "page": "Cô Em Độ Đào",
           "followers": "69",
           "newFollows": 2,
-          "reach": "4.647",
+          "reach": "4.731",
           "engage": "30",
           "tone": ""
         },
@@ -117,15 +117,15 @@
           "page": "Bác Sĩ Nam Nguyễn",
           "followers": "2.010",
           "newFollows": 0,
-          "reach": "5.395",
-          "engage": "191",
+          "reach": "5.831",
+          "engage": "202",
           "tone": ""
         },
         {
           "page": "Nâng Ngực Bác Sĩ Nam Nguyễn",
           "followers": "1.947",
           "newFollows": 0,
-          "reach": "235",
+          "reach": "237",
           "engage": "2",
           "tone": ""
         },
@@ -133,40 +133,40 @@
           "page": "Galaxy Fitness - Private Gym",
           "followers": "26",
           "newFollows": 2,
-          "reach": "1.051",
-          "engage": "23",
+          "reach": "1.126",
+          "engage": "24",
           "tone": ""
         },
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "1.056",
+          "followers": "1.057",
           "newFollows": 38,
-          "reach": "17.899",
-          "engage": "416",
+          "reach": "18.863",
+          "engage": "443",
           "tone": "hi"
         },
         {
           "page": "Độ Đào By Galaxy Fitness",
           "followers": "1.821",
           "newFollows": 0,
-          "reach": "2.833",
-          "engage": "43",
+          "reach": "2.960",
+          "engage": "44",
           "tone": "hi"
         }
       ]
     },
     "week": {
       "tabLabel": "7 ngày (10–16/12)",
-      "label": "10–16/12 · Số tạm tính lúc 08:15 VN, kỳ Meta kết thúc 15:00 VN ngày 17/12 · Tiếp cận cộng theo từng trang",
+      "label": "10–16/12 · Số tạm tính lúc 09:04 VN, kỳ Meta kết thúc 15:00 VN ngày 17/12 · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+328",
-      "totalReach": "157.877",
-      "totalEngage": "5.717",
+      "totalReach": "159.967",
+      "totalEngage": "5.757",
       "rows": [
         {
           "page": "1% mỗi ngày của Gymer",
           "followers": "59",
           "newFollows": 4,
-          "reach": "5.616",
+          "reach": "5.687",
           "engage": "112",
           "tone": ""
         },
@@ -174,7 +174,7 @@
           "page": "Cô Em Độ Đào",
           "followers": "69",
           "newFollows": 6,
-          "reach": "13.945",
+          "reach": "14.035",
           "engage": "186",
           "tone": ""
         },
@@ -182,15 +182,15 @@
           "page": "Bác Sĩ Nam Nguyễn",
           "followers": "2.010",
           "newFollows": 6,
-          "reach": "15.410",
-          "engage": "1.614",
+          "reach": "15.899",
+          "engage": "1.625",
           "tone": ""
         },
         {
           "page": "Nâng Ngực Bác Sĩ Nam Nguyễn",
           "followers": "1.947",
           "newFollows": 4,
-          "reach": "4.261",
+          "reach": "4.267",
           "engage": "144",
           "tone": ""
         },
@@ -198,24 +198,24 @@
           "page": "Galaxy Fitness - Private Gym",
           "followers": "26",
           "newFollows": 7,
-          "reach": "7.875",
-          "engage": "144",
+          "reach": "7.920",
+          "engage": "145",
           "tone": ""
         },
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "1.056",
+          "followers": "1.057",
           "newFollows": 270,
-          "reach": "80.258",
-          "engage": "2.751",
+          "reach": "81.524",
+          "engage": "2.778",
           "tone": "hi"
         },
         {
           "page": "Độ Đào By Galaxy Fitness",
           "followers": "1.821",
           "newFollows": 31,
-          "reach": "30.512",
-          "engage": "766",
+          "reach": "30.635",
+          "engage": "767",
           "tone": "hi"
         }
       ]
@@ -223,48 +223,48 @@
   },
   "adsGalaxy": {
     "shortTitle": "3A. Ads Galaxy",
-    "accountSub": "TKQC 1143878357152025 · 3 chiến dịch bật · Meta Ads 08:12 VN",
+    "accountSub": "TKQC 1143878357152025 · 3 chiến dịch bật · Meta Ads 09:01–09:03 VN",
     "activeCamps": 3,
-    "detailLabel": "Nguồn Meta Ads Manager qua Ads Sơn eyes, 08:11–08:12 VN. Mess là lượt bắt đầu cuộc trò chuyện qua tin nhắn (messaging_conversation_started_7d). CP/Mess dùng tổng chi toàn tài khoản.",
+    "detailLabel": "Nguồn Meta Ads Manager qua Ads Sơn eyes, 09:01–09:03 VN. Mess là lượt bắt đầu cuộc trò chuyện qua tin nhắn (messaging_conversation_started_7d). CP/Mess dùng tổng chi toàn tài khoản.",
     "yesterday": {
       "dateLabel": "15/12 · giờ Los Angeles (PST)",
-      "spend": "609.340 ₫",
+      "spend": "609.376 ₫",
       "mess": "4",
-      "cpm": "152.335 ₫",
-      "anomaly": "Chi phí 152.335 ₫/Mess cho 4 lượt bắt đầu chat.",
+      "cpm": "152.344 ₫",
+      "anomaly": "CP/Mess toàn tài khoản 152.344 ₫.",
       "anomalyLevel": "info"
     },
     "today": {
-      "dateLabel": "16/12 · tới 17:12 PST (08:12 VN ngày 17/12)",
-      "spend": "420.495 ₫",
-      "mess": "7",
-      "cpm": "60.071 ₫",
-      "anomaly": "Độ Đào 15/12 chi 58% tổng chi, 122.005 ₫/Mess. FIT noel đã tắt và có chi trong ngày.",
+      "dateLabel": "16/12 · chốt 18:01–18:03 PST (09:01–09:03 VN ngày 17/12)",
+      "spend": "455.302 ₫",
+      "mess": "8",
+      "cpm": "56.913 ₫",
+      "anomaly": "CP/Mess giảm 62,6%. NT - ấm 30/11 có 1 cảnh báo và chỉnh sửa chưa đăng. FIT noel đã tắt, ghi nhận chi 21.798 ₫ trong ngày.",
       "anomalyLevel": "info"
     },
     "rows": [
       {
         "name": "Độ Đào 15/12",
-        "spend": "244.009 ₫",
-        "mess": "2",
-        "cpm": "122.005 ₫",
-        "sub": "Bật",
+        "spend": "254.590 ₫",
+        "mess": "3",
+        "cpm": "84.863 ₫",
+        "sub": "",
         "tone": ""
       },
       {
         "name": "NT - ấm 30/11",
-        "spend": "129.676 ₫",
+        "spend": "152.762 ₫",
         "mess": "4",
-        "cpm": "32.419 ₫",
-        "sub": "Bật",
+        "cpm": "38.191 ₫",
+        "sub": "1 cảnh báo · chỉnh sửa chưa đăng",
         "tone": ""
       },
       {
         "name": "View phủ 47nt",
-        "spend": "25.012 ₫",
-        "mess": "0",
+        "spend": "26.152 ₫",
+        "mess": "—",
         "cpm": "—",
-        "sub": "Bật · 484 ThruPlay",
+        "sub": "",
         "tone": ""
       },
       {
@@ -276,84 +276,84 @@
         "tone": ""
       }
     ],
-    "inboxSummary": "Inbox 4 trang · 17/12 tới 08:15 VN: 1 hội thoại mới · 16/12: 16. Tây Sơn 0/3, Bể bơi 47 Nguyễn Tuân 1/9, Độ Đào 0/2, Báck Khoa Giảm Ki 0/2."
+    "inboxSummary": "Inbox 4 trang · hội thoại mở mới theo tin nhắn đầu tiên · 17/12 tới 09:04 VN: 2 · 16/12: 9. Tây Sơn 0/2, Bể bơi 47 Nguyễn Tuân 1/3, Độ Đào 1/2, Báck Khoa Giảm Ki 0/2."
   },
   "adsSonn": {
     "shortTitle": "3B. Ads SONN",
-    "accountSub": "TKQC 350946655681317 · 7 chiến dịch bật · Meta Ads 08:11 VN",
+    "accountSub": "TKQC 350946655681317 · 7 chiến dịch bật · Meta Ads 09:01–09:03 VN",
     "activeCamps": 7,
-    "detailLabel": "Nguồn Meta Ads Manager qua Ads Sơn eyes, 08:11–08:12 VN. Mess là lượt bắt đầu cuộc trò chuyện qua tin nhắn (messaging_conversation_started_7d). CP/Mess dùng tổng chi toàn tài khoản.",
+    "detailLabel": "Nguồn Meta Ads Manager qua Ads Sơn eyes, 09:01–09:03 VN. Mess là lượt bắt đầu cuộc trò chuyện qua tin nhắn (messaging_conversation_started_7d). CP/Mess dùng tổng chi toàn tài khoản.",
     "yesterday": {
       "dateLabel": "16/12 · giờ Việt Nam",
-      "spend": "1.043.535 ₫",
+      "spend": "1.043.582 ₫",
       "mess": "18",
-      "cpm": "57.974 ₫",
-      "anomaly": "Vd 5 - 6/12 ghi nhận 69.962 ₫/Mess.",
+      "cpm": "57.977 ₫",
+      "anomaly": "CP/Mess toàn tài khoản 57.977 ₫.",
       "anomalyLevel": "info"
     },
     "today": {
-      "dateLabel": "17/12 · tới 08:11 VN",
-      "spend": "114.230 ₫",
-      "mess": "0",
-      "cpm": "—",
-      "anomaly": "6 chiến dịch tin nhắn đã chi 109.695 ₫ và chưa ghi nhận lượt bắt đầu chat.",
+      "dateLabel": "17/12 · số lúc 09:01–09:03 VN",
+      "spend": "164.555 ₫",
+      "mess": "1",
+      "cpm": "164.555 ₫",
+      "anomaly": "CP/Mess đầu ngày gấp 2,84 lần hôm qua. Vd 5 - 6/12 mang về lượt duy nhất. 5 chiến dịch tin nhắn còn lại chi 103.206 ₫ và chưa ghi nhận lượt nào.",
       "anomalyLevel": "warn"
     },
     "rows": [
       {
         "name": "Vd 5 - 6/12",
-        "spend": "40.965 ₫",
-        "mess": "0",
-        "cpm": "—",
-        "sub": "Bật",
-        "tone": ""
-      },
-      {
-        "name": "Vd 12 - 10/12",
-        "spend": "19.635 ₫",
-        "mess": "0",
-        "cpm": "—",
-        "sub": "Bật",
+        "spend": "55.675 ₫",
+        "mess": "1",
+        "cpm": "55.675 ₫",
+        "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 2 - 5/12",
-        "spend": "15.671 ₫",
-        "mess": "0",
+        "spend": "26.846 ₫",
+        "mess": "—",
         "cpm": "—",
-        "sub": "Bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 12 - 10/12",
+        "spend": "26.661 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 1 mes 5/12",
-        "spend": "14.417 ₫",
-        "mess": "0",
+        "spend": "21.497 ₫",
+        "mess": "—",
         "cpm": "—",
-        "sub": "Bật",
-        "tone": ""
-      },
-      {
-        "name": "Vd 18 - 10/12",
-        "spend": "11.067 ₫",
-        "mess": "0",
-        "cpm": "—",
-        "sub": "Bật",
+        "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 10 - 6/12",
-        "spend": "7.940 ₫",
-        "mess": "0",
+        "spend": "15.537 ₫",
+        "mess": "—",
         "cpm": "—",
-        "sub": "Bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 18 - 10/12",
+        "spend": "12.665 ₫",
+        "mess": "—",
+        "cpm": "—",
+        "sub": "",
         "tone": ""
       },
       {
         "name": "PHỦ VIDEO",
-        "spend": "4.535 ₫",
-        "mess": "0",
+        "spend": "5.674 ₫",
+        "mess": "—",
         "cpm": "—",
-        "sub": "Bật · 121 ThruPlay",
+        "sub": "",
         "tone": ""
       }
     ]
