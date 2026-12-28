@@ -1,22 +1,23 @@
 {
-  "syncedAtUtc": "2026-12-28T08:03:30.000Z",
-  "syncedLabel": "28/12/2026 · 15:03 VN (AI 15:00 · Ads 15:02 · Page 15:01)",
+  "syncedAtUtc": "2026-12-28T08:58:00.000Z",
+  "syncedLabel": "28/12/2026 · 15:58 VN (AI · Web · Page · Ads & Quỹ)",
   "aiAccounts": [
     {
-      "name": "Google Gemini · Antigravity (TK 2)",
-      "accountId": "Tài khoản chính đang chạy (antigravityAgent)",
-      "status": "Lúc 15:00 VN còn 95,4% Gemini 5g (reset 18:05 VN) · 92,5% Gemini tuần · 100% Claude/GPT tuần",
+      "name": "Google Gemini · dichvugalaxynt",
+      "accountId": "Tài khoản Antigravity đang dùng",
+      "badge": "Hoạt động tốt",
+      "status": "Lúc 15:55 VN còn 93,1% Gemini 5g (reset 18:05 VN) · 91,8% Gemini tuần · 100% Claude/GPT tuần",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gemini 5 giờ",
-          "remain": 95,
+          "remain": 93.1,
           "resetUtc": "2026-12-28T11:05:56.000Z",
           "color": "green"
         },
         {
           "label": "Gemini tuần",
-          "remain": 93,
+          "remain": 91.8,
           "resetUtc": "2027-01-04T02:54:08.000Z",
           "color": "green"
         },
@@ -29,37 +30,11 @@
       ]
     },
     {
-      "name": "Google Gemini · Antigravity (TK 1)",
-      "accountId": "Tài khoản phụ (Google Gemini Antigravity)",
-      "status": "Chưa đọc được lúc 15:00 VN · số gần nhất 40,2% ngày 15/12",
+      "name": "Claude · App máy tính",
+      "accountId": "Claude Desktop (tuanvcjsc@gmail.com)",
+      "badge": "Cần đăng nhập lại",
+      "status": "App Claude đang mở trên Mac (Website editor PT) nhưng kết nối hạn mức báo cần đăng nhập lại Claude để đọc % tự động.",
       "statusType": "warn",
-      "bars": []
-    },
-    {
-      "name": "Codex / ChatGPT Plus",
-      "accountId": "Gói Plus (dùng chung Codex & ChatGPT)",
-      "status": "Lúc 15:00 VN còn 48% gói 5 giờ (reset 17:22 VN) · 76% gói tuần",
-      "statusType": "ok",
-      "bars": [
-        {
-          "label": "Gói 5 giờ",
-          "remain": 48,
-          "resetUtc": "2026-12-28T10:22:46.000Z",
-          "color": "green"
-        },
-        {
-          "label": "Gói tuần",
-          "remain": 76,
-          "resetUtc": "2027-01-04T00:12:44.000Z",
-          "color": "green"
-        }
-      ]
-    },
-    {
-      "name": "Claude (Anthropic)",
-      "accountId": "Tài khoản Claude trực tiếp",
-      "status": "Cần đăng nhập lại Claude · kiểm tra lúc 15:00 VN",
-      "statusType": "err",
       "bars": []
     }
   ],
@@ -197,7 +172,7 @@
     }
   },
   "adsGalaxy": {
-    "shortTitle": "3A. Ads Galaxy",
+    "shortTitle": "4A. Ads Galaxy",
     "accountSub": "TKQC 1143878357152025 · 2 chiến dịch bật · Meta Ads 15:02 VN",
     "activeCamps": 2,
     "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 15:02 VN · PST",
@@ -220,10 +195,14 @@
       "retrievedAtUtc": "2026-12-28T08:02:29.000Z"
     },
     "rows": [],
-    "inboxSummary": "Inbox 4 trang (giờ VN) · 28/12 đến 15:01: 6 hội thoại (Galaxy TS: 1; Bể bơi 47NT: 3; Độ Đào: 2; Báck Khoa Giảm Ki: 0) · Đối chiếu 27/12: 16 hội thoại có tương tác (Galaxy TS: 5; Bể bơi 47NT: 5; Độ Đào: 6; Báck Khoa Giảm Ki: 0)."
+    "inboxSummary": "Inbox 4 trang (giờ VN) · 28/12 đến 15:01: 6 hội thoại (Galaxy TS: 1; Bể bơi 47NT: 3; Độ Đào: 2; Báck Khoa Giảm Ki: 0) · Đối chiếu 27/12: 16 hội thoại có tương tác (Galaxy TS: 5; Bể bơi 47NT: 5; Độ Đào: 6; Báck Khoa Giảm Ki: 0).",
+    "finance": {
+      "blocked": true,
+      "note": "Chưa đọc được Dư nợ / Quỹ / Lịch sử pay do via Văn Mạnh trên TKQC 1143878357152025 hiện chỉ có quyền Nhà phân tích (cần nâng lên Quản trị viên)."
+    }
   },
   "adsSonn": {
-    "shortTitle": "3B. Ads SONN",
+    "shortTitle": "4B. Ads SONN",
     "accountSub": "TKQC 350946655681317 · 8 chiến dịch bật · Meta Ads 15:02 VN",
     "activeCamps": 8,
     "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 15:02 VN · VN",
@@ -334,6 +313,204 @@
         "sub": "",
         "tone": ""
       }
-    ]
+    ],
+    "finance": {
+      "blocked": false,
+      "updatedLabel": "Billing 15:57 VN · 28/12",
+      "balance": "430.441 ₫",
+      "balanceNote": "Ước tính gồm VAT 10%: 473.485 ₫ · Ngưỡng: 2.003.217 ₫",
+      "funds": "1.718.469 ₫",
+      "fundsNote": "Dự kiến còn sau khi trừ nợ & VAT: 1.244.984 ₫",
+      "extraNote": "Phương thức tự động: MasterCard ···· 1013 · Giới hạn chi tiêu ngày: 3.735.000 ₫",
+      "payments": [
+        {
+          "date": "28/12/2026",
+          "amount": "794.960 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107168209",
+          "type": "pay"
+        },
+        {
+          "date": "27/12/2026",
+          "amount": "521.765 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107163616",
+          "type": "pay"
+        },
+        {
+          "date": "26/12/2026",
+          "amount": "579.322 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107158854",
+          "type": "pay"
+        },
+        {
+          "date": "25/12/2026",
+          "amount": "1.385.484 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107156165",
+          "type": "pay"
+        },
+        {
+          "date": "25/12/2026",
+          "amount": "+5.000.000 ₫",
+          "method": "VNPAY",
+          "status": "Đã nạp tiền",
+          "invoice": "Nạp quỹ",
+          "type": "topup"
+        },
+        {
+          "date": "24/12/2026",
+          "amount": "499.891 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107148884",
+          "type": "pay"
+        },
+        {
+          "date": "23/12/2026",
+          "amount": "1.201.126 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107143674",
+          "type": "pay"
+        },
+        {
+          "date": "22/12/2026",
+          "amount": "1.095.142 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107138424",
+          "type": "pay"
+        }
+      ]
+    }
+  },
+  "webEditor": {
+    "sub": "website-pt · Cổng 8000 (Code trên Claude)",
+    "serverOnline": true,
+    "usersCount": 10,
+    "nap": {
+      "totalVnd": "10.000 ₫",
+      "doneCount": 1,
+      "totalCredit": 100,
+      "pendingCount": 0,
+      "todayCount": 0,
+      "recent": [
+        {
+          "ma": "BFC23146674",
+          "user": "Khắc Duy",
+          "vnd": "10.000 ₫",
+          "credit": 100,
+          "status": "xong",
+          "statusLabel": "Đã cộng",
+          "time": "24/12 17:36"
+        }
+      ]
+    },
+    "video": {
+      "doneCount": 10,
+      "totalCredit": 1400,
+      "runningCount": 0,
+      "errorCount": 0,
+      "todayCount": 0,
+      "byTemplate": [
+        {
+          "mau": "reel-galaxy",
+          "count": 3,
+          "credit": 300
+        },
+        {
+          "mau": "nana-gym",
+          "count": 3,
+          "credit": 300
+        },
+        {
+          "mau": "theo-mau",
+          "count": 2,
+          "credit": 600
+        },
+        {
+          "mau": "huong-dan-tap",
+          "count": 1,
+          "credit": 100
+        },
+        {
+          "mau": "fitdungsai",
+          "count": 1,
+          "credit": 100
+        }
+      ],
+      "recent": [
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 18:42"
+        },
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 18:06"
+        },
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 17:10"
+        },
+        {
+          "mau": "theo-mau",
+          "user": "Khắc Duy",
+          "credit": "300 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 18:06"
+        },
+        {
+          "mau": "theo-mau",
+          "user": "Khắc Duy",
+          "credit": "300 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 17:57"
+        },
+        {
+          "mau": "nana-gym",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 10:31"
+        },
+        {
+          "mau": "huong-dan-tap",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "24/12 11:40"
+        },
+        {
+          "mau": "fitdungsai",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "23/12 18:26"
+        }
+      ]
+    }
   }
 }
