@@ -1,23 +1,23 @@
 {
-  "syncedAtUtc": "2026-12-28T13:11:06.000Z",
-  "syncedLabel": "28/12/2026 · 20:11 VN (AI · Web · Page · Ads & Quỹ)",
+  "syncedAtUtc": "2026-12-28T15:28:33.000Z",
+  "syncedLabel": "28/12/2026 · 22:28 VN (AI · Web · Page · Ads 21:05)",
   "aiAccounts": [
     {
       "name": "Google Gemini · dichvugalaxynt",
       "accountId": "Tài khoản Antigravity đang dùng",
       "badge": "Hoạt động tốt",
-      "status": "Lúc 20:11 VN còn 81,1% Gemini 5g (reset 23:05 VN) · 87,9% Gemini tuần · 100% Claude/GPT tuần",
+      "status": "Lúc 22:28 VN còn 78,1% Gemini 5g (reset 23:05 VN) · 87,6% Gemini tuần · 100% Claude/GPT tuần",
       "statusType": "ok",
       "bars": [
         {
           "label": "Gemini 5 giờ",
-          "remain": 81.1,
+          "remain": 78.1,
           "resetUtc": "2026-12-28T16:05:56.000Z",
           "color": "green"
         },
         {
           "label": "Gemini tuần",
-          "remain": 87.9,
+          "remain": 87.6,
           "resetUtc": "2027-01-04T02:54:08.000Z",
           "color": "green"
         },
@@ -33,16 +33,16 @@
       "name": "Claude · App máy tính",
       "accountId": "Claude Desktop (tuanvcjsc@gmail.com)",
       "badge": "Cần đăng nhập lại",
-      "status": "App Claude đang mở trên Mac (Website editor PT) nhưng kết nối hạn mức báo cần đăng nhập lại Claude để đọc % tự động.",
+      "status": "Kết nối hạn mức báo cần đăng nhập lại Claude để đọc % tự động.",
       "statusType": "warn",
       "bars": []
     }
   ],
   "pageMetrics": {
-    "totalFollowersPill": "7.095 followers",
+    "totalFollowersPill": "7.097 followers",
     "yesterday": {
       "tabLabel": "27/12",
-      "label": "27/12 · Meta Insights lúc 20:07 VN 28/12 (05:07 PST 28/12) · Tiếp cận cộng theo từng trang",
+      "label": "27/12 · Meta Insights lúc 21:05 VN 28/12 · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+3",
       "totalReach": "7.371",
       "totalEngage": "182",
@@ -81,7 +81,7 @@
         },
         {
           "page": "Galaxy Fitness - Private Gym",
-          "followers": "29",
+          "followers": "30",
           "newFollows": 0,
           "reach": "176",
           "engage": "7",
@@ -89,7 +89,7 @@
         },
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "1.172",
+          "followers": "1.173",
           "newFollows": 3,
           "reach": "1.984",
           "engage": "70",
@@ -107,7 +107,7 @@
     },
     "week": {
       "tabLabel": "7 ngày (21–27/12)",
-      "label": "7 ngày (21–27/12) · Meta Insights lúc 20:07 VN 28/12 · Tiếp cận cộng theo từng trang",
+      "label": "7 ngày (21–27/12) · Meta Insights lúc 21:05 VN 28/12 · Tiếp cận cộng theo từng trang",
       "totalNewFollows": "+86",
       "totalReach": "75.995",
       "totalEngage": "2.140",
@@ -146,7 +146,7 @@
         },
         {
           "page": "Galaxy Fitness - Private Gym",
-          "followers": "29",
+          "followers": "30",
           "newFollows": 4,
           "reach": "7.259",
           "engage": "141",
@@ -154,7 +154,7 @@
         },
         {
           "page": "Báck Khoa Giảm Ki",
-          "followers": "1.172",
+          "followers": "1.173",
           "newFollows": 55,
           "reach": "21.842",
           "engage": "831",
@@ -173,56 +173,56 @@
   },
   "adsGalaxy": {
     "shortTitle": "4A. Ads Galaxy",
-    "accountSub": "TKQC 1143878357152025 · 2 chiến dịch bật · Meta Ads 20:07 VN",
+    "accountSub": "TKQC 1143878357152025 · 2 chiến dịch bật · Meta Ads 21:05 VN",
     "activeCamps": 2,
-    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 20:07 VN · PST",
+    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 21:05 VN · PST",
     "yesterday": {
       "dateLabel": "27/12 · PST (đã chốt)",
-      "spend": "690.261 ₫",
+      "spend": "694.314 ₫",
       "mess": "5",
-      "cpm": "138.052 ₫",
-      "anomaly": "Độ Đào 15/12 tiêu 465.487 ₫ chỉ ra 1 mess (465.487 ₫/mess), kéo trung bình lên cao. NT - ấm 30/11 gánh chính với 224.774 ₫ / 4 mess (56.194 ₫/mess).",
+      "cpm": "138.863 ₫",
+      "anomaly": "Độ Đào 15/12 tiêu 467.343 ₫ chỉ ra 1 mess (467.343 ₫/mess), kéo trung bình lên cao. NT - ấm 30/11 gánh chính với 226.971 ₫ / 4 mess (56.743 ₫/mess).",
       "anomalyLevel": "warn",
-      "retrievedAtUtc": "2026-12-28T13:07:00.000Z"
+      "retrievedAtUtc": "2026-12-28T14:05:00.000Z"
     },
     "today": {
-      "dateLabel": "28/12 · đến 05:07 PST",
-      "spend": "184.455 ₫",
+      "dateLabel": "28/12 · đến 06:05 PST",
+      "spend": "268.230 ₫",
       "mess": "3",
-      "cpm": "61.485 ₫",
-      "anomaly": "Độ Đào 15/12 cải thiện mạnh đầu ngày PST (133.633 ₫ / 2 mess = 66.817 ₫/mess). NT - ấm 30/11 ra 1 mess giá 50.822 ₫ (mục tiêu Lead 0 KQ, đang có 1 cảnh báo và 1 bản chỉnh sửa chưa đăng).",
-      "anomalyLevel": "ok",
-      "retrievedAtUtc": "2026-12-28T13:07:00.000Z"
+      "cpm": "89.410 ₫",
+      "anomaly": "Chi tiêu tăng +83.775 ₫ trong 1 giờ qua nhưng không phát sinh thêm mess, đẩy CP/Mess từ 61.485 ₫ lên 89.410 ₫; NT - ấm 30/11 có 1 cảnh báo + bản chỉnh sửa chưa đăng. Quỹ trả trước về 0 ₫, dư nợ dồn lên 3.849.064 ₫.",
+      "anomalyLevel": "medium",
+      "retrievedAtUtc": "2026-12-28T14:05:00.000Z"
     },
     "rows": [
       {
         "name": "Độ Đào 15/12",
-        "spend": "133.633 ₫",
+        "spend": "189.851 ₫",
         "mess": "2",
-        "cpm": "66.817 ₫",
-        "anomaly": "Giá mess cải thiện mạnh đầu ngày PST so với hôm qua (465.487 ₫/mess); có 2 đề xuất.",
-        "anomalyLevel": "ok",
+        "cpm": "94.926 ₫",
+        "anomaly": "Có 2 đề xuất; không thêm mess trong 1h qua (CP/Mess tăng từ 66.817 ₫ lên 94.926 ₫).",
+        "anomalyLevel": "warn",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
         "name": "NT - ấm 30/11",
-        "spend": "50.822 ₫",
+        "spend": "78.379 ₫",
         "mess": "1",
-        "cpm": "50.822 ₫",
-        "anomaly": "Mục tiêu Lead (0 KQ) nhưng vẫn ra 1 mess chuẩn; đang có 1 cảnh báo + 1 bản chỉnh sửa chưa đăng.",
+        "cpm": "78.379 ₫",
+        "anomaly": "Tối ưu Lead (0 KQ) nhưng ghi nhận 1 mess chuẩn; có 1 cảnh báo + 1 bản chỉnh sửa chưa đăng.",
         "anomalyLevel": "warn",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       }
     ],
-    "inboxSummary": "Inbox 4 trang (giờ VN) · 28/12 đến 20:07: 12 hội thoại (Galaxy TS: 1; Bể bơi 47NT: 5; Độ Đào: 6; Báck Khoa Giảm Ki: 0) · Đối chiếu 27/12: 14 hội thoại (Galaxy TS: 5; Bể bơi 47NT: 4; Độ Đào: 5; Báck Khoa Giảm Ki: 0).",
+    "inboxSummary": "Inbox 4 trang (giờ VN) · 28/12 đến 21:02: 12 hội thoại (Galaxy TS: 1; Bể bơi 47NT: 5; Độ Đào: 6; Báck Khoa Giảm Ki: 0) · Đối chiếu 27/12: 14 hội thoại (Galaxy TS: 5; Bể bơi 47NT: 4; Độ Đào: 5; Báck Khoa Giảm Ki: 0).",
     "finance": {
       "blocked": false,
-      "updatedLabel": "Billing 20:07 VN · 28/12",
-      "balance": "3.768.782 ₫",
+      "updatedLabel": "Billing 21:05 VN · 28/12",
+      "balance": "3.849.064 ₫",
       "balanceNote": "Ngưỡng lập hóa đơn: 10.000.000 ₫ hoặc ngày 02/01/2027 · Giới hạn ngày: 2.970.012 ₫",
       "funds": "0 ₫",
       "fundsNote": "Tín dụng quảng cáo: 0 ₫ · Thẻ mặc định: MasterCard ···· 7344 (phụ: ···· 8230)",
@@ -273,9 +273,9 @@
   },
   "adsSonn": {
     "shortTitle": "4B. Ads SONN",
-    "accountSub": "TKQC 350946655681317 · 8 chiến dịch bật · Meta Ads 20:07 VN",
+    "accountSub": "TKQC 350946655681317 · 8 chiến dịch bật · Meta Ads 21:05 VN",
     "activeCamps": 8,
-    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 20:07 VN · VN",
+    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 28/12 lúc 21:05 VN · VN",
     "yesterday": {
       "dateLabel": "27/12 · VN (đã chốt)",
       "spend": "725.674 ₫",
@@ -286,21 +286,21 @@
       "retrievedAtUtc": "2026-12-28T13:07:00.000Z"
     },
     "today": {
-      "dateLabel": "28/12 · đến 20:07 VN",
-      "spend": "611.214 ₫",
-      "mess": "6",
-      "cpm": "101.869 ₫",
-      "anomaly": "3/7 camp mess (Vd 1 mes 5/12, vd 22 - 21/12, vd 19 - 21/12) tiêu tổng 162.747 ₫ (26,6% tổng chi) vẫn 0 mess. Vd 18 - 10/12 tăng cao lên 134.247 ₫/mess; Vd 5 - 6/12 tốt nhất còn 32.544 ₫/mess.",
-      "anomalyLevel": "warn",
-      "retrievedAtUtc": "2026-12-28T13:07:00.000Z"
+      "dateLabel": "28/12 · đến 21:05 VN",
+      "spend": "771.526 ₫",
+      "mess": "7",
+      "cpm": "110.218 ₫",
+      "anomaly": "3 camp Mess (Vd 1 mes 5/12, vd 19 - 21/12, vd 22 - 21/12) tiêu 91%–96% NS ngày (195.354 ₫) vẫn 0 mess. CP/Mess chung tăng vọt lên 110.218 ₫ (+36,7% so với hôm qua). Quỹ sau lần khấu trừ kế tiếp còn 872.049 ₫.",
+      "anomalyLevel": "high",
+      "retrievedAtUtc": "2026-12-28T14:05:00.000Z"
     },
     "rows": [
       {
         "name": "Vd 18 - 10/12",
-        "spend": "134.247 ₫",
-        "mess": "1",
-        "cpm": "134.247 ₫",
-        "anomaly": "Chi tiêu cao nhất, CP/Mess tăng mạnh so với hôm qua (43.658 ₫/mess).",
+        "spend": "173.556 ₫",
+        "mess": "2",
+        "cpm": "86.778 ₫",
+        "anomaly": "Đã tiêu ~91% NS (190k/ngày); thêm 1 mess trong giờ qua nhưng CP/Mess vẫn gấp đôi hôm qua (43.658 ₫).",
         "anomalyLevel": "warn",
         "status": "Đang hoạt động",
         "sub": "",
@@ -308,73 +308,73 @@
       },
       {
         "name": "Vd 10 - 6/12",
-        "spend": "132.061 ₫",
+        "spend": "171.840 ₫",
         "mess": "2",
-        "cpm": "66.031 ₫",
-        "anomaly": "Ra mess đều (NS 190k/ngày), hoạt động ổn định.",
-        "anomalyLevel": "ok",
+        "cpm": "85.920 ₫",
+        "anomaly": "Đã tiêu ~90% NS (190k/ngày); CP/Mess gấp đôi hôm qua (41.471 ₫).",
+        "anomalyLevel": "warn",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 12 - 10/12",
-        "spend": "93.802 ₫",
+        "spend": "116.555 ₫",
         "mess": "1",
-        "cpm": "93.802 ₫",
-        "anomaly": "CP/Mess hơi cao, đã giảm so với hôm qua (151.962 ₫/mess).",
-        "anomalyLevel": "ok",
+        "cpm": "116.555 ₫",
+        "anomaly": "Đã tiêu ~96% NS (122k/ngày); CP/Mess cao.",
+        "anomalyLevel": "warn",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 1 mes 5/12",
-        "spend": "77.394 ₫",
+        "spend": "92.832 ₫",
         "mess": "0",
         "cpm": "—",
-        "anomaly": "Đã tiêu ~76% NS ngày (102k) nhưng 0 mess.",
-        "anomalyLevel": "warn",
+        "anomaly": "Bất thường: Tiêu ~91% NS ngày (102k), 0 mess.",
+        "anomalyLevel": "high",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
         "name": "Vd 5 - 6/12",
-        "spend": "65.088 ₫",
+        "spend": "87.045 ₫",
         "mess": "2",
-        "cpm": "32.544 ₫",
-        "anomaly": "Hiệu quả tốt nhất hôm nay, giảm mạnh từ 143.280 ₫/mess hôm qua.",
+        "cpm": "43.523 ₫",
+        "anomaly": "Hiệu quả tốt nhất hôm nay.",
         "anomalyLevel": "ok",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
-        "name": "vd 22 - 21/12",
-        "spend": "42.686 ₫",
+        "name": "vd 19 - 21/12",
+        "spend": "53.780 ₫",
         "mess": "0",
         "cpm": "—",
-        "anomaly": "Đã tiêu ~84% NS ngày (50,8k) chưa có mess.",
-        "anomalyLevel": "warn",
+        "anomaly": "Bất thường: Tiêu ~95% NS ngày (56,8k), 0 mess.",
+        "anomalyLevel": "high",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
-        "name": "vd 19 - 21/12",
-        "spend": "42.667 ₫",
+        "name": "vd 22 - 21/12",
+        "spend": "48.742 ₫",
         "mess": "0",
         "cpm": "—",
-        "anomaly": "Đã tiêu ~75% NS ngày (56,8k) chưa có mess.",
-        "anomalyLevel": "warn",
+        "anomaly": "Bất thường: Tiêu ~96% NS ngày (50,8k), 0 mess.",
+        "anomalyLevel": "high",
         "status": "Đang hoạt động",
         "sub": "",
         "tone": ""
       },
       {
         "name": "PHỦ VIDEO",
-        "spend": "23.269 ₫",
+        "spend": "27.176 ₫",
         "mess": "0",
         "cpm": "—",
         "anomaly": "Chiến dịch ThruPlay (không tối ưu Mess), chạy ổn định.",
@@ -386,11 +386,11 @@
     ],
     "finance": {
       "blocked": false,
-      "updatedLabel": "Billing 20:07 VN · 28/12",
-      "balance": "612.043 ₫",
-      "balanceNote": "Thuế VAT ước tính: 61.204 ₫ (tổng ~673.247 ₫) · Ngưỡng: 2.003.217 ₫ (~1 lần/ngày)",
+      "updatedLabel": "Billing 21:05 VN · 28/12",
+      "balance": "769.473 ₫",
+      "balanceNote": "Thuế VAT ước tính: 76.947 ₫ (tổng ~846.420 ₫) · Ngưỡng: 2.003.217 ₫ (~1 lần/ngày)",
       "funds": "1.718.469 ₫",
-      "fundsNote": "Dự kiến còn sau khi trừ nợ & VAT: 1.045.222 ₫",
+      "fundsNote": "Dự kiến còn sau khi trừ nợ & VAT: 872.049 ₫ (đủ chạy ~1 ngày)",
       "extraNote": "Thẻ mặc định: MasterCard ···· 1013 · Giới hạn ngày: 3.735.000 ₫",
       "payments": [
         {
