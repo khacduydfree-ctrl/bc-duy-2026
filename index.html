@@ -24,6 +24,7 @@
   --blue:#2563eb;--blue-bg:#eff6ff;--blue-bd:#bfdbfe;
   --teal:#0d9488;--teal-bg:#f0fdfa;--teal-bd:#99f6e4;
   --indigo:#4f46e5;--indigo-bg:#eef2ff;
+  --violet:#7c3aed;--violet-bg:#f5f3ff;--violet-bd:#ddd6fe;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 body{
@@ -56,11 +57,11 @@ body{
 
 /* Nav tabs */
 .tabs{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:5px;
+  display:grid;grid-template-columns:repeat(5,1fr);gap:4px;
   background:var(--card);border:1px solid var(--bd);border-radius:13px;padding:4px;
   box-shadow:0 1px 4px rgba(15,23,42,.03);
 }
-.tb{background:0;border:0;color:var(--mt);font-size:11.5px;font-weight:700;padding:8px 3px;border-radius:9px;cursor:pointer;transition:.15s}
+.tb{background:0;border:0;color:var(--mt);font-size:11px;font-weight:700;padding:8px 2px;border-radius:9px;cursor:pointer;transition:.15s;white-space:nowrap}
 .tb.on{background:var(--blue);color:#fff;box-shadow:0 2px 6px rgba(37,99,235,.28)}
 
 /* Card base */
@@ -76,6 +77,7 @@ body{
   font-size:14px;flex-shrink:0;
 }
 .ico-ai{background:var(--indigo-bg)}
+.ico-web{background:var(--violet-bg)}
 .ico-pg{background:var(--blue-bg)}
 .ico-glx{background:var(--teal-bg)}
 .ico-sonn{background:var(--blue-bg)}
@@ -87,19 +89,23 @@ body{
 }
 .pill-teal{background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-bd)}
 .pill-blue{background:var(--blue-bg);color:var(--blue);border:1px solid var(--blue-bd)}
+.pill-violet{background:var(--violet-bg);color:var(--violet);border:1px solid var(--violet-bd)}
+.pill-green{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
+.pill-amber{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd)}
 
 /* Section 1: AI Accounts */
 .ai-list{display:flex;flex-direction:column;gap:9px}
 .aig{
   background:var(--soft);border:1px solid var(--bd);border-radius:12px;padding:10px 11px;
 }
-.aih{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.aih{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px}
 .ain{font-size:13px;font-weight:700;color:var(--tx)}
 .ain-sub{font-size:10.5px;color:var(--mt);font-weight:500;display:block}
-.badge{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.badge{font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap;max-width:58%;overflow:hidden;text-overflow:ellipsis}
 .st-ok{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
 .st-warn{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-bd)}
 .st-err{background:var(--red-bg);color:var(--red);border:1px solid var(--red-bd)}
+.ai-note{font-size:11px;color:var(--tx2);margin-top:4px;line-height:1.38}
 .br{margin-top:7px}
 .bm{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;color:var(--mt);margin-bottom:4px;gap:6px}
 .bm strong{color:var(--tx);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -107,9 +113,19 @@ body{
 .tr{height:7px;background:#e2e8f0;border-radius:999px;overflow:hidden}
 .fl{height:100%;border-radius:999px;transition:width .3s}
 .bg-green{background:var(--green)}.bg-amber{background:var(--amber)}.bg-red{background:var(--red)}
-.c-green{color:var(--green)!important}.c-amber{color:var(--amber)!important}.c-red{color:var(--red)!important}.c-blue{color:var(--blue)!important}.c-mt{color:var(--mt)!important}
+.c-green{color:var(--green)!important}.c-amber{color:var(--amber)!important}.c-red{color:var(--red)!important}.c-blue{color:var(--blue)!important}.c-violet{color:var(--violet)!important}.c-mt{color:var(--mt)!important}
 
-/* Section 2: Page Metrics */
+/* Section 2: Website Editor PT */
+.web-card{border-top:3px solid var(--violet)}
+.web-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.web-box{background:var(--soft);border:1px solid var(--bd);border-radius:12px;padding:10px}
+.web-box-hd{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.3px;color:var(--mt);margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.web-big{font-size:17px;font-weight:800;color:var(--tx);font-variant-numeric:tabular-nums}
+.web-sub{font-size:11px;color:var(--tx2);margin-top:3px;line-height:1.35}
+.chip-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.chip{font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:8px;background:var(--soft2);color:var(--tx2);border:1px solid var(--bd)}
+
+/* Section 3: Page Metrics */
 .subtabs{
   display:grid;grid-template-columns:1fr 1fr;gap:5px;
   background:var(--soft2);border-radius:10px;padding:3px;margin-bottom:10px;
@@ -127,7 +143,7 @@ body{
 .f-pos{background:var(--green-bg);color:var(--green);border:1px solid var(--green-bd)}
 .f-zero{background:var(--soft2);color:var(--mt)}
 
-/* Section 3: Ads Galaxy & SONN */
+/* Section 4: Ads Galaxy & SONN + Finance */
 .ads-card-glx{border-top:3px solid var(--teal)}
 .ads-card-sonn{border-top:3px solid var(--blue)}
 .cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:10px}
@@ -149,6 +165,21 @@ body{
 .m-val.sm{font-size:12.5px}
 .m-cpm{font-size:10.5px;color:var(--tx2);font-weight:600;text-align:right;margin-top:-3px}
 
+/* Finance Box */
+.fin-box{
+  background:var(--soft);border:1px solid var(--bd);border-radius:12px;
+  padding:10px 11px;margin-bottom:9px;
+}
+.fin-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:6px}
+.fin-ttl{font-size:11.5px;font-weight:800;color:var(--tx);display:flex;align-items:center;gap:5px}
+.fin-meta{font-size:10px;color:var(--mt)}
+.fin-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fin-k{background:var(--card);border:1px solid var(--bd);border-radius:9px;padding:7px 9px}
+.fin-kl{font-size:10px;color:var(--mt);font-weight:700;text-transform:uppercase}
+.fin-kv{font-size:14px;font-weight:800;color:var(--tx);margin-top:2px;font-variant-numeric:tabular-nums}
+.fin-sub{font-size:10px;color:var(--tx2);margin-top:2px;line-height:1.3}
+.fin-note{font-size:10.5px;color:var(--tx2);margin-top:7px;line-height:1.38}
+
 /* Anomaly box */
 .anom{
   border-radius:9px;padding:7px 8px;font-size:10.8px;line-height:1.38;margin-top:auto;
@@ -159,8 +190,8 @@ body{
 .anom-bad{background:var(--red-bg);border:1px solid var(--red-bd);color:#991b1b}
 .anom-info{background:var(--soft2);border:1px solid var(--bd);color:var(--tx2)}
 
-/* Collapsible campaign table & generic tables */
-details.camp-det{border-top:1px dashed var(--bd);padding-top:8px}
+/* Collapsible details & generic tables */
+details.camp-det{border-top:1px dashed var(--bd);padding-top:8px;margin-top:8px}
 details.camp-det summary{
   list-style:none;cursor:pointer;font-size:11.5px;font-weight:700;color:var(--blue);
   display:flex;justify-content:space-between;align-items:center;padding:2px 0;
@@ -170,7 +201,7 @@ details.camp-det[open] summary .chev{transform:rotate(180deg)}
 .chev{transition:transform .15s;display:inline-block}
 table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:4px}
 th{text-align:left;color:var(--mt);font-weight:700;font-size:10px;padding:0 4px 6px;border-bottom:1px solid var(--bd)}
-td{padding:8px 4px;border-bottom:1px solid var(--soft2);vertical-align:middle}
+td{padding:7px 4px;border-bottom:1px solid var(--soft2);vertical-align:middle}
 tr:last-child td{border-bottom:none}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pn{font-weight:700;color:var(--tx)}.sl{font-size:10px;color:var(--mt);display:block;margin-top:1px}
@@ -194,9 +225,10 @@ tr:last-child td{border-bottom:none}
 
   <div class="tabs">
     <button class="tb on" onclick="fil('all',this)">Trang chủ</button>
-    <button class="tb" onclick="fil('ai',this)">Tài khoản AI</button>
-    <button class="tb" onclick="fil('pages',this)">Chỉ số Page</button>
-    <button class="tb" onclick="fil('ads',this)">Ads</button>
+    <button class="tb" onclick="fil('ai',this)">AI</button>
+    <button class="tb" onclick="fil('web',this)">Web Video</button>
+    <button class="tb" onclick="fil('pages',this)">Page</button>
+    <button class="tb" onclick="fil('ads',this)">Ads &amp; Quỹ</button>
   </div>
 
   <!-- 1. AI Accounts -->
@@ -206,18 +238,21 @@ tr:last-child td{border-bottom:none}
         <div class="sec-ico ico-ai">⚡</div>
         <div>
           <h2>1. Tình hình Tài khoản AI</h2>
-          <div class="ct-sub">Hạn mức còn lại &amp; đếm ngược reset</div>
+          <div class="ct-sub">Gemini dichvugalaxynt &amp; Claude App</div>
         </div>
       </div>
-      <span class="pill" id="ai-pill">4 tài khoản</span>
+      <span class="pill" id="ai-pill">2 tài khoản</span>
     </div>
     <div class="ai-list" id="ai-box"></div>
   </div>
 
-  <!-- 2. Page Metrics -->
+  <!-- 2. Website Editor PT -->
+  <div class="card web-card" data-s="web" id="web-card"></div>
+
+  <!-- 3. Page Metrics -->
   <div class="card" data-s="pages" id="pages-card"></div>
 
-  <!-- 3. Ads Galaxy & SONN -->
+  <!-- 4. Ads Galaxy & SONN -->
   <div class="card ads-card-glx" data-s="ads" id="glx-card"></div>
   <div class="card ads-card-sonn" data-s="ads" id="sonn-card"></div>
 
@@ -251,8 +286,9 @@ function renderAI(d){
           <span class="ain">${esc(a.name)}</span>
           ${a.accountId?`<span class="ain-sub">${esc(a.accountId)}</span>`:''}
         </div>
-        <span class="badge st-${esc(a.statusType||'ok')}">${esc(a.status)}</span>
+        <span class="badge st-${esc(a.statusType||'ok')}">${esc(a.badge||a.status)}</span>
       </div>
+      ${a.badge&&a.status?`<div class="ai-note">${esc(a.status)}</div>`:''}
       ${(a.bars||[]).map(b=>`
         <div class="br">
           <div class="bm">
@@ -266,6 +302,80 @@ function renderAI(d){
   `).join('');
 }
 
+function renderWeb(d){
+  const w=d.webEditor;
+  const el=document.getElementById('web-card');
+  if(!w){el.classList.add('hide');return;}
+  const nap=w.nap||{};
+  const vid=w.video||{};
+  el.innerHTML=`
+    <div class="ct">
+      <div class="ct-l">
+        <div class="sec-ico ico-web">🎬</div>
+        <div>
+          <h2>2. Web Edit Video &amp; Nạp tiền</h2>
+          <div class="ct-sub">${esc(w.sub||'website-pt · Code trên Claude')}</div>
+        </div>
+      </div>
+      <span class="pill ${w.serverOnline?'pill-green':'pill-amber'}">${w.serverOnline?'Đang chạy':'Đang tắt'} · ${esc(w.usersCount||0)} user</span>
+    </div>
+    <div class="web-grid">
+      <div class="web-box">
+        <div class="web-box-hd"><span>💳 Nạp tiền (SePay)</span><span>${esc(nap.todayCount||0)} hôm nay</span></div>
+        <div class="web-big c-green">${esc(nap.totalVnd||'0 ₫')}</div>
+        <div class="web-sub">
+          ${esc(nap.doneCount||0)} lệnh thành công · ${esc(nap.totalCredit||0)} credit
+          ${nap.pendingCount?`<br><span class="lo">⏳ ${nap.pendingCount} lệnh đang chờ</span>`:''}
+        </div>
+      </div>
+      <div class="web-box">
+        <div class="web-box-hd"><span>🎞️ Edit Video</span><span>${esc(vid.todayCount||0)} hôm nay</span></div>
+        <div class="web-big c-violet">${esc(vid.doneCount||0)} video</div>
+        <div class="web-sub">
+          Tiêu ${esc(vid.totalCredit||0)} credit · ${esc(vid.runningCount||0)} đang dựng · ${esc(vid.errorCount||0)} lỗi
+        </div>
+      </div>
+    </div>
+    ${(vid.byTemplate&&vid.byTemplate.length)?`
+      <div class="chip-row">
+        ${vid.byTemplate.map(t=>`<span class="chip">${esc(t.mau)}: ${t.count} (${t.credit} cr)</span>`).join('')}
+      </div>
+    `:''}
+    ${(nap.recent&&nap.recent.length)?`
+      <details class="camp-det">
+        <summary><span>Lịch sử nạp tiền (${nap.recent.length} giao dịch gần nhất)</span><span class="chev">▾</span></summary>
+        <table>
+          <thead><tr><th>Mã / Thời gian</th><th>Khách</th><th class="num">Số tiền</th><th class="num">Trạng thái</th></tr></thead>
+          <tbody>
+            ${nap.recent.map(r=>`<tr>
+              <td><span class="pn">${esc(r.ma)}</span><span class="sl">${esc(r.time)}</span></td>
+              <td><span class="pn">${esc(r.user)}</span></td>
+              <td class="num hi">${esc(r.vnd)}<span class="sl">+${esc(r.credit)} cr</span></td>
+              <td class="num">${esc(r.statusLabel)}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>
+      </details>
+    `:''}
+    ${(vid.recent&&vid.recent.length)?`
+      <details class="camp-det">
+        <summary><span>Lịch sử xuất video (${vid.recent.length} đơn gần nhất)</span><span class="chev">▾</span></summary>
+        <table>
+          <thead><tr><th>Mẫu / Thời gian</th><th>Người dùng</th><th class="num">Credit</th><th class="num">Trạng thái</th></tr></thead>
+          <tbody>
+            ${vid.recent.map(r=>`<tr>
+              <td><span class="pn">${esc(r.mau)}</span><span class="sl">${esc(r.time)}</span></td>
+              <td><span class="pn">${esc(r.user)}</span></td>
+              <td class="num">${esc(r.credit)}</td>
+              <td class="num ${r.status==='xong'?'hi':r.status==='loi'?'bad':'lo'}">${esc(r.statusLabel)}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>
+      </details>
+    `:''}
+  `;
+}
+
 function renderPages(d){
   const pm=d.pageMetrics;
   if(!pm)return;
@@ -277,7 +387,7 @@ function renderPages(d){
       <div class="ct-l">
         <div class="sec-ico ico-pg">📊</div>
         <div>
-          <h2>2. Chỉ số các Fanpage</h2>
+          <h2>3. Chỉ số các Fanpage</h2>
           <div class="ct-sub">${esc(cur.label)} · 7 trang đang xây</div>
         </div>
       </div>
@@ -330,6 +440,58 @@ function renderDayCol(title,isToday,box){
   `;
 }
 
+function renderFinance(f){
+  if(!f)return'';
+  if(f.blocked){
+    return `
+      <div class="fin-box">
+        <div class="fin-hd">
+          <span class="fin-ttl">💰 Tài chính TKQC</span>
+          <span class="badge st-warn">Cần cấp quyền</span>
+        </div>
+        <div class="fin-note">${esc(f.note||'Chưa có quyền xem mục Thanh toán.')}</div>
+      </div>
+    `;
+  }
+  const hist=f.payments||[];
+  return `
+    <div class="fin-box">
+      <div class="fin-hd">
+        <span class="fin-ttl">💰 Tài chính TKQC</span>
+        ${f.updatedLabel?`<span class="fin-meta">${esc(f.updatedLabel)}</span>`:''}
+      </div>
+      <div class="fin-kpis">
+        <div class="fin-k">
+          <div class="fin-kl">Dư nợ hiện tại</div>
+          <div class="fin-kv c-amber">${esc(f.balance||'—')}</div>
+          ${f.balanceNote?`<div class="fin-sub">${esc(f.balanceNote)}</div>`:''}
+        </div>
+        <div class="fin-k">
+          <div class="fin-kl">Tiền trong quỹ</div>
+          <div class="fin-kv c-green">${esc(f.funds||'—')}</div>
+          ${f.fundsNote?`<div class="fin-sub">${esc(f.fundsNote)}</div>`:''}
+        </div>
+      </div>
+      ${f.extraNote?`<div class="fin-note">${esc(f.extraNote)}</div>`:''}
+      ${hist.length?`
+        <details class="camp-det">
+          <summary><span>Lịch sử pay gần nhất (${hist.length} giao dịch)</span><span class="chev">▾</span></summary>
+          <table>
+            <thead><tr><th>Ngày / Phương thức</th><th class="num">Số tiền</th><th class="num">Trạng thái</th></tr></thead>
+            <tbody>
+              ${hist.map(p=>`<tr>
+                <td><span class="pn">${esc(p.date)}</span><span class="sl">${esc(p.method)}${p.invoice?` · ${esc(p.invoice)}`:''}</span></td>
+                <td class="num ${p.type==='topup'?'hi':''}">${esc(p.amount)}</td>
+                <td class="num ${p.type==='topup'?'hi':''}">${esc(p.status)}</td>
+              </tr>`).join('')}
+            </tbody>
+          </table>
+        </details>
+      `:''}
+    </div>
+  `;
+}
+
 function renderAds(id,a,theme){
   if(!a)return;
   const isGlx=theme==='glx';
@@ -349,6 +511,7 @@ function renderAds(id,a,theme){
       ${renderDayCol('Hôm qua',false,a.yesterday)}
       ${renderDayCol('Hôm nay',true,a.today)}
     </div>
+    ${renderFinance(a.finance)}
     ${a.inboxSummary?`<div class="inbox-bar">💬 <strong>Inbox Page:</strong> ${esc(a.inboxSummary)}</div>`:''}
     ${(a.rows&&a.rows.length)?`
       <details class="camp-det">
@@ -373,6 +536,7 @@ function render(d){
   DATA=d;SYNC_DT=new Date(d.syncedAtUtc);
   document.getElementById('sync-label').textContent=d.syncedLabel;
   renderAI(d);
+  renderWeb(d);
   renderPages(d);
   renderAds('glx-card',d.adsGalaxy,'glx');
   renderAds('sonn-card',d.adsSonn,'sonn');
