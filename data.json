@@ -1,1 +1,559 @@
-ewogICJzeW5jZWRBdFV0YyI6ICIyMDI2LTEyLTMxVDA0OjA0OjAwLjAwMFoiLAogICJzeW5jZWRMYWJlbCI6ICIzMS8xMi8yMDI2IMK3IDExOjA0IFZOIChBSSDCtyBXZWIgwrcgUGFnZSDCtyBBZHMgMTE6MDIpIiwKICAiYWlBY2NvdW50cyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAiR29vZ2xlIEdlbWluaSDCtyBkaWNodnVnYWxheHludCIsCiAgICAgICJhY2NvdW50SWQiOiAiVMOgaSBraG/huqNuIEFudGlncmF2aXR5IMSRYW5nIGTDuW5nIiwKICAgICAgImJhZGdlIjogIkhv4bqhdCDEkeG7mW5nIHThu5F0IiwKICAgICAgInN0YXR1cyI6ICJMw7pjIDA0OjAwIFVUQyAoMTE6MDAgVk4pIGPDsm4gNDUsNSUgR2VtaW5pIDVnIChyZXNldCAxMzoxOCBWTiAzMS8xMikgwrcgNDYsOSUgR2VtaW5pIHR14bqnbiDCtyA5OCw5JSBDbGF1ZGUvR1BUIHR14bqnbiIsCiAgICAgICJzdGF0dXNUeXBlIjogIm9rIiwKICAgICAgImJhcnMiOiBbCiAgICAgICAgewogICAgICAgICAgImxhYmVsIjogIkdlbWluaSA1IGdp4budIiwKICAgICAgICAgICJyZW1haW4iOiA0NS41LAogICAgICAgICAgInJlc2V0VXRjIjogIjIwMjYtMTItMzFUMDY6MTg6MTEuMDAwWiIsCiAgICAgICAgICAiY29sb3IiOiAiZ3JlZW4iCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibGFiZWwiOiAiR2VtaW5pIHR14bqnbiIsCiAgICAgICAgICAicmVtYWluIjogNDYuOSwKICAgICAgICAgICJyZXNldFV0YyI6ICIyMDI3LTAxLTA0VDAyOjU0OjA4LjAwMFoiLAogICAgICAgICAgImNvbG9yIjogImdyZWVuIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgImxhYmVsIjogIkNsYXVkZSAmIEdQVCB0deG6p24iLAogICAgICAgICAgInJlbWFpbiI6IDk4LjksCiAgICAgICAgICAicmVzZXRVdGMiOiAiMjAyNy0wMS0wN1QwMjo1ODo1Ni4wMDBaIiwKICAgICAgICAgICJjb2xvciI6ICJncmVlbiIKICAgICAgICB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIkNsYXVkZSDCtyBBcHAgbcOheSB0w61uaCIsCiAgICAgICJhY2NvdW50SWQiOiAiQ2xhdWRlIERlc2t0b3AgKHR1YW52Y2pzY0BnbWFpbC5jb20pIiwKICAgICAgImJhZGdlIjogIkPhuqduIMSRxINuZyBuaOG6rXAgbOG6oWkiLAogICAgICAic3RhdHVzIjogIkvhur90IG7hu5FpIGjhuqFuIG3hu6ljIGLDoW8gY+G6p24gxJHEg25nIG5o4bqtcCBs4bqhaSBDbGF1ZGUgxJHhu4MgxJHhu41jICUgdOG7sSDEkeG7mW5nLiIsCiAgICAgICJzdGF0dXNUeXBlIjogIndhcm4iLAogICAgICAiYmFycyI6IFtdCiAgICB9CiAgXSwKICAicGFnZU1ldHJpY3MiOiB7CiAgICAidG90YWxGb2xsb3dlcnNQaWxsIjogIjcuMTE0IGZvbGxvd2VycyIsCiAgICAieWVzdGVyZGF5IjogewogICAgICAidGFiTGFiZWwiOiAiMzAvMTIiLAogICAgICAibGFiZWwiOiAiMzAvMTIgwrcgTWV0YSBJbnNpZ2h0cyBsw7pjIDExOjAxIFZOIDMxLzEyIMK3IFRp4bq/cCBj4bqtbiBj4buZbmcgdGhlbyB04burbmcgdHJhbmciLAogICAgICAidG90YWxOZXdGb2xsb3dzIjogIisxIiwKICAgICAgInRvdGFsUmVhY2giOiAiNS41NDEiLAogICAgICAidG90YWxFbmdhZ2UiOiAiMTE3IiwKICAgICAgInJvd3MiOiBbCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiMSUgbeG7l2kgbmfDoHkgY+G7p2EgR3ltZXIiLAogICAgICAgICAgImZvbGxvd2VycyI6ICI2MSIsCiAgICAgICAgICAibmV3Rm9sbG93cyI6IDAsCiAgICAgICAgICAicmVhY2giOiAiNyIsCiAgICAgICAgICAiZW5nYWdlIjogIjYiLAogICAgICAgICAgInRvbmUiOiAiIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiQ8O0IEVtIMSQ4buZIMSQw6BvIiwKICAgICAgICAgICJmb2xsb3dlcnMiOiAiODIiLAogICAgICAgICAgIm5ld0ZvbGxvd3MiOiAwLAogICAgICAgICAgInJlYWNoIjogIjIxNiIsCiAgICAgICAgICAiZW5nYWdlIjogIjciLAogICAgICAgICAgInRvbmUiOiAiIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiQsOhYyBTxKkgTmFtIE5ndXnhu4VuIiwKICAgICAgICAgICJmb2xsb3dlcnMiOiAiMS45ODAiLAogICAgICAgICAgIm5ld0ZvbGxvd3MiOiAwLAogICAgICAgICAgInJlYWNoIjogIjIuMzU4IiwKICAgICAgICAgICJlbmdhZ2UiOiAiMjQiLAogICAgICAgICAgInRvbmUiOiAiIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiTsOibmcgTmfhu7FjIELDoWMgU8SpIE5hbSBOZ3V54buFbiIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjEuOTMwIiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogMCwKICAgICAgICAgICJyZWFjaCI6ICIxNiIsCiAgICAgICAgICAiZW5nYWdlIjogIjAiLAogICAgICAgICAgInRvbmUiOiAiIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiR2FsYXh5IEZpdG5lc3MgLSBQcml2YXRlIEd5bSIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjM1IiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogMCwKICAgICAgICAgICJyZWFjaCI6ICIxOTMiLAogICAgICAgICAgImVuZ2FnZSI6ICI3IiwKICAgICAgICAgICJ0b25lIjogIiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJwYWdlIjogIkLDoWNrIEtob2EgR2nhuqNtIEtpIiwKICAgICAgICAgICJmb2xsb3dlcnMiOiAiMS4xODEiLAogICAgICAgICAgIm5ld0ZvbGxvd3MiOiAwLAogICAgICAgICAgInJlYWNoIjogIjgwNCIsCiAgICAgICAgICAiZW5nYWdlIjogIjI4IiwKICAgICAgICAgICJ0b25lIjogImhpIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAixJDhu5kgxJDDoG8gQnkgR2FsYXh5IEZpdG5lc3MiLAogICAgICAgICAgImZvbGxvd2VycyI6ICIxLjg0NSIsCiAgICAgICAgICAibmV3Rm9sbG93cyI6IDEsCiAgICAgICAgICAicmVhY2giOiAiMS45NDciLAogICAgICAgICAgImVuZ2FnZSI6ICI0NSIsCiAgICAgICAgICAidG9uZSI6ICJoaSIKICAgICAgICB9CiAgICAgIF0KICAgIH0sCiAgICAid2VlayI6IHsKICAgICAgInRhYkxhYmVsIjogIjcgbmfDoHkgKDI04oCTMzAvMTIpIiwKICAgICAgImxhYmVsIjogIjcgbmfDoHkgKDI04oCTMzAvMTIpIMK3IE1ldGEgSW5zaWdodHMgbMO6YyAxMTowMSBWTiAzMS8xMiDCtyBUaeG6v3AgY+G6rW4gY+G7mW5nIHRoZW8gdOG7q25nIHRyYW5nIiwKICAgICAgInRvdGFsTmV3Rm9sbG93cyI6ICIrNTEiLAogICAgICAidG90YWxSZWFjaCI6ICI1OS4wODkiLAogICAgICAidG90YWxFbmdhZ2UiOiAiMS41NDciLAogICAgICAicm93cyI6IFsKICAgICAgICB7CiAgICAgICAgICAicGFnZSI6ICIxJSBt4buXaSBuZ8OgeSBj4bunYSBHeW1lciIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjYxIiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogMCwKICAgICAgICAgICJyZWFjaCI6ICIxLjg2OCIsCiAgICAgICAgICAiZW5nYWdlIjogIjc2IiwKICAgICAgICAgICJ0b25lIjogIiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJwYWdlIjogIkPDtCBFbSDEkOG7mSDEkMOgbyIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjgyIiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogNywKICAgICAgICAgICJyZWFjaCI6ICI3LjMwMCIsCiAgICAgICAgICAiZW5nYWdlIjogIjEwNSIsCiAgICAgICAgICAidG9uZSI6ICIiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAicGFnZSI6ICJCw6FjIFPEqSBOYW0gTmd1eeG7hW4iLAogICAgICAgICAgImZvbGxvd2VycyI6ICIxLjk4MCIsCiAgICAgICAgICAibmV3Rm9sbG93cyI6IDAsCiAgICAgICAgICAicmVhY2giOiAiMTcuMTk0IiwKICAgICAgICAgICJlbmdhZ2UiOiAiMjMwIiwKICAgICAgICAgICJ0b25lIjogIiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJwYWdlIjogIk7Dom5nIE5n4buxYyBCw6FjIFPEqSBOYW0gTmd1eeG7hW4iLAogICAgICAgICAgImZvbGxvd2VycyI6ICIxLjkzMCIsCiAgICAgICAgICAibmV3Rm9sbG93cyI6IDAsCiAgICAgICAgICAicmVhY2giOiAiNTUxIiwKICAgICAgICAgICJlbmdhZ2UiOiAiMTAiLAogICAgICAgICAgInRvbmUiOiAiIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAiR2FsYXh5IEZpdG5lc3MgLSBQcml2YXRlIEd5bSIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjM1IiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogOCwKICAgICAgICAgICJyZWFjaCI6ICI2LjMwNSIsCiAgICAgICAgICAiZW5nYWdlIjogIjEwNCIsCiAgICAgICAgICAidG9uZSI6ICIiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAicGFnZSI6ICJCw6FjayBLaG9hIEdp4bqjbSBLaSIsCiAgICAgICAgICAiZm9sbG93ZXJzIjogIjEuMTgxIiwKICAgICAgICAgICJuZXdGb2xsb3dzIjogMzAsCiAgICAgICAgICAicmVhY2giOiAiMTQuMzAxIiwKICAgICAgICAgICJlbmdhZ2UiOiAiNjE0IiwKICAgICAgICAgICJ0b25lIjogImhpIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgInBhZ2UiOiAixJDhu5kgxJDDoG8gQnkgR2FsYXh5IEZpdG5lc3MiLAogICAgICAgICAgImZvbGxvd2VycyI6ICIxLjg0NSIsCiAgICAgICAgICAibmV3Rm9sbG93cyI6IDYsCiAgICAgICAgICAicmVhY2giOiAiMTEuNTcwIiwKICAgICAgICAgICJlbmdhZ2UiOiAiNDA4IiwKICAgICAgICAgICJ0b25lIjogImhpIgogICAgICAgIH0KICAgICAgXQogICAgfQogIH0sCiAgImFkc0dhbGF4eSI6IHsKICAgICJzaG9ydFRpdGxlIjogIjRBLiBBZHMgR2FsYXh5IiwKICAgICJhY2NvdW50U3ViIjogIlRLUUMgMTE0Mzg3ODM1NzE1MjAyNSDCtyAyIGNoaeG6v24gZOG7i2NoIGLhuq10IMK3IE1ldGEgQWRzIDExOjAyIFZOIiwKICAgICJhY3RpdmVDYW1wcyI6IDIsCiAgICAiZGV0YWlsTGFiZWwiOiAiTWV0YSBBZHMgTWFuYWdlciBxdWEgQWRzIFPGoW4gZXllcyDCtyAzMS8xMiBsw7pjIDExOjAyIFZOIMK3IFBTVCIsCiAgICAieWVzdGVyZGF5IjogewogICAgICAiZGF0ZUxhYmVsIjogIjI5LzEyIMK3IFBTVCAoxJHDoyBjaOG7kXQpIiwKICAgICAgInNwZW5kIjogIjU4Ny4yMTUg4oKrIiwKICAgICAgIm1lc3MiOiAiMyIsCiAgICAgICJjcG0iOiAiMTk1LjczOCDigqsiLAogICAgICAiYW5vbWFseSI6ICJDUC9NZXNzIHLhuqV0IGNhbyAoMTk1LjczOCDigqspIGNobyAzIG1lc3MuIiwKICAgICAgImFub21hbHlMZXZlbCI6ICJiYWQiLAogICAgICAicmV0cmlldmVkQXRVdGMiOiAiMjAyNi0xMi0zMVQwNDowMjowMC4wMDBaIgogICAgfSwKICAgICJ0b2RheSI6IHsKICAgICAgImRhdGVMYWJlbCI6ICIzMC8xMiDCtyB+MjA6MDIgUFNUIiwKICAgICAgInNwZW5kIjogIjUxMS43MDUg4oKrIiwKICAgICAgIm1lc3MiOiAiNiIsCiAgICAgICJjcG0iOiAiODUuMjg0IOKCqyIsCiAgICAgICJhbm9tYWx5IjogIkNQL01lc3MgaMO0bSBuYXkgZ2nhuqNtIG3huqFuaCAoLTU2JSBzbyB24bubaSBow7RtIHF1YTogODUuMjg0IOKCqyB2cyAxOTUuNzM4IOKCqykuIFR1eSBuaGnDqm4gTlQgLSDhuqVtIDMwLzExIC0gQuG6o24gc2FvIHbhuqtuIGPDsyBDUC9NZXNzIGNhbyAoMTQzLjQ3NSDigqssIDAgS0hUTiBNZXRhKTsgTlQgLSDhuqVtIDMwLzExIGPDsm4gMSBi4bqjbiBuaMOhcCBjaMawYSDEkcSDbmc7IHF14bu5IHRy4bqjIHRyxrDhu5tjIDAg4oKrLCBkxrAgbuG7oyA1LjMyMS40MDUg4oKrLiIsCiAgICAgICJhbm9tYWx5TGV2ZWwiOiAid2FybiIsCiAgICAgICJyZXRyaWV2ZWRBdFV0YyI6ICIyMDI2LTEyLTMxVDA0OjAyOjAwLjAwMFoiCiAgICB9LAogICAgInJvd3MiOiBbCiAgICAgIHsKICAgICAgICAibmFtZSI6ICLEkOG7mSDEkMOgbyAxNS8xMiAtIELhuqNuIHNhbyIsCiAgICAgICAgInNwZW5kIjogIjI5My4xNjQg4oKrIiwKICAgICAgICAibWVzcyI6ICI0IiwKICAgICAgICAiY3BtIjogIjczLjI5MSDigqsiLAogICAgICAgICJhbm9tYWx5IjogIkfDoW5oIH41NyUgY2hpIHRpw6p1IHbDoCA0LzYgbWVzcyBow7RtIG5heSAoKzEgbWVzcyBzbyB24bubaSAxMDowMSk7IENQL01lc3MgZ2nhuqNtIHThu5F0LiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJvayIsCiAgICAgICAgInN0YXR1cyI6ICLEkGFuZyBi4bqtdCIsCiAgICAgICAgInN1YiI6ICIiLAogICAgICAgICJ0b25lIjogIiIKICAgICAgfSwKICAgICAgewogICAgICAgICJuYW1lIjogIk5UIC0g4bqlbSAzMC8xMSAtIELhuqNuIHNhbyIsCiAgICAgICAgInNwZW5kIjogIjE0My40NzUg4oKrIiwKICAgICAgICAibWVzcyI6ICIxIiwKICAgICAgICAiY3BtIjogIjE0My40NzUg4oKrIiwKICAgICAgICAiYW5vbWFseSI6ICJDUC9NZXNzIGNhbyAoPjE0MGspOyBj4buZdCBLSFROIHRyw6puIE1ldGEgxJFhbmcgbMOgIDAuIiwKICAgICAgICAiYW5vbWFseUxldmVsIjogIndhcm4iLAogICAgICAgICJzdGF0dXMiOiAixJBhbmcgYuG6rXQiLAogICAgICAgICJzdWIiOiAiIiwKICAgICAgICAidG9uZSI6ICIiCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAibmFtZSI6ICLEkOG7mSDEkMOgbyAxNS8xMiIsCiAgICAgICAgInNwZW5kIjogIjUwLjE0OSDigqsiLAogICAgICAgICJtZXNzIjogIjAiLAogICAgICAgICJjcG0iOiAi4oCUIiwKICAgICAgICAiYW5vbWFseSI6ICLEkMOjIHThuq90IHNhdSBraGkgdGnDqnUgNTAuMTQ5IOKCqyBraMO0bmcgcmEgbWVzcyAoxJHDoyB0aGF5IGLhurFuZyBi4bqjbiBzYW8pLiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJ3YXJuIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIHThuq90IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9LAogICAgICB7CiAgICAgICAgIm5hbWUiOiAiTlQgLSDhuqVtIDMwLzExIiwKICAgICAgICAic3BlbmQiOiAiMjQuOTE3IOKCqyIsCiAgICAgICAgIm1lc3MiOiAiMSIsCiAgICAgICAgImNwbSI6ICIyNC45MTcg4oKrIiwKICAgICAgICAiYW5vbWFseSI6ICLEkMOjIHThuq90IChjw7JuIDEgY2jhu4luaCBz4butYSBi4bqjbiBuaMOhcCBjaMawYSDEkcSDbmcpOyB0csaw4bubYyBraGkgdOG6r3QgcmEgMSBtZXNzIGdpw6EgcuG6uy4iLAogICAgICAgICJhbm9tYWx5TGV2ZWwiOiAib2siLAogICAgICAgICJzdGF0dXMiOiAixJBhbmcgYuG6rXQiLAogICAgICAgICJzdWIiOiAiIiwKICAgICAgICAidG9uZSI6ICIiCiAgICAgIH0KICAgIF0sCiAgICAiaW5ib3hTdW1tYXJ5IjogIkluYm94IDQgdHJhbmcgKGdp4budIFZOKSDCtyAzMS8xMiDEkeG6v24gMTE6MDE6IDUgaOG7mWkgdGhv4bqhaSAoR2FsYXh5IFRTOiAwOyBC4buDIGLGoWkgNDdOVDogMTsgxJDhu5kgxJDDoG86IDQ7IELDoWNrIEtob2EgR2nhuqNtIEtpOiAwKSDCtyDEkOG7kWkgY2hp4bq/dSAzMC8xMjogMTEgaOG7mWkgdGhv4bqhaSAoR2FsYXh5IFRTOiA1OyBC4buDIGLGoWkgNDdOVDogMjsgxJDhu5kgxJDDoG86IDQ7IELDoWNrIEtob2EgR2nhuqNtIEtpOiAwKS4iLAogICAgImZpbmFuY2UiOiB7CiAgICAgICJibG9ja2VkIjogZmFsc2UsCiAgICAgICJ1cGRhdGVkTGFiZWwiOiAiQmlsbGluZyAxMTowMiBWTiDCtyAzMS8xMiIsCiAgICAgICJiYWxhbmNlIjogIjUuMzIxLjQwNSDigqsiLAogICAgICAiYmFsYW5jZU5vdGUiOiAiTmfGsOG7oW5nOiAxMC4wMDAuMDAwIOKCqyAoa+G7syAwMi8wMS8yMDI3KSDCtyBHaeG7m2kgaOG6oW4gbmfDoHk6IDQuMzg1Ljc1OCDigqsgwrcgQ2jGsGEgY8OzIGtob+G6o24gxJHhur9uIGjhuqFuIiwKICAgICAgImZ1bmRzIjogIjAg4oKrIiwKICAgICAgImZ1bmRzTm90ZSI6ICJUw61uIGThu6VuZyBxdeG6o25nIGPDoW86IDAg4oKrIMK3IFRo4bq7IG3hurdjIMSR4buLbmg6IE1hc3RlckNhcmQgwrfCt8K3wrcgNzM0NCAoMDQvMjAyOSkgwrcgVGjhursgcGjhu6U6IMK3wrfCt8K3IDgyMzAgKDA2LzIwMjgpIiwKICAgICAgImV4dHJhTm90ZSI6ICJRdeG7uSB0cuG6oyB0csaw4bubYyAwIOKCqywgZMawIG7hu6MgxJHDoyDEkeG6oXQgfjUzJSBuZ8aw4buhbmcgMTAgdHJp4buHdSDigqssIHRoYW5oIHRvw6FuIHThu7EgxJHhu5luZyBxdWEgTWFzdGVyQ2FyZCDCt8K3wrfCtyA3MzQ0LiIsCiAgICAgICJwYXltZW50cyI6IFsKICAgICAgICB7CiAgICAgICAgICAiZGF0ZSI6ICIyMi8xMi8yMDI2IiwKICAgICAgICAgICJhbW91bnQiOiAiNjE3LjUzOCDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJT4buRIGTGsCB0cuG6oyB0csaw4bubYyIsCiAgICAgICAgICAic3RhdHVzIjogIsSQw6MgdGhhbmggdG/DoW4iLAogICAgICAgICAgImludm9pY2UiOiAiRkJBRFMtMDI2LTEwNzE2Mzg2NiIsCiAgICAgICAgICAidHlwZSI6ICJwYXkiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAiZGF0ZSI6ICIyMS8xMi8yMDI2IiwKICAgICAgICAgICJhbW91bnQiOiAiNTg4Ljc5OSDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJT4buRIGTGsCB0cuG6oyB0csaw4bubYyIsCiAgICAgICAgICAic3RhdHVzIjogIsSQw6MgdGhhbmggdG/DoW4iLAogICAgICAgICAgImludm9pY2UiOiAiRkJBRFMtMDI2LTEwNzE1ODE5NSIsCiAgICAgICAgICAidHlwZSI6ICJwYXkiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAiZGF0ZSI6ICIyMC8xMi8yMDI2IiwKICAgICAgICAgICJhbW91bnQiOiAiNDY0LjMyOCDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJT4buRIGTGsCB0cuG6oyB0csaw4bubYyIsCiAgICAgICAgICAic3RhdHVzIjogIsSQw6MgdGhhbmggdG/DoW4iLAogICAgICAgICAgImludm9pY2UiOiAiRkJBRFMtMDI2LTEwNzE1MzEzNiIsCiAgICAgICAgICAidHlwZSI6ICJwYXkiCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfSwKICAiYWRzU29ubiI6IHsKICAgICJzaG9ydFRpdGxlIjogIjRCLiBBZHMgU09OTiIsCiAgICAiYWNjb3VudFN1YiI6ICJUS1FDIDM1MDk0NjY1NTY4MTMxNyDCtyA5IGNoaeG6v24gZOG7i2NoIGLhuq10IMK3IE1ldGEgQWRzIDExOjAyIFZOIiwKICAgICJhY3RpdmVDYW1wcyI6IDksCiAgICAiZGV0YWlsTGFiZWwiOiAiTWV0YSBBZHMgTWFuYWdlciBxdWEgQWRzIFPGoW4gZXllcyDCtyAzMS8xMiBsw7pjIDExOjAyIFZOIMK3IFZOIiwKICAgICJ5ZXN0ZXJkYXkiOiB7CiAgICAgICJkYXRlTGFiZWwiOiAiMzAvMTIgwrcgVk4gKMSRw6MgY2jhu5F0KSIsCiAgICAgICJzcGVuZCI6ICIxLjIxMS4yMzUg4oKrIiwKICAgICAgIm1lc3MiOiAiMTgiLAogICAgICAiY3BtIjogIjY3LjI5MSDigqsiLAogICAgICAiYW5vbWFseSI6ICIyIGNhbSBWZCAyIC0gNS8xMiAoMjEyLjc2NCDigqspIHbDoCBWZCAxIG1lcyA1LzEyICgxMDEuODQwIOKCqykgxJHhu5F0IHRp4buBbiAyIG5nw6B5IGxpw6puIHRp4bq/cCAwIG1lc3MuIiwKICAgICAgImFub21hbHlMZXZlbCI6ICJ3YXJuIiwKICAgICAgInJldHJpZXZlZEF0VXRjIjogIjIwMjYtMTItMzFUMDQ6MDI6MDAuMDAwWiIKICAgIH0sCiAgICAidG9kYXkiOiB7CiAgICAgICJkYXRlTGFiZWwiOiAiMzEvMTIgwrcgMDA6MDAgxJHhur9uIH4xMTowMiBWTiIsCiAgICAgICJzcGVuZCI6ICIyNTIuMjI1IOKCqyIsCiAgICAgICJtZXNzIjogIjMiLAogICAgICAiY3BtIjogIjg0LjA3NSDigqsiLAogICAgICAiYW5vbWFseSI6ICJM4buWSBUSEFOSCBUT8OBTiBRVcOBIEjhuqBOIGzDumMgMTA6MDEgQ0jGr0EgxJDGr+G7okMgWOG7rCBMw50gKE1hc3RlckNhcmQgwrfCt8K3wrcgMTAxMyBs4buXaSAyLjIwMy41Mzkg4oKrOyBExrAgbuG7oyB0xINuZyBsw6puIDIuMDY2LjI0OSDigqsgKyB0aHXhur8gxawu4bubYyB0w61uaCAyMDYuNjI1IOKCqywgdsaw4bujdCBuZ8aw4buhbmcgMi4wMDMuMjE3IOKCqykuIEhp4buHdSBzdeG6pXQgZ2nhuqNtOiAxMDowMeKAkzExOjAyIHRpw6p1IHRow6ptIDQ1LjcxNSDigqsgbmjGsG5nIDAgbWVzcyBt4bubaTsgVmQgMiAtIDUvMTIgdsOgIFZkIDEgbWVzIDUvMTIgxJHhu5F0IHRp4buBbiAyIG5nw6B5IGxpw6puIHRp4bq/cCAwIG1lc3MuIiwKICAgICAgImFub21hbHlMZXZlbCI6ICJiYWQiLAogICAgICAicmV0cmlldmVkQXRVdGMiOiAiMjAyNi0xMi0zMVQwNDowMjowMC4wMDBaIgogICAgfSwKICAgICJyb3dzIjogWwogICAgICB7CiAgICAgICAgIm5hbWUiOiAiMjkvMTIgLSB2ZCAyMyIsCiAgICAgICAgInNwZW5kIjogIjUxLjIyNiDigqsiLAogICAgICAgICJtZXNzIjogIjEiLAogICAgICAgICJjcG0iOiAiNTEuMjI2IOKCqyIsCiAgICAgICAgImFub21hbHkiOiAiQ2hpIHRpw6p1IGNhbyBuaOG6pXQgc8OhbmcgbmF5LCAxIG1lc3Mg4buVbiDEkeG7i25oLiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJvayIsCiAgICAgICAgInN0YXR1cyI6ICLEkGFuZyBi4bqtdCIsCiAgICAgICAgInN1YiI6ICIiLAogICAgICAgICJ0b25lIjogIiIKICAgICAgfSwKICAgICAgewogICAgICAgICJuYW1lIjogIlZkIDE4IC0gMTAvMTIiLAogICAgICAgICJzcGVuZCI6ICIzOC41Mjcg4oKrIiwKICAgICAgICAibWVzcyI6ICIyIiwKICAgICAgICAiY3BtIjogIjE5LjI2NCDigqsiLAogICAgICAgICJhbm9tYWx5IjogIkhp4buHdSBxdeG6oyB04buRdCBuaOG6pXQgc8OhbmcgbmF5IChnw6FuaCAyLzMgbWVzcywgfjE5LDNrL21lc3MpLiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJvayIsCiAgICAgICAgInN0YXR1cyI6ICLEkGFuZyBi4bqtdCIsCiAgICAgICAgInN1YiI6ICIiLAogICAgICAgICJ0b25lIjogIiIKICAgICAgfSwKICAgICAgewogICAgICAgICJuYW1lIjogIlZkIDExIC0gMTAvMTIiLAogICAgICAgICJzcGVuZCI6ICIyOC44MzEg4oKrIiwKICAgICAgICAibWVzcyI6ICIwIiwKICAgICAgICAiY3BtIjogIuKAlCIsCiAgICAgICAgImFub21hbHkiOiAixJDDoyB0acOqdSB+MjgsOGsgc8OhbmcgbmF5IGNoxrBhIGPDsyBtZXNzLiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJ3YXJuIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIGLhuq10IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9LAogICAgICB7CiAgICAgICAgIm5hbWUiOiAiVmQgMSBtZXMgNS8xMiIsCiAgICAgICAgInNwZW5kIjogIjI4LjgyOCDigqsiLAogICAgICAgICJtZXNzIjogIjAiLAogICAgICAgICJjcG0iOiAi4oCUIiwKICAgICAgICAiYW5vbWFseSI6ICJC4bqldCB0aMaw4budbmc6IEjDtG0gcXVhIHRpw6p1IDEwMS44NDAg4oKrICgwIG1lc3MpLCBzw6FuZyBuYXkgduG6q24gMCBtZXNzLiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJiYWQiLAogICAgICAgICJzdGF0dXMiOiAixJBhbmcgYuG6rXQiLAogICAgICAgICJzdWIiOiAiIiwKICAgICAgICAidG9uZSI6ICIiCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAibmFtZSI6ICJUZXN0IGtow6FjaCB0w6J5IiwKICAgICAgICAic3BlbmQiOiAiMjYuMDQ2IOKCqyIsCiAgICAgICJtZXNzIjogIjAiLAogICAgICAgICJjcG0iOiAi4oCUIiwKICAgICAgICAiYW5vbWFseSI6ICJDaMawYSBjw7MgbWVzcyBzw6FuZyBuYXkuIiwKICAgICAgICAiYW5vbWFseUxldmVsIjogIm9rIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIGLhuq10IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9LAogICAgICB7CiAgICAgICAgIm5hbWUiOiAiVmQgMiAtIDUvMTIiLAogICAgICAgICJzcGVuZCI6ICIyNS43Mjcg4oKrIiwKICAgICAgICAibWVzcyI6ICIwIiwKICAgICAgICAiY3BtIjogIuKAlCIsCiAgICAgICAgImFub21hbHkiOiAiQuG6pXQgdGjGsOG7nW5nOiBIw7RtIHF1YSB0acOqdSAyMTIuNzY0IOKCqyAoMCBtZXNzKSwgc8OhbmcgbmF5IHbhuqtuIDAgbWVzcy4iLAogICAgICAgICJhbm9tYWx5TGV2ZWwiOiAiYmFkIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIGLhuq10IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9LAogICAgICB7CiAgICAgICAgIm5hbWUiOiAiVGVzdCB04buHcCBraMOhY2ggdmnhu4d0IGtpxbuBdSIsCiAgICAgICAgInNwZW5kIjogIjI0LjYwOCDigqsiLAogICAgICAgICJtZXNzIjogIjAiLAogICAgICAgICJjcG0iOiAi4oCUIiwKICAgICAgICAiYW5vbWFseSI6ICJDaMawYSBjw7MgbWVzcyBzw6FuZyBuYXkgKGjDtG0gcXVhIHThu5F0OiA0IG1lc3MsIDI0LjM4MyDigqsvbWVzcykuIiwKICAgICAgICAiYW5vbWFseUxldmVsIjogIm9rIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIGLhuq10IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9LAogICAgICB7CiAgICAgICAgIm5hbWUiOiAiVmQgNSAtIDYvMTIiLAogICAgICAgICJzcGVuZCI6ICIyMC4wNDIg4oKrIiwKICAgICAgICAibWVzcyI6ICIwIiwKICAgICAgICAiY3BtIjogIuKAlCIsCiAgICAgICAgImFub21hbHkiOiAiQ2jGsGEgY8OzIG1lc3Mgc8OhbmcgbmF5LiIsCiAgICAgICAgImFub21hbHlMZXZlbCI6ICJvayIsCiAgICAgICAgInN0YXR1cyI6ICLEkGFuZyBi4bqtdCIsCiAgICAgICAgInN1YiI6ICIiLAogICAgICAgICJ0b25lIjogIiIKICAgICAgfSwKICAgICAgewogICAgICAgICJuYW1lIjogIlBI4bunIFZJREVPIiwKICAgICAgICAic3BlbmQiOiAiOC4zOTAg4oKrIiwKICAgICAgICAibWVzcyI6ICIwIiwKICAgICAgICAiY3BtIjogIuKAlCIsCiAgICAgICAgImFub21hbHkiOiAiQ2FtIHBo4bunIFRocnVQbGF5ICgxNTAgbMaw4bujdCBUaHJ1UGxheSBzw6FuZyBuYXkpLCBiw6xuaCB0aMaw4budbmcuIiwKICAgICAgICAiYW5vbWFseUxldmVsIjogIm9rIiwKICAgICAgICAic3RhdHVzIjogIsSQYW5nIGLhuq10IiwKICAgICAgICAic3ViIjogIiIsCiAgICAgICAgInRvbmUiOiAiIgogICAgICB9CiAgICBdLAogICAgImluYm94U3VtbWFyeSI6ICIiLAogICAgImZpbmFuY2UiOiB7CiAgICAgICJibG9ja2VkIjogZmFsc2UsCiAgICAgICJ1cGRhdGVkTGFiZWwiOiAiQmlsbGluZyAxMTowMiBWTiDCtyAzMS8xMiAoUVXDgSBI4bqgTikiLAogICAgICAiYmFsYW5jZSI6ICIyLjA2Ni4yNDkg4oKrIiwKICAgICAgImJhbGFuY2VOb3RlIjogIlFVw4EgSOG6oE4gVEhBTkggVE/DgU4gwrAgRMWgIG7hu6MgMi4wNjYuMjQ5IOKCqyArIFRodeG6vyDGsOG7m2MgdMOtbmggeOG7rSBsw70gMjA2LjYyNSDigqsgwrAgTmfGsOG7oW5nOiAyLjAwMy4yMTcg4oKrIChuxrB1IGjhuq1uIDA1LzAxLzIwMjcpIiwKICAgICAgImZ1bmRzIjogIjAg4oKrIiwKICAgICAgImZ1bmRzTm90ZSI6ICJLSOG6ok46IFRoYW5oIHRvw6FuIHThu7EgxJHhu5luZyAzMS8xMiBxdWEgTWFzdGVyQ2FyZCDCt8K3wrfCtyAxMDEzICgyLjIwMy41Mzkg4oKrKSBLSMO0TkcgVEjDgE5IIEPDkk5HIChjaMawYSB44butIGzDvSkuIEPhuqduIHRoYW5oIHRvw6FuIG5nYXkgxJHhu4MgdHLDoW5oIHThuq1tIGThu6tuZyA5IGNhbS4iLAogICAgICAiZXh0cmFOb3RlIjogIlRo4bq7IG3hurdjIMSR4buLbmg6IE1hc3RlckNhcmQgwrfCt8K3wrcgMTAxMyAoMTEvMjAzMCkgwrAgR2nDo2kgaOG6oW4gbmfDoHk6IDUuNTg4LjM0MyDigqsiLAogICAgICAicGF5bWVudHMiOiBbCiAgICAgICAgewogICAgICAgICAgImRhdGUiOiAiMzEvMTIvMjAyNiIsCiAgICAgICAgICAiYW1vdW50IjogIjIuMjAzLjUzOSDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJNYXN0ZXJDYXJkIMK3wrfCt8K3IDEwMTMiLAogICAgICAgICAgInN0YXR1cyI6ICJLaMO0bmcgdGjDoG5oIGPDtG5nIiwKICAgICAgICAgICJpbnZvaWNlIjogIlM2UFk3TjY5TjQiLAogICAgICAgICAgInR5cGUiOiAiZmFpbCIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJkYXRlIjogIjMwLzEyLzIwMjYiLAogICAgICAgICAgImFubW91bnQiOiAiNzU5Ljg2NiDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJT4buRIGTGsCB0cuG6oyB0csaw4bubYyIsCiAgICAgICAgICAic3RhdHVzIjogIsSQw6MgdGhhbmggdG/DoW4iLAogICAgICAgICAgImludm9pY2UiOiAiRkJBRFMtNTE4LTEwNzE3ODc0NyIsCiAgICAgICAgICAidHlwZSI6ICJwYXkiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAiZGF0ZSI6ICIyOS8xMi8yMDI2IiwKICAgICAgICAgICJhbW91bnQiOiAiOTU4LjYwMyDigqsiLAogICAgICAgICAgIm1ldGhvZCI6ICJT4buRIGTGsCB0cuG6oyB0csaw4bubYyIsCiAgICAgICAgICAic3RhdHVzIjogIsSQw6MgdGhhbmggdG/DoW4iLAogICAgICAgICAgImludm9pY2UiOiAiRkJBRFMtNTE4LTEwNzE3MzQzOSIsCiAgICAgICAgICAidHlwZSI6ICJwYXkiCiAgICAgICAgfQogICAgICBdCiAgICB9CiAgfSwKICAid2ViRWRpdG9yIjogewogICAgInN1YiI6ICJ3ZWJzaXRlLXB0IMK3IEPhu5VuZyA4MDAwIChDb2RlIHRyw6puIENsYXVkZSkiLAogICAgInNlcnZlck9ubGluZSI6IHRydWUsCiAgICAidXNlcnNDb3VudCI6IDEwLAogICAgIm5hcCI6IHsKICAgICAgInRvdGFsVm5kIjogIjEwLjAwMCDigqsiLAogICAgICAiZG9uZUNvdW50IjogMSwKICAgICAgInRvdGFsQ3JlZGl0IjogMTAwLAogICAgICAicGVuZGluZ0NvdW50IjogMCwKICAgICAgInRvZGF5Q291bnQiOiAwLAogICAgICAicmVjZW50IjogWwogICAgICAgIHsKICAgICAgICAgICJtYSI6ICJCRkMyMzE0NjY3NCIsCiAgICAgICAgICAidXNlciI6ICJLaOG6r2MgRHV5IiwKICAgICAgICAgICJ2bmQiOiAiMTAuMDAwIOKCqyIsCiAgICAgICAgICAiY3JlZGl0IjogMTAwLAogICAgICAgICAgInN0YXR1cyI6ICJ4b25nIiwKICAgICAgICAgICJzdGF0dXNMYWJlbCI6ICLEkMOjIGPhu5luZyIsCiAgICAgICAgICAidGltZSI6ICIyNC8xMiAxNzozNSIKICAgICAgICB9CiAgICAgIF0KICAgIH0sCiAgICAidmlkZW8iOiB7CiAgICAgICJkb25lQ291bnQiOiA3LAogICAgICAidG90YWxDcmVkaXQiOiAxMTAwLAogICAgICAicnVubmluZ0NvdW50IjogMCwKICAgICAgImVycm9yQ291bnQiOiAwLAogICAgICAidG9kYXlDb3VudCI6IDAsCiAgICAgICJieVRlbXBsYXRlIjogWwogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAicmVlbC1nYWxheHkiLAogICAgICAgICAgImNvdW50IjogMywKICAgICAgICAgICJjcmVkaXQiOiAzMDAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAidGhlby1tYXUiLAogICAgICAgICAgImNvdW50IjogMiwKICAgICAgICAgICJjcmVkaXQiOiA2MDAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAibmFuYS1neW0iLAogICAgICAgICAgImNvdW50IjogMSwKICAgICAgICAgICJjcmVkaXQiOiAxMDAKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAiaHVvbmctZGFuLXRhcCIsCiAgICAgICAgICAiY291bnQiOiAxLAogICAgICAgICAgImNyZWRpdCI6IDEwMAogICAgICAgIH0KICAgICAgXSwKICAgICAgInJlY2VudCI6IFsKICAgICAgICB7CiAgICAgICAgICAibWF1IjogInJlZWwtZ2FsYXh5IiwKICAgICAgICAgICJ1c2VyIjogIkhvYW5nIEFuaCBMYW0iLAogICAgICAgICAgImNyZWRpdCI6ICIxMDAgY3IiLAogICAgICAgICAgInN0YXR1cyI6ICJ4b25nIiwKICAgICAgICAgICJzdGF0dXNMYWJlbCI6ICJYb25nIiwKICAgICAgICAgICJ0aW1lIjogIjI2LzEyIDE4OjQyIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1hdSI6ICJyZWVsLWdhbGF4eSIsCiAgICAgICAgICAidXNlciI6ICJIb2FuZyBBbmggTGFtIiwKICAgICAgICAgICJjcmVkaXQiOiAiMTAwIGNyIiwKICAgICAgICAgICJzdGF0dXMiOiAieG9uZyIsCiAgICAgICAgICAic3RhdHVzTGFiZWwiOiAiWG9uZyIsCiAgICAgICAgICAidGltZSI6ICIyNi8xMiAxODowNiIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAicmVlbC1nYWxheHkiLAogICAgICAgICAgInVzZXIiOiAiSG9hbmcgQW5oIExhbSIsCiAgICAgICAgICAiY3JlZGl0IjogIjEwMCBjciIsCiAgICAgICAgICAic3RhdHVzIjogInhvbmciLAogICAgICAgICAgInN0YXR1c0xhYmVsIjogIlhvbmciLAogICAgICAgICAgInRpbWUiOiAiMjYvMTIgMTc6MDkiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWF1IjogInRoZW8tbWF1IiwKICAgICAgICAgICJ1c2VyIjogIkto4bqvYyBEdXkiLAogICAgICAgICAgImNyZWRpdCI6ICIzMDAgY3IiLAogICAgICAgICAgInN0YXR1cyI6ICJ4b25nIiwKICAgICAgICAgICJzdGF0dXNMYWJlbCI6ICJYb25nIiwKICAgICAgICAgICJ0aW1lIjogIjI1LzEyIDE3OjU4IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgIm1hdSI6ICJ0aGVvLW1hdSIsCiAgICAgICAgICAidXNlciI6ICJLaOG6r2MgRHV5IiwKICAgICAgICAgICJjcmVkaXQiOiAiMzAwIGNyIiwKICAgICAgICAgICJzdGF0dXMiOiAieG9uZyIsCiAgICAgICAgICAic3RhdHVzTGFiZWwiOiAiWG9uZyIsCiAgICAgICAgICAidGltZSI6ICIyNS8xMiAxNzo0OSIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJtYXUiOiAibmFuYS1neW0iLAogICAgICAgICAgInVzZXIiOiAiS2jhuq9jIER1eSIsCiAgICAgICAgICAiY3JlZGl0IjogIjEwMCBjciIsCiAgICAgICAgICAic3RhdHVzIjogInhvbmciLAogICAgICAgICAgInN0YXR1c0xhYmVsIjogIlhvbmciLAogICAgICAgICAgInRpbWUiOiAiMjUvMTIgMTA6MzAiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWF1IjogImh1b25nLWRhbi10YXAiLAogICAgICAgICAgInVzZXIiOiAiS2jhuq9jIER1eSIsCiAgICAgICAgICAiY3JlZGl0IjogIjEwMCBjciIsCiAgICAgICAgICAic3RhdHVzIjogInhvbmciLAogICAgICAgICAgInN0YXR1c0xhYmVsIjogIlhvbmciLAogICAgICAgICAgInRpbWUiOiAiMjQvMTIgMTE6MDUiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAibWF1IjogImZpdGR1bmdzYWkiLAogICAgICAgICAgInVzZXIiOiAiS2jhuq9jIER1eSIsCiAgICAgICAgICAiY3JlZGl0IjogIjEwMCBjciIsCiAgICAgICAgICAic3RhdHVzIjogImhldF9oYW4iLAogICAgICAgICAgInN0YXR1c0xhYmVsIjogIkjhur90IGjhuqFuIiwKICAgICAgICAgICJ0aW1lIjogIjIzLzEyIDE4OjI2IgogICAgICAgIH0KICAgICAgXQogICAgfQogIH0KfQo=
+{
+  "syncedAtUtc": "2026-12-31T04:04:00.000Z",
+  "syncedLabel": "31/12/2026 · 11:04 VN (AI · Web · Page · Ads 11:02)",
+  "aiAccounts": [
+    {
+      "name": "Google Gemini · dichvugalaxynt",
+      "accountId": "Tài khoản Antigravity đang dùng",
+      "badge": "Hoạt động tốt",
+      "status": "Lúc 04:00 UTC (11:00 VN) còn 45,5% Gemini 5g (reset 13:18 VN 31/12) · 46,9% Gemini tuần · 98,9% Claude/GPT tuần",
+      "statusType": "ok",
+      "bars": [
+        {
+          "label": "Gemini 5 giờ",
+          "remain": 45.5,
+          "resetUtc": "2026-12-31T06:18:11.000Z",
+          "color": "green"
+        },
+        {
+          "label": "Gemini tuần",
+          "remain": 46.9,
+          "resetUtc": "2027-01-04T02:54:08.000Z",
+          "color": "green"
+        },
+        {
+          "label": "Claude & GPT tuần",
+          "remain": 98.9,
+          "resetUtc": "2027-01-07T02:58:56.000Z",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "name": "Claude · App máy tính",
+      "accountId": "Claude Desktop (tuanvcjsc@gmail.com)",
+      "badge": "Cần đăng nhập lại",
+      "status": "Kết nối hạn mức báo cần đăng nhập lại Claude để đọc % tự động.",
+      "statusType": "warn",
+      "bars": []
+    }
+  ],
+  "pageMetrics": {
+    "totalFollowersPill": "7.114 followers",
+    "yesterday": {
+      "tabLabel": "30/12",
+      "label": "30/12 · Meta Insights lúc 11:01 VN 31/12 · Tiếp cận cộng theo từng trang",
+      "totalNewFollows": "+1",
+      "totalReach": "5.541",
+      "totalEngage": "117",
+      "rows": [
+        {
+          "page": "1% mỗi ngày của Gymer",
+          "followers": "61",
+          "newFollows": 0,
+          "reach": "7",
+          "engage": "6",
+          "tone": ""
+        },
+        {
+          "page": "Cô Em Độ Đào",
+          "followers": "82",
+          "newFollows": 0,
+          "reach": "216",
+          "engage": "7",
+          "tone": ""
+        },
+        {
+          "page": "Bác Sĩ Nam Nguyễn",
+          "followers": "1.980",
+          "newFollows": 0,
+          "reach": "2.358",
+          "engage": "24",
+          "tone": ""
+        },
+        {
+          "page": "Nâng Ngực Bác Sĩ Nam Nguyễn",
+          "followers": "1.930",
+          "newFollows": 0,
+          "reach": "16",
+          "engage": "0",
+          "tone": ""
+        },
+        {
+          "page": "Galaxy Fitness - Private Gym",
+          "followers": "35",
+          "newFollows": 0,
+          "reach": "193",
+          "engage": "7",
+          "tone": ""
+        },
+        {
+          "page": "Báck Khoa Giảm Ki",
+          "followers": "1.181",
+          "newFollows": 0,
+          "reach": "804",
+          "engage": "28",
+          "tone": "hi"
+        },
+        {
+          "page": "Độ Đào By Galaxy Fitness",
+          "followers": "1.845",
+          "newFollows": 1,
+          "reach": "1.947",
+          "engage": "45",
+          "tone": "hi"
+        }
+      ]
+    },
+    "week": {
+      "tabLabel": "7 ngày (24–30/12)",
+      "label": "7 ngày (24–30/12) · Meta Insights lúc 11:01 VN 31/12 · Tiếp cận cộng theo từng trang",
+      "totalNewFollows": "+51",
+      "totalReach": "59.089",
+      "totalEngage": "1.547",
+      "rows": [
+        {
+          "page": "1% mỗi ngày của Gymer",
+          "followers": "61",
+          "newFollows": 0,
+          "reach": "1.868",
+          "engage": "76",
+          "tone": ""
+        },
+        {
+          "page": "Cô Em Độ Đào",
+          "followers": "82",
+          "newFollows": 7,
+          "reach": "7.300",
+          "engage": "105",
+          "tone": ""
+        },
+        {
+          "page": "Bác Sĩ Nam Nguyễn",
+          "followers": "1.980",
+          "newFollows": 0,
+          "reach": "17.194",
+          "engage": "230",
+          "tone": ""
+        },
+        {
+          "page": "Nâng Ngực Bác Sĩ Nam Nguyễn",
+          "followers": "1.930",
+          "newFollows": 0,
+          "reach": "551",
+          "engage": "10",
+          "tone": ""
+        },
+        {
+          "page": "Galaxy Fitness - Private Gym",
+          "followers": "35",
+          "newFollows": 8,
+          "reach": "6.305",
+          "engage": "104",
+          "tone": ""
+        },
+        {
+          "page": "Báck Khoa Giảm Ki",
+          "followers": "1.181",
+          "newFollows": 30,
+          "reach": "14.301",
+          "engage": "614",
+          "tone": "hi"
+        },
+        {
+          "page": "Độ Đào By Galaxy Fitness",
+          "followers": "1.845",
+          "newFollows": 6,
+          "reach": "11.570",
+          "engage": "408",
+          "tone": "hi"
+        }
+      ]
+    }
+  },
+  "adsGalaxy": {
+    "shortTitle": "4A. Ads Galaxy",
+    "accountSub": "TKQC 1143878357152025 · 2 chiến dịch bật · Meta Ads 11:02 VN",
+    "activeCamps": 2,
+    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 31/12 lúc 11:02 VN · PST",
+    "yesterday": {
+      "dateLabel": "29/12 · PST (đã chốt)",
+      "spend": "587.215 ₫",
+      "mess": "3",
+      "cpm": "195.738 ₫",
+      "anomaly": "CP/Mess rất cao (195.738 ₫) cho 3 mess.",
+      "anomalyLevel": "bad",
+      "retrievedAtUtc": "2026-12-31T04:02:00.000Z"
+    },
+    "today": {
+      "dateLabel": "30/12 · ~20:02 PST",
+      "spend": "511.705 ₫",
+      "mess": "6",
+      "cpm": "85.284 ₫",
+      "anomaly": "CP/Mess hôm nay giảm mạnh (-56% so với hôm qua: 85.284 ₫ vs 195.738 ₫). Tuy nhiên NT - ấm 30/11 - Bản sao vẫn có CP/Mess cao (143.475 ₫, 0 KHTN Meta); NT - ấm 30/11 còn 1 bản nháp chưa đăng; quỹ trả trước 0 ₫, dư nợ 5.321.405 ₫.",
+      "anomalyLevel": "warn",
+      "retrievedAtUtc": "2026-12-31T04:02:00.000Z"
+    },
+    "rows": [
+      {
+        "name": "Độ Đào 15/12 - Bản sao",
+        "spend": "293.164 ₫",
+        "mess": "4",
+        "cpm": "73.291 ₫",
+        "anomaly": "Gánh ~57% chi tiêu và 4/6 mess hôm nay (+1 mess so với 10:01); CP/Mess giảm tốt.",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "NT - ấm 30/11 - Bản sao",
+        "spend": "143.475 ₫",
+        "mess": "1",
+        "cpm": "143.475 ₫",
+        "anomaly": "CP/Mess cao (>140k); cột KHTN trên Meta đang là 0.",
+        "anomalyLevel": "warn",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Độ Đào 15/12",
+        "spend": "50.149 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Đã tắt sau khi tiêu 50.149 ₫ không ra mess (đã thay bằng bản sao).",
+        "anomalyLevel": "warn",
+        "status": "Đang tắt",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "NT - ấm 30/11",
+        "spend": "24.917 ₫",
+        "mess": "1",
+        "cpm": "24.917 ₫",
+        "anomaly": "Đã tắt (còn 1 chỉnh sửa bản nháp chưa đăng); trước khi tắt ra 1 mess giá rẻ.",
+        "anomalyLevel": "ok",
+        "status": "Đang tắt",
+        "sub": "",
+        "tone": ""
+      }
+    ],
+    "inboxSummary": "Inbox 4 trang (giờ VN) · 31/12 đến 11:01: 5 hội thoại (Galaxy TS: 0; Bể bơi 47NT: 1; Độ Đào: 4; Báck Khoa Giảm Ki: 0) · Đối chiếu 30/12: 11 hội thoại (Galaxy TS: 5; Bể bơi 47NT: 2; Độ Đào: 4; Báck Khoa Giảm Ki: 0).",
+    "finance": {
+      "blocked": false,
+      "updatedLabel": "Billing 11:02 VN · 31/12",
+      "balance": "5.321.405 ₫",
+      "balanceNote": "Ngưỡng: 10.000.000 ₫ (kỳ 02/01/2027) · Giới hạn ngày: 4.385.758 ₫ · Chưa có khoản đến hạn",
+      "funds": "0 ₫",
+      "fundsNote": "Tín dụng quảng cáo: 0 ₫ · Thẻ mặc định: MasterCard ···· 7344 (04/2029) · Thẻ phụ: ···· 8230 (06/2028)",
+      "extraNote": "Quỹ trả trước 0 ₫, dư nợ đã đạt ~53% ngưỡng 10 triệu ₫, thanh toán tự động qua MasterCard ···· 7344.",
+      "payments": [
+        {
+          "date": "22/12/2026",
+          "amount": "617.538 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-026-107163866",
+          "type": "pay"
+        },
+        {
+          "date": "21/12/2026",
+          "amount": "588.799 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-026-107158195",
+          "type": "pay"
+        },
+        {
+          "date": "20/12/2026",
+          "amount": "464.328 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-026-107153136",
+          "type": "pay"
+        }
+      ]
+    }
+  },
+  "adsSonn": {
+    "shortTitle": "4B. Ads SONN",
+    "accountSub": "TKQC 350946655681317 · 9 chiến dịch bật · Meta Ads 11:02 VN",
+    "activeCamps": 9,
+    "detailLabel": "Meta Ads Manager qua Ads Sơn eyes · 31/12 lúc 11:02 VN · VN",
+    "yesterday": {
+      "dateLabel": "30/12 · VN (đã chốt)",
+      "spend": "1.211.235 ₫",
+      "mess": "18",
+      "cpm": "67.291 ₫",
+      "anomaly": "2 cam Vd 2 - 5/12 (212.764 ₫) và Vd 1 mes 5/12 (101.840 ₫) đốt tổng 314.604 ₫ nhưng 0 mess.",
+      "anomalyLevel": "warn",
+      "retrievedAtUtc": "2026-12-31T04:02:00.000Z"
+    },
+    "today": {
+      "dateLabel": "31/12 · 00:00 đến ~11:02 VN",
+      "spend": "252.225 ₫",
+      "mess": "3",
+      "cpm": "84.075 ₫",
+      "anomaly": "LỖI THANH TOÁN QUÁ HẠN lúc 10:01 CHƯA ĐƯỢC XỬ LÝ (MasterCard ···· 1013 lỗi 2.203.539 ₫; dư nợ tăng lên 2.066.249 ₫ + thuế ước tính 206.625 ₫, vượt ngưỡng 2.003.217 ₫). Hiệu suất giảm: 10:01–11:02 tiêu thêm 45.715 ₫ nhưng 0 mess mới; Vd 2 - 5/12 và Vd 1 mes 5/12 đốt tiền 2 ngày liên tiếp 0 mess.",
+      "anomalyLevel": "bad",
+      "retrievedAtUtc": "2026-12-31T04:02:00.000Z"
+    },
+    "rows": [
+      {
+        "name": "29/12 - vd 23",
+        "spend": "51.226 ₫",
+        "mess": "1",
+        "cpm": "51.226 ₫",
+        "anomaly": "Chi tiêu cao nhất sáng nay, 1 mess ổn định.",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 18 - 10/12",
+        "spend": "38.527 ₫",
+        "mess": "2",
+        "cpm": "19.264 ₫",
+        "anomaly": "Hiệu quả tốt nhất sáng nay (gánh 2/3 mess, ~19,3k/mess).",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 11 - 10/12",
+        "spend": "28.831 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Đã tiêu ~28,8k sáng nay chưa có mess.",
+        "anomalyLevel": "warn",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 1 mes 5/12",
+        "spend": "28.828 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Bất thường: Hôm qua tiêu 101.840 ₫ (0 mess), sáng nay vẫn 0 mess.",
+        "anomalyLevel": "bad",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Test khách tây",
+        "spend": "26.046 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Chưa có mess sáng nay.",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 2 - 5/12",
+        "spend": "25.727 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Bất thường: Hôm qua tiêu 212.764 ₫ (0 mess), sáng nay vẫn 0 mess.",
+        "anomalyLevel": "bad",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Test tệp khách việt kiều",
+        "spend": "24.608 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Chưa có mess sáng nay (hôm qua tốt: 4 mess, 24.383 ₫/mess).",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "Vd 5 - 6/12",
+        "spend": "20.042 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Chưa có mess sáng nay.",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      },
+      {
+        "name": "PHỦ VIDEO",
+        "spend": "8.390 ₫",
+        "mess": "0",
+        "cpm": "—",
+        "anomaly": "Cam phủ ThruPlay (150 lượt ThruPlay sáng nay), bình thường.",
+        "anomalyLevel": "ok",
+        "status": "Đang bật",
+        "sub": "",
+        "tone": ""
+      }
+    ],
+    "inboxSummary": "",
+    "finance": {
+      "blocked": false,
+      "updatedLabel": "Billing 11:02 VN · 31/12 (QUÁ HẠN)",
+      "balance": "2.066.249 ₫",
+      "balanceNote": "QUÁ HẠN THANH TOÁN · Dư nợ 2.066.249 ₫ + Thuế ước tính 206.625 ₫ · Ngưỡng: 2.003.217 ₫ (định kỳ 05/01/2027)",
+      "funds": "0 ₫",
+      "fundsNote": "KHẨN: Thanh toán tự động 31/12 qua MasterCard ···· 1013 (2.203.539 ₫) KHÔNG THÀNH CÔNG (chưa xử lý). Cần thanh toán ngay để tránh tạm dừng 9 cam.",
+      "extraNote": "Thẻ mặc định: MasterCard ···· 1013 (11/2030) · Giới hạn ngày: 5.588.343 ₫",
+      "payments": [
+        {
+          "date": "31/12/2026",
+          "amount": "2.203.539 ₫",
+          "method": "MasterCard ···· 1013",
+          "status": "Không thành công",
+          "invoice": "S6PY7N69N4",
+          "type": "fail"
+        },
+        {
+          "date": "30/12/2026",
+          "amount": "759.866 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107178747",
+          "type": "pay"
+        },
+        {
+          "date": "29/12/2026",
+          "amount": "958.603 ₫",
+          "method": "Số dư trả trước",
+          "status": "Đã thanh toán",
+          "invoice": "FBADS-518-107173439",
+          "type": "pay"
+        }
+      ]
+    }
+  },
+  "webEditor": {
+    "sub": "website-pt · Cổng 8000 (Code trên Claude)",
+    "serverOnline": true,
+    "usersCount": 10,
+    "nap": {
+      "totalVnd": "10.000 ₫",
+      "doneCount": 1,
+      "totalCredit": 100,
+      "pendingCount": 0,
+      "todayCount": 0,
+      "recent": [
+        {
+          "ma": "BFC23146674",
+          "user": "Khắc Duy",
+          "vnd": "10.000 ₫",
+          "credit": 100,
+          "status": "xong",
+          "statusLabel": "Đã cộng",
+          "time": "24/12 17:35"
+        }
+      ]
+    },
+    "video": {
+      "doneCount": 7,
+      "totalCredit": 1100,
+      "runningCount": 0,
+      "errorCount": 0,
+      "todayCount": 0,
+      "byTemplate": [
+        {
+          "mau": "reel-galaxy",
+          "count": 3,
+          "credit": 300
+        },
+        {
+          "mau": "theo-mau",
+          "count": 2,
+          "credit": 600
+        },
+        {
+          "mau": "nana-gym",
+          "count": 1,
+          "credit": 100
+        },
+        {
+          "mau": "huong-dan-tap",
+          "count": 1,
+          "credit": 100
+        }
+      ],
+      "recent": [
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 18:42"
+        },
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 18:06"
+        },
+        {
+          "mau": "reel-galaxy",
+          "user": "Hoang Anh Lam",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "26/12 17:09"
+        },
+        {
+          "mau": "theo-mau",
+          "user": "Khắc Duy",
+          "credit": "300 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 17:58"
+        },
+        {
+          "mau": "theo-mau",
+          "user": "Khắc Duy",
+          "credit": "300 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 17:49"
+        },
+        {
+          "mau": "nana-gym",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "25/12 10:30"
+        },
+        {
+          "mau": "huong-dan-tap",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "xong",
+          "statusLabel": "Xong",
+          "time": "24/12 11:05"
+        },
+        {
+          "mau": "fitdungsai",
+          "user": "Khắc Duy",
+          "credit": "100 cr",
+          "status": "het_han",
+          "statusLabel": "Hết hạn",
+          "time": "23/12 18:26"
+        }
+      ]
+    }
+  }
+}
